@@ -2,14 +2,14 @@
   "metadata": {
     "source": "SEC EDGAR",
     "url": "https://www.sec.gov/files/company_tickers_exchange.json",
-    "fetchedAt": "2026-11-22T00:06:59Z",
-    "totalTickers": 7183,
+    "fetchedAt": "2026-11-29T00:06:29Z",
+    "totalTickers": 7178,
     "exchanges": {
-      "NYSE": 2826,
-      "NASDAQ": 4357
+      "NYSE": 2825,
+      "NASDAQ": 4353
     },
     "sectors": {
-      "Other": 7183
+      "Other": 7178
     }
   },
   "tickers": [
@@ -586,14 +586,6 @@
       "name": "Archer Aviation Inc.",
       "cik": "0001824502",
       "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "ACHV",
-      "name": "ACHIEVE LIFE SCIENCES, INC.",
-      "cik": "0000949858",
-      "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
     },
@@ -5166,6 +5158,14 @@
       "sicCode": null
     },
     {
+      "symbol": "AVZO",
+      "name": "Rallybio Corp",
+      "cik": "0001739410",
+      "exchange": "NASDAQ",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
       "symbol": "AWF",
       "name": "ALLIANCEBERNSTEIN GLOBAL HIGH INCOME FUND INC",
       "cik": "0000906013",
@@ -7215,7 +7215,7 @@
     },
     {
       "symbol": "BKHA",
-      "name": "Black Hawk Acquisition Corp",
+      "name": "Vesicor Therapeutics Holdings, Inc.",
       "cik": "0002000775",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -7223,7 +7223,7 @@
     },
     {
       "symbol": "BKHAR",
-      "name": "Black Hawk Acquisition Corp",
+      "name": "Vesicor Therapeutics Holdings, Inc.",
       "cik": "0002000775",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -7231,7 +7231,7 @@
     },
     {
       "symbol": "BKHAU",
-      "name": "Black Hawk Acquisition Corp",
+      "name": "Vesicor Therapeutics Holdings, Inc.",
       "cik": "0002000775",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -11694,6 +11694,14 @@
       "sicCode": null
     },
     {
+      "symbol": "CLYD",
+      "name": "BEACON TOPCO, INC.",
+      "cik": "0002094256",
+      "exchange": "NASDAQ",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
       "symbol": "CLYM",
       "name": "Climb Bio, Inc.",
       "cik": "0001768446",
@@ -15894,14 +15902,6 @@
       "sicCode": null
     },
     {
-      "symbol": "DVLT",
-      "name": "Datavault AI Inc.",
-      "cik": "0001682149",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "DVN",
       "name": "DEVON ENERGY CORP/DE",
       "cik": "0001090012",
@@ -18158,6 +18158,22 @@
       "sicCode": null
     },
     {
+      "symbol": "EVRL",
+      "name": "Melar Acquisition Corp. I/Cayman",
+      "cik": "0002016221",
+      "exchange": "NASDAQ",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
+      "symbol": "EVRLW",
+      "name": "Melar Acquisition Corp. I/Cayman",
+      "cik": "0002016221",
+      "exchange": "NASDAQ",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
       "symbol": "EVT",
       "name": "Eaton Vance Tax-Advantaged Dividend Income Fund",
       "cik": "0001253327",
@@ -18406,14 +18422,6 @@
       "sicCode": null
     },
     {
-      "symbol": "EZRA",
-      "name": "Reliance Global Group, Inc.",
-      "cik": "0001812727",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "F",
       "name": "FORD MOTOR CO",
       "cik": "0000037996",
@@ -18625,14 +18633,6 @@
       "symbol": "FBLG",
       "name": "FibroBiologics, Inc.",
       "cik": "0001958777",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "FBLLU",
-      "name": "Football Manager SPAC Inc.",
-      "cik": "0002133939",
       "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
@@ -26623,7 +26623,7 @@
     },
     {
       "symbol": "INMB",
-      "name": "Inmune Bio, Inc.",
+      "name": "Inmune Bio Inc.",
       "cik": "0001711754",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -28334,14 +28334,6 @@
       "sicCode": null
     },
     {
-      "symbol": "KAZR",
-      "name": "Skyline Builders Group Holding Ltd",
-      "cik": "0002031009",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "KB",
       "name": "KB Financial Group Inc.",
       "cik": "0001445930",
@@ -28934,14 +28926,6 @@
       "sicCode": null
     },
     {
-      "symbol": "KNRX",
-      "name": "KNOREX LTD.",
-      "cik": "0001982960",
-      "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "KNSA",
       "name": "Kiniksa Pharmaceuticals International, plc",
       "cik": "0001730430",
@@ -29089,14 +29073,6 @@
       "symbol": "KPRX",
       "name": "KIORA PHARMACEUTICALS INC",
       "cik": "0001372514",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "KPTI",
-      "name": "Karyopharm Therapeutics Inc.",
-      "cik": "0001503802",
       "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
@@ -34343,7 +34319,7 @@
     },
     {
       "symbol": "MTRI",
-      "name": "InMed Pharmaceuticals Inc.",
+      "name": "Mentari Therapeutics, Inc.",
       "cik": "0001728328",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -45838,14 +45814,6 @@
       "sicCode": null
     },
     {
-      "symbol": "SCKT",
-      "name": "SOCKET MOBILE, INC.",
-      "cik": "0000944075",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "SCL",
       "name": "STEPAN CO",
       "cik": "0000094049",
@@ -46577,22 +46545,6 @@
       "symbol": "SHEN",
       "name": "SHENANDOAH TELECOMMUNICATIONS CO/VA/",
       "cik": "0000354963",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "SHFS",
-      "name": "SHF Holdings, Inc.",
-      "cik": "0001854963",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "SHFSW",
-      "name": "SHF Holdings, Inc.",
-      "cik": "0001854963",
       "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
@@ -53689,6 +53641,14 @@
       "symbol": "VERX",
       "name": "Vertex, Inc.",
       "cik": "0001806837",
+      "exchange": "NASDAQ",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
+      "symbol": "VESI",
+      "name": "Vesicor Therapeutics Holdings, Inc.",
+      "cik": "0002000775",
       "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
