@@ -1,6 +1,6 @@
 {
   "date": "2005-05-09",
-  "generatedAt": "2026-11-22T05:10:58Z",
+  "generatedAt": "2026-11-29T05:11:58Z",
   "fredApiAvailable": false,
   "series": {
     "DFF": 2.99,
@@ -14,7 +14,7 @@
     "BAMLH0A0HYM2": 4.0,
     "UNRATE": 5.1,
     "CPIAUCSL": 193.6,
-    "INDPRO": 96.7402
+    "INDPRO": 95.7031
   },
   "seriesSource": {
     "DFF": "fred-graph",
@@ -41,7 +41,7 @@
     "macro_hy_oas_norm": 0.25,
     "macro_unrate_norm": 0.7,
     "macro_cpi_norm": 0.0,
-    "macro_indpro_norm": 0.337,
+    "macro_indpro_norm": 0.2852,
     "macro_sp500_norm": 0.5,
     "macro_m2_norm": 0.0
   }

@@ -1,6 +1,6 @@
 {
   "date": "2026-06-22",
-  "generatedAt": "2026-11-22T05:11:24Z",
+  "generatedAt": "2026-11-29T05:12:19Z",
   "fredApiAvailable": false,
   "series": {
     "DFF": 3.63,
@@ -9,12 +9,12 @@
     "UMCSENT": 49.5,
     "ICSA": 216000.0,
     "SP500": 7472.79,
-    "M2SL": 23077.7,
+    "M2SL": 23077.6,
     "T10Y3M": 0.66,
     "BAMLH0A0HYM2": 2.65,
     "UNRATE": 4.2,
     "CPIAUCSL": 332.568,
-    "INDPRO": 102.9673
+    "INDPRO": 101.9827
   },
   "seriesSource": {
     "DFF": "fred-graph",
@@ -41,7 +41,7 @@
     "macro_hy_oas_norm": 0.0812,
     "macro_unrate_norm": 0.8286,
     "macro_cpi_norm": 0.8257,
-    "macro_indpro_norm": 0.6484,
+    "macro_indpro_norm": 0.5991,
     "macro_sp500_norm": 1.0,
     "macro_m2_norm": 0.8463
   }

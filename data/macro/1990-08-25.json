@@ -1,6 +1,6 @@
 {
   "date": "1990-08-25",
-  "generatedAt": "2026-11-22T05:10:43Z",
+  "generatedAt": "2026-11-29T05:11:46Z",
   "fredApiAvailable": false,
   "series": {
     "DFF": 8.07,
@@ -14,7 +14,7 @@
     "BAMLH0A0HYM2": 4.0,
     "UNRATE": 5.7,
     "CPIAUCSL": 131.6,
-    "INDPRO": 62.9475
+    "INDPRO": 62.1026
   },
   "seriesSource": {
     "DFF": "fred-graph",
