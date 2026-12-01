@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T10:14:40Z",
+  "generatedAt": "2026-12-01T10:16:40Z",
   "windowDays": 90,
-  "tradeCount": 1123,
-  "symbolCount": 530,
+  "tradeCount": 1114,
+  "symbolCount": 529,
   "bySymbol": {
     "ROK": {
       "symbol": "ROK",
@@ -158,13 +158,12 @@
     "PG": {
       "symbol": "PG",
       "buy_count": 4,
-      "sell_count": 5,
+      "sell_count": 4,
       "buy_notional_est": 472502.0,
-      "sell_notional_est": 590002.5,
+      "sell_notional_est": 515002.0,
       "politicians": [
         "Robert For Onder",
-        "Donald J Trump",
-        "Kevin Hern"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -199,9 +198,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-24",
-      "net_flow_score": -0.1111,
-      "congress_score": -0.235,
-      "congress_boost": 0.9647
+      "net_flow_score": 0.0,
+      "congress_score": -0.085,
+      "congress_boost": 0.9872
     },
     "PEP": {
       "symbol": "PEP",
@@ -553,17 +552,16 @@
     "MSFT": {
       "symbol": "MSFT",
       "buy_count": 12,
-      "sell_count": 11,
+      "sell_count": 10,
       "buy_notional_est": 5540756.25,
-      "sell_notional_est": 20405005.65,
+      "sell_notional_est": 20372505.15,
       "politicians": [
         "Thomas H. Kean Jr",
         "Donald J Trump",
         "Pete Sessions",
         "Josh Gottheimer",
         "Gilbert Cisneros",
-        "Rohit Khanna",
-        "Kevin Hern"
+        "Rohit Khanna"
       ],
       "notable_politicians": [
         "Josh Gottheimer",
@@ -608,9 +606,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-19",
-      "net_flow_score": 0.0435,
-      "congress_score": -28.7285,
-      "congress_boost": -3.3093
+      "net_flow_score": 0.0909,
+      "congress_score": -28.6635,
+      "congress_boost": -3.2995
     },
     "SPCX": {
       "symbol": "SPCX",
@@ -680,9 +678,9 @@
     "HD": {
       "symbol": "HD",
       "buy_count": 4,
-      "sell_count": 14,
+      "sell_count": 13,
       "buy_notional_est": 475752.05,
-      "sell_notional_est": 4480507.199999999,
+      "sell_notional_est": 4405506.699999999,
       "politicians": [
         "Donald J Trump",
         "Rohit Khanna",
@@ -723,9 +721,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-19",
-      "net_flow_score": -0.5556,
-      "congress_score": -7.5095,
-      "congress_boost": -0.1264
+      "net_flow_score": -0.5294,
+      "congress_score": -7.3595,
+      "congress_boost": -0.1039
     },
     "MCD": {
       "symbol": "MCD",
@@ -3296,12 +3294,11 @@
     "HONA": {
       "symbol": "HONA",
       "buy_count": 1,
-      "sell_count": 4,
+      "sell_count": 3,
       "buy_notional_est": 375000.5,
-      "sell_notional_est": 315002.0,
+      "sell_notional_est": 282501.5,
       "politicians": [
-        "Donald J Trump",
-        "Kevin Hern"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -3315,9 +3312,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-19",
-      "net_flow_score": -0.6,
-      "congress_score": 0.12,
-      "congress_boost": 1.018
+      "net_flow_score": -0.5,
+      "congress_score": 0.185,
+      "congress_boost": 1.0277
     },
     "HON": {
       "symbol": "HON",
@@ -4212,12 +4209,11 @@
     "BA": {
       "symbol": "BA",
       "buy_count": 2,
-      "sell_count": 3,
+      "sell_count": 2,
       "buy_notional_est": 207501.0,
-      "sell_notional_est": 815001.5,
+      "sell_notional_est": 782501.0,
       "politicians": [
-        "Donald J Trump",
-        "Kevin Hern"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -4238,9 +4234,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-19",
-      "net_flow_score": -0.2,
-      "congress_score": -1.215,
-      "congress_boost": 0.8177
+      "net_flow_score": 0.0,
+      "congress_score": -1.15,
+      "congress_boost": 0.8275
     },
     "NRG": {
       "symbol": "NRG",
@@ -8016,12 +8012,11 @@
     "DIS": {
       "symbol": "DIS",
       "buy_count": 1,
-      "sell_count": 1,
+      "sell_count": 0,
       "buy_notional_est": 750000.5,
-      "sell_notional_est": 32500.5,
+      "sell_notional_est": 0.0,
       "politicians": [
-        "Donald J Trump",
-        "Kevin Hern"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -8035,7 +8030,7 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-10-08",
-      "net_flow_score": 0.0,
+      "net_flow_score": 1.0,
       "congress_score": 1.0,
       "congress_boost": 1.15
     },
@@ -8067,12 +8062,11 @@
     "MDT": {
       "symbol": "MDT",
       "buy_count": 2,
-      "sell_count": 1,
+      "sell_count": 0,
       "buy_notional_est": 782501.0,
-      "sell_notional_est": 32500.5,
+      "sell_notional_est": 0.0,
       "politicians": [
-        "Donald J Trump",
-        "Kevin Hern"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -8093,7 +8087,7 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-10-08",
-      "net_flow_score": 0.3333,
+      "net_flow_score": 1.0,
       "congress_score": 1.0,
       "congress_boost": 1.15
     },
@@ -10630,12 +10624,11 @@
     "ADBE": {
       "symbol": "ADBE",
       "buy_count": 3,
-      "sell_count": 2,
+      "sell_count": 1,
       "buy_notional_est": 900001.5,
-      "sell_notional_est": 65001.0,
+      "sell_notional_est": 32500.5,
       "politicians": [
-        "Donald J Trump",
-        "Kevin Hern"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -10663,7 +10656,7 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-09-22",
-      "net_flow_score": 0.2,
+      "net_flow_score": 0.5,
       "congress_score": 1.0,
       "congress_boost": 1.15
     },
@@ -12736,23 +12729,6 @@
       "net_flow_score": 1.0,
       "congress_score": 0.065,
       "congress_boost": 1.0097
-    },
-    "ICLR": {
-      "symbol": "ICLR",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-01",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
     }
   },
   "leaderboard": [
@@ -12911,8 +12887,8 @@
     {
       "politician": "Kevin Hern",
       "buys": 0,
-      "sells": 81,
-      "unique_symbols": 46,
+      "sells": 72,
+      "unique_symbols": 38,
       "weight": 1.0,
       "notable": false
     },
