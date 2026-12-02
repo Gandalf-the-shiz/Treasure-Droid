@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T10:16:40Z",
-  "count": 1114,
+  "generatedAt": "2026-12-02T10:16:30Z",
+  "count": 1109,
   "trades": [
     {
       "id": "house_20036875_g7",
@@ -15526,76 +15526,6 @@
       "amount_mid_usd": 32500.5,
       "amount_label": "$15,001 - $50,000",
       "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116326_g5",
-      "symbol": "UPST",
-      "politician": "Tony Wied",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-14",
-      "filing_date": "2026-09-02",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116326_g4",
-      "symbol": "TTD",
-      "politician": "Tony Wied",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-14",
-      "filing_date": "2026-09-02",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116326_g3",
-      "symbol": "HUBS",
-      "politician": "Tony Wied",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-14",
-      "filing_date": "2026-09-02",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116326_g2",
-      "symbol": "NOW",
-      "politician": "Tony Wied",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-14",
-      "filing_date": "2026-09-02",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116326_g1",
-      "symbol": "CRM",
-      "politician": "Tony Wied",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-14",
-      "filing_date": "2026-09-02",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
       "source": "kadoa_congress_monitor"
     }
   ]

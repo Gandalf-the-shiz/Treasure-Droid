@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:16:40Z",
+  "generatedAt": "2026-12-02T10:16:30Z",
   "leaderboard": [
     {
       "politician": "Rohit Khanna",
@@ -78,14 +78,6 @@
       "buys": 3,
       "sells": 1,
       "unique_symbols": 4,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Tony Wied",
-      "buys": 3,
-      "sells": 5,
-      "unique_symbols": 5,
       "weight": 1.0,
       "notable": false
     },
@@ -238,6 +230,14 @@
       "buys": 0,
       "sells": 2,
       "unique_symbols": 2,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
+      "politician": "Tony Wied",
+      "buys": 0,
+      "sells": 3,
+      "unique_symbols": 3,
       "weight": 1.0,
       "notable": false
     },
