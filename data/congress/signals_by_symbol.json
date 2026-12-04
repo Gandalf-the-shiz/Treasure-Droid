@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T10:16:51Z",
+  "generatedAt": "2026-12-04T10:13:16Z",
   "windowDays": 90,
-  "tradeCount": 1109,
-  "symbolCount": 528,
+  "tradeCount": 1088,
+  "symbolCount": 522,
   "bySymbol": {
     "ROK": {
       "symbol": "ROK",
@@ -205,9 +205,9 @@
     "PEP": {
       "symbol": "PEP",
       "buy_count": 6,
-      "sell_count": 6,
+      "sell_count": 5,
       "buy_notional_est": 347253.14999999997,
-      "sell_notional_est": 1061503.1,
+      "sell_notional_est": 1025752.55,
       "politicians": [
         "Robert For Onder",
         "Donald J Trump",
@@ -255,9 +255,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-24",
-      "net_flow_score": 0.0,
-      "congress_score": -0.9285,
-      "congress_boost": 0.8607
+      "net_flow_score": 0.0909,
+      "congress_score": -0.857,
+      "congress_boost": 0.8715
     },
     "MDLZ": {
       "symbol": "MDLZ",
@@ -551,9 +551,9 @@
     },
     "MSFT": {
       "symbol": "MSFT",
-      "buy_count": 12,
+      "buy_count": 9,
       "sell_count": 10,
-      "buy_notional_est": 5540756.25,
+      "buy_notional_est": 5390004.65,
       "sell_notional_est": 20372505.15,
       "politicians": [
         "Thomas H. Kean Jr",
@@ -606,9 +606,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-19",
-      "net_flow_score": 0.0909,
-      "congress_score": -28.6635,
-      "congress_boost": -3.2995
+      "net_flow_score": -0.0526,
+      "congress_score": -28.965,
+      "congress_boost": -3.3447
     },
     "SPCX": {
       "symbol": "SPCX",
@@ -678,9 +678,9 @@
     "HD": {
       "symbol": "HD",
       "buy_count": 4,
-      "sell_count": 13,
+      "sell_count": 12,
       "buy_notional_est": 475752.05,
-      "sell_notional_est": 4405506.699999999,
+      "sell_notional_est": 4369756.149999999,
       "politicians": [
         "Donald J Trump",
         "Rohit Khanna",
@@ -721,16 +721,16 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-19",
-      "net_flow_score": -0.5294,
-      "congress_score": -7.3595,
-      "congress_boost": -0.1039
+      "net_flow_score": -0.5,
+      "congress_score": -7.288,
+      "congress_boost": -0.0932
     },
     "MCD": {
       "symbol": "MCD",
       "buy_count": 7,
-      "sell_count": 8,
+      "sell_count": 7,
       "buy_notional_est": 4243253.55,
-      "sell_notional_est": 6383254.05,
+      "sell_notional_est": 6347503.5,
       "politicians": [
         "Donald J Trump",
         "Pete Sessions",
@@ -779,9 +779,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-19",
-      "net_flow_score": -0.0667,
-      "congress_score": -3.78,
-      "congress_boost": 0.433
+      "net_flow_score": 0.0,
+      "congress_score": -3.7085,
+      "congress_boost": 0.4437
     },
     "CMCSA": {
       "symbol": "CMCSA",
@@ -1074,9 +1074,9 @@
     },
     "JPM": {
       "symbol": "JPM",
-      "buy_count": 5,
+      "buy_count": 4,
       "sell_count": 2,
-      "buy_notional_est": 482502.6000000001,
+      "buy_notional_est": 290002.05000000005,
       "sell_notional_est": 407501.0,
       "politicians": [
         "Donald J Trump",
@@ -1114,20 +1114,13 @@
           "filing_date": "2026-09-22",
           "amount_label": "$15,001 - $50,000",
           "weight": 1.0
-        },
-        {
-          "politician": "Rohit Khanna",
-          "date": "2026-08-27",
-          "filing_date": "2026-09-04",
-          "amount_label": "$100,001 - $250,000",
-          "weight": 1.1
         }
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-19",
-      "net_flow_score": 0.4286,
-      "congress_score": 0.65,
-      "congress_boost": 1.0975
+      "net_flow_score": 0.3333,
+      "congress_score": 0.265,
+      "congress_boost": 1.0397
     },
     "MSI": {
       "symbol": "MSI",
@@ -1156,10 +1149,10 @@
     },
     "QCOM": {
       "symbol": "QCOM",
-      "buy_count": 2,
-      "sell_count": 4,
-      "buy_notional_est": 71501.1,
-      "sell_notional_est": 275752.05,
+      "buy_count": 1,
+      "sell_count": 3,
+      "buy_notional_est": 35750.55,
+      "sell_notional_est": 240001.5,
       "politicians": [
         "Donald J Trump",
         "Rohit Khanna"
@@ -1174,18 +1167,11 @@
           "filing_date": "2026-10-07",
           "amount_label": "$15,001 - $50,000",
           "weight": 1.1
-        },
-        {
-          "politician": "Rohit Khanna",
-          "date": "2026-08-24",
-          "filing_date": "2026-09-04",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
         }
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-19",
-      "net_flow_score": -0.3333,
+      "net_flow_score": -0.5,
       "congress_score": 0.0915,
       "congress_boost": 1.0137
     },
@@ -2228,9 +2214,9 @@
     "TSLA": {
       "symbol": "TSLA",
       "buy_count": 4,
-      "sell_count": 5,
+      "sell_count": 4,
       "buy_notional_est": 418252.05,
-      "sell_notional_est": 208252.55,
+      "sell_notional_est": 172502.0,
       "politicians": [
         "Donald J Trump",
         "Pete Sessions",
@@ -2271,9 +2257,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-19",
-      "net_flow_score": -0.1111,
-      "congress_score": 0.92,
-      "congress_boost": 1.138
+      "net_flow_score": 0.0,
+      "congress_score": 0.9915,
+      "congress_boost": 1.1487
     },
     "CME": {
       "symbol": "CME",
@@ -2530,9 +2516,9 @@
     },
     "ORCL": {
       "symbol": "ORCL",
-      "buy_count": 5,
+      "buy_count": 4,
       "sell_count": 5,
-      "buy_notional_est": 493252.55,
+      "buy_notional_est": 457502.0,
       "sell_notional_est": 3318252.55,
       "politicians": [
         "Donald J Trump",
@@ -2569,20 +2555,13 @@
           "filing_date": "2026-10-08",
           "amount_label": "$15,001 - $50,000",
           "weight": 1.0
-        },
-        {
-          "politician": "Rohit Khanna",
-          "date": "2026-08-03",
-          "filing_date": "2026-09-04",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
         }
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-19",
-      "net_flow_score": 0.0,
-      "congress_score": -5.15,
-      "congress_boost": 0.2275
+      "net_flow_score": -0.1111,
+      "congress_score": -5.2215,
+      "congress_boost": 0.2168
     },
     "IBM": {
       "symbol": "IBM",
@@ -2912,9 +2891,9 @@
     },
     "WFC": {
       "symbol": "WFC",
-      "buy_count": 5,
+      "buy_count": 4,
       "sell_count": 0,
-      "buy_notional_est": 595752.65,
+      "buy_notional_est": 513252.10000000003,
       "sell_notional_est": 0.0,
       "politicians": [
         "Donald J Trump",
@@ -2952,13 +2931,6 @@
           "filing_date": "2026-09-21",
           "amount_label": "$15,001 - $50,000",
           "weight": 1.0
-        },
-        {
-          "politician": "Rohit Khanna",
-          "date": "2026-08-27",
-          "filing_date": "2026-09-04",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.1
         }
       ],
       "pelosi_buy": false,
@@ -3167,9 +3139,9 @@
     },
     "AVGO": {
       "symbol": "AVGO",
-      "buy_count": 3,
+      "buy_count": 2,
       "sell_count": 3,
-      "buy_notional_est": 443251.55,
+      "buy_notional_est": 407501.0,
       "sell_notional_est": 960751.55,
       "politicians": [
         "Donald J Trump",
@@ -3192,20 +3164,13 @@
           "filing_date": "2026-09-22",
           "amount_label": "$250,001 - $500,000",
           "weight": 1.0
-        },
-        {
-          "politician": "Rohit Khanna",
-          "date": "2026-08-03",
-          "filing_date": "2026-09-04",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
         }
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-19",
-      "net_flow_score": 0.0,
-      "congress_score": -0.535,
-      "congress_boost": 0.9197
+      "net_flow_score": -0.2,
+      "congress_score": -0.6065,
+      "congress_boost": 0.909
     },
     "TT": {
       "symbol": "TT",
@@ -4514,9 +4479,9 @@
     "NEW": {
       "symbol": "NEW",
       "buy_count": 2,
-      "sell_count": 1,
+      "sell_count": 0,
       "buy_notional_est": 71501.1,
-      "sell_notional_est": 35750.55,
+      "sell_notional_est": 0.0,
       "politicians": [
         "Rohit Khanna"
       ],
@@ -4541,9 +4506,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-05",
-      "net_flow_score": 0.3333,
-      "congress_score": 0.5715,
-      "congress_boost": 1.0857
+      "net_flow_score": 1.0,
+      "congress_score": 0.643,
+      "congress_boost": 1.0964
     },
     "AXP": {
       "symbol": "AXP",
@@ -11646,9 +11611,9 @@
     "CNC": {
       "symbol": "CNC",
       "buy_count": 1,
-      "sell_count": 1,
+      "sell_count": 0,
       "buy_notional_est": 32500.5,
-      "sell_notional_est": 35750.55,
+      "sell_notional_est": 0.0,
       "politicians": [
         "Donald J Trump",
         "Rohit Khanna"
@@ -11667,9 +11632,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-09-22",
-      "net_flow_score": 0.0,
-      "congress_score": 0.4935,
-      "congress_boost": 1.074
+      "net_flow_score": 1.0,
+      "congress_score": 0.565,
+      "congress_boost": 1.0848
     },
     "AGNT": {
       "symbol": "AGNT",
@@ -12563,140 +12528,14 @@
       "net_flow_score": -1.0,
       "congress_score": -0.065,
       "congress_boost": 0.9902
-    },
-    "MSB": {
-      "symbol": "MSB",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Gilbert Cisneros"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Gilbert Cisneros",
-          "date": "2026-07-31",
-          "filing_date": "2026-09-04",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-04",
-      "net_flow_score": 1.0,
-      "congress_score": 0.065,
-      "congress_boost": 1.0097
-    },
-    "CRNX": {
-      "symbol": "CRNX",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Gilbert Cisneros"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-04",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "ALKS": {
-      "symbol": "ALKS",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Gilbert Cisneros"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Gilbert Cisneros",
-          "date": "2026-07-30",
-          "filing_date": "2026-09-04",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-04",
-      "net_flow_score": 1.0,
-      "congress_score": 0.065,
-      "congress_boost": 1.0097
-    },
-    "BABA": {
-      "symbol": "BABA",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 175000.5,
-      "politicians": [
-        "Gilbert Cisneros"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-04",
-      "net_flow_score": -1.0,
-      "congress_score": -0.35,
-      "congress_boost": 0.9475
-    },
-    "SFM": {
-      "symbol": "SFM",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Gilbert Cisneros"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Gilbert Cisneros",
-          "date": "2026-07-16",
-          "filing_date": "2026-09-04",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-04",
-      "net_flow_score": 1.0,
-      "congress_score": 0.065,
-      "congress_boost": 1.0097
-    },
-    "FN": {
-      "symbol": "FN",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Gilbert Cisneros"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-04",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
     }
   },
   "leaderboard": [
     {
       "politician": "Rohit Khanna",
-      "buys": 26,
-      "sells": 23,
-      "unique_symbols": 28,
+      "buys": 19,
+      "sells": 16,
+      "unique_symbols": 26,
       "weight": 1.1,
       "notable": true
     },
@@ -12734,9 +12573,9 @@
     },
     {
       "politician": "Gilbert Cisneros",
-      "buys": 14,
-      "sells": 18,
-      "unique_symbols": 26,
+      "buys": 10,
+      "sells": 15,
+      "unique_symbols": 20,
       "weight": 1.0,
       "notable": false
     },
@@ -13831,202 +13670,6 @@
       "filing_date": "2026-09-14",
       "amount_mid_usd": 750000.5,
       "amount_label": "$500,001 - $1,000,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g128",
-      "symbol": "JPM",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-08-27",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 175000.5,
-      "amount_label": "$100,001 - $250,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g77",
-      "symbol": "WFC",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-08-27",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g78",
-      "symbol": "QCOM",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-08-24",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g50",
-      "symbol": "CNC",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-08-10",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g49",
-      "symbol": "QCOM",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-08-10",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g48",
-      "symbol": "MCD",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-08-10",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g16",
-      "symbol": "MSFT",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-08-10",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g185",
-      "symbol": "NEW",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-08-03",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g184",
-      "symbol": "TSLA",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-08-03",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g183",
-      "symbol": "PEP",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-08-03",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g182",
-      "symbol": "HD",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-08-03",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g131",
-      "symbol": "AVGO",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-08-03",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g130",
-      "symbol": "ORCL",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-08-03",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g129",
-      "symbol": "MSFT",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-08-03",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
       "is_late": false,
       "source": "kadoa_congress_monitor"
     }

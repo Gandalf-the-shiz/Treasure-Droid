@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03T10:16:51Z",
+  "generatedAt": "2026-12-04T10:13:16Z",
   "leaderboard": [
     {
       "politician": "Rohit Khanna",
-      "buys": 26,
-      "sells": 23,
-      "unique_symbols": 28,
+      "buys": 19,
+      "sells": 16,
+      "unique_symbols": 26,
       "weight": 1.1,
       "notable": true
     },
@@ -43,9 +43,9 @@
     },
     {
       "politician": "Gilbert Cisneros",
-      "buys": 14,
-      "sells": 18,
-      "unique_symbols": 26,
+      "buys": 10,
+      "sells": 15,
+      "unique_symbols": 20,
       "weight": 1.0,
       "notable": false
     },
