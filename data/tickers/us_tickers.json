@@ -2,14 +2,14 @@
   "metadata": {
     "source": "SEC EDGAR",
     "url": "https://www.sec.gov/files/company_tickers_exchange.json",
-    "fetchedAt": "2026-11-29T00:06:29Z",
-    "totalTickers": 7178,
+    "fetchedAt": "2026-12-06T00:06:42Z",
+    "totalTickers": 7153,
     "exchanges": {
-      "NYSE": 2825,
-      "NASDAQ": 4353
+      "NYSE": 2817,
+      "NASDAQ": 4336
     },
     "sectors": {
-      "Other": 7178
+      "Other": 7153
     }
   },
   "tickers": [
@@ -562,14 +562,6 @@
       "name": "ARCH CAPITAL GROUP LTD.",
       "cik": "0000947484",
       "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "ACH",
-      "name": "ACCENDRA HEALTH INC/VA/",
-      "cik": "0000075252",
-      "exchange": "NYSE",
       "sector": "Other",
       "sicCode": null
     },
@@ -1738,6 +1730,14 @@
       "name": "ARGAN INC",
       "cik": "0000100591",
       "exchange": "NYSE",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
+      "symbol": "AGXI",
+      "name": "Athena Technology Acquisition Corp. II",
+      "cik": "0001882198",
+      "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
     },
@@ -2951,14 +2951,6 @@
     },
     {
       "symbol": "AMPG",
-      "name": "AmpliTech Group, Inc.",
-      "cik": "0001518461",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "AMPGZ",
       "name": "AmpliTech Group, Inc.",
       "cik": "0001518461",
       "exchange": "NASDAQ",
@@ -5159,7 +5151,7 @@
     },
     {
       "symbol": "AVZO",
-      "name": "Rallybio Corp",
+      "name": "Avenzo Therapeutics, Inc.",
       "cik": "0001739410",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -6318,14 +6310,6 @@
       "sicCode": null
     },
     {
-      "symbol": "BEATW",
-      "name": "HeartBeam, Inc.",
-      "cik": "0001779372",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "BEBE",
       "name": "TGE Value Creative Solutions Corp",
       "cik": "0002079933",
@@ -6514,6 +6498,14 @@
       "name": "BREAD FINANCIAL HOLDINGS, INC.",
       "cik": "0001101215",
       "exchange": "NYSE",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
+      "symbol": "BFLR",
+      "name": "BLUEFLARE, INC.",
+      "cik": "0001602409",
+      "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
     },
@@ -7038,14 +7030,6 @@
       "sicCode": null
     },
     {
-      "symbol": "BIPC",
-      "name": "Brookfield Infrastructure Corp",
-      "cik": "0001788348",
-      "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "BIPH",
       "name": "Brookfield Infrastructure Partners L.P.",
       "cik": "0001406234",
@@ -7202,38 +7186,6 @@
       "name": "BUCKLE INC",
       "cik": "0000885245",
       "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "BKH",
-      "name": "Bright Horizon Energy Corp",
-      "cik": "0001130464",
-      "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "BKHA",
-      "name": "Vesicor Therapeutics Holdings, Inc.",
-      "cik": "0002000775",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "BKHAR",
-      "name": "Vesicor Therapeutics Holdings, Inc.",
-      "cik": "0002000775",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "BKHAU",
-      "name": "Vesicor Therapeutics Holdings, Inc.",
-      "cik": "0002000775",
-      "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
     },
@@ -7623,7 +7575,7 @@
     },
     {
       "symbol": "BMMX",
-      "name": "Black Mammoth Metals Corp",
+      "name": "Black Mammoth Metals Corp.",
       "cik": "0001929908",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -7703,8 +7655,8 @@
     },
     {
       "symbol": "BN",
-      "name": "BROOKFIELD Corp /ON/",
-      "cik": "0001001085",
+      "name": "Brookfield Corp Ltd.",
+      "cik": "0002161815",
       "exchange": "NYSE",
       "sector": "Other",
       "sicCode": null
@@ -8655,14 +8607,6 @@
     },
     {
       "symbol": "BTBD",
-      "name": "BT Brands, Inc.",
-      "cik": "0001718224",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "BTBDW",
       "name": "BT Brands, Inc.",
       "cik": "0001718224",
       "exchange": "NASDAQ",
@@ -11494,14 +11438,6 @@
       "sicCode": null
     },
     {
-      "symbol": "CLGN",
-      "name": "CollPlant Biotechnologies Ltd",
-      "cik": "0001631487",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "CLH",
       "name": "CLEAN HARBORS INC",
       "cik": "0000822818",
@@ -11695,7 +11631,7 @@
     },
     {
       "symbol": "CLYD",
-      "name": "BEACON TOPCO, INC.",
+      "name": "Clywedog Therapeutics Holdings, Inc.",
       "cik": "0002094256",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -12918,6 +12854,14 @@
       "sicCode": null
     },
     {
+      "symbol": "CREG",
+      "name": "Smart Powerr Corp.",
+      "cik": "0000721693",
+      "exchange": "NASDAQ",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
       "symbol": "CRESY",
       "name": "CRESUD INC",
       "cik": "0001034957",
@@ -13911,7 +13855,7 @@
     },
     {
       "symbol": "CWT",
-      "name": "CALIFORNIA WATER SERVICE GROUP",
+      "name": "Watermark Utilities",
       "cik": "0001035201",
       "exchange": "NYSE",
       "sector": "Other",
@@ -16143,7 +16087,7 @@
     },
     {
       "symbol": "EBMT",
-      "name": "Eagle Bancorp Montana, Inc.",
+      "name": "Opportunity Bancorp, Inc.",
       "cik": "0001478454",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -16857,6 +16801,22 @@
       "symbol": "ELPW",
       "name": "Elong Power Holding Ltd.",
       "cik": "0002015691",
+      "exchange": "NASDAQ",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
+      "symbol": "ELRY",
+      "name": "Elroy Air, Inc.",
+      "cik": "0002088805",
+      "exchange": "NASDAQ",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
+      "symbol": "ELRYW",
+      "name": "Elroy Air, Inc.",
+      "cik": "0002088805",
       "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
@@ -18159,7 +18119,7 @@
     },
     {
       "symbol": "EVRL",
-      "name": "Melar Acquisition Corp. I/Cayman",
+      "name": "Everli Global Holdings Inc.",
       "cik": "0002016221",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -18167,7 +18127,7 @@
     },
     {
       "symbol": "EVRLW",
-      "name": "Melar Acquisition Corp. I/Cayman",
+      "name": "Everli Global Holdings Inc.",
       "cik": "0002016221",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -18638,6 +18598,14 @@
       "sicCode": null
     },
     {
+      "symbol": "FBLLU",
+      "name": "Football Manager SPAC Inc.",
+      "cik": "0002133939",
+      "exchange": "NASDAQ",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
       "symbol": "FBNC",
       "name": "FIRST BANCORP /NC/",
       "cik": "0000811589",
@@ -18921,6 +18889,14 @@
       "symbol": "FDUS",
       "name": "FIDUS INVESTMENT Corp",
       "cik": "0001513363",
+      "exchange": "NASDAQ",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
+      "symbol": "FDVS",
+      "name": "Foodverse Holding Ltd",
+      "cik": "0002074123",
       "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
@@ -19903,7 +19879,7 @@
     },
     {
       "symbol": "FNGR",
-      "name": "FingerMotion, Inc.",
+      "name": "BLUEFLARE, INC.",
       "cik": "0001602409",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -21023,7 +20999,7 @@
     },
     {
       "symbol": "GAIN",
-      "name": "GLADSTONE INVESTMENT CORPORATIONDE",
+      "name": "GLADSTONE INVESTMENT CORPORATION\\DE",
       "cik": "0001321741",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -21031,7 +21007,7 @@
     },
     {
       "symbol": "GAING",
-      "name": "GLADSTONE INVESTMENT CORPORATIONDE",
+      "name": "GLADSTONE INVESTMENT CORPORATION\\DE",
       "cik": "0001321741",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -21039,7 +21015,7 @@
     },
     {
       "symbol": "GAINI",
-      "name": "GLADSTONE INVESTMENT CORPORATIONDE",
+      "name": "GLADSTONE INVESTMENT CORPORATION\\DE",
       "cik": "0001321741",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -21047,7 +21023,7 @@
     },
     {
       "symbol": "GAINZ",
-      "name": "GLADSTONE INVESTMENT CORPORATIONDE",
+      "name": "GLADSTONE INVESTMENT CORPORATION\\DE",
       "cik": "0001321741",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -22887,7 +22863,7 @@
     },
     {
       "symbol": "GRDX",
-      "name": "GridAI Technologies Corp.",
+      "name": "GridAI Power Corp.",
       "cik": "0001604191",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -23990,14 +23966,6 @@
       "sicCode": null
     },
     {
-      "symbol": "HCTI",
-      "name": "Healthcare Triangle, Inc.",
-      "cik": "0001839285",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "HCWB",
       "name": "HCW Biologics Inc.",
       "cik": "0001828673",
@@ -25070,6 +25038,14 @@
       "sicCode": null
     },
     {
+      "symbol": "HTOEU",
+      "name": "H2O AMERICA",
+      "cik": "0000766829",
+      "exchange": "NASDAQ",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
       "symbol": "HTOO",
       "name": "Fusion Fuel Green PLC",
       "cik": "0001819794",
@@ -25641,14 +25617,6 @@
       "symbol": "IBN",
       "name": "ICICI BANK LTD",
       "cik": "0001103838",
-      "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "IBO",
-      "name": "IMPACT BIOMEDICAL INC.",
-      "cik": "0001834105",
       "exchange": "NYSE",
       "sector": "Other",
       "sicCode": null
@@ -26950,30 +26918,6 @@
       "sicCode": null
     },
     {
-      "symbol": "IPFX",
-      "name": "Inflection Point Acquisition Corp. VI",
-      "cik": "0002102041",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "IPFXU",
-      "name": "Inflection Point Acquisition Corp. VI",
-      "cik": "0002102041",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "IPFXW",
-      "name": "Inflection Point Acquisition Corp. VI",
-      "cik": "0002102041",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "IPGP",
       "name": "IPG PHOTONICS CORP",
       "cik": "0001111928",
@@ -27095,7 +27039,7 @@
     },
     {
       "symbol": "IPXG",
-      "name": "Inflection Point Acquisition Corp. VII",
+      "name": "Elroy Air, Inc.",
       "cik": "0002088805",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -27103,7 +27047,7 @@
     },
     {
       "symbol": "IPXGU",
-      "name": "Inflection Point Acquisition Corp. VII",
+      "name": "Elroy Air, Inc.",
       "cik": "0002088805",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -27111,7 +27055,7 @@
     },
     {
       "symbol": "IPXGW",
-      "name": "Inflection Point Acquisition Corp. VII",
+      "name": "Elroy Air, Inc.",
       "cik": "0002088805",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -27394,14 +27338,6 @@
       "name": "ITG, Inc./DE/",
       "cik": "0002110117",
       "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "ITGR",
-      "name": "Integer Holdings Corp",
-      "cik": "0001114483",
-      "exchange": "NYSE",
       "sector": "Other",
       "sicCode": null
     },
@@ -27919,7 +27855,7 @@
     },
     {
       "symbol": "JGH",
-      "name": "Nuveen Global High Income Fund",
+      "name": "Nuveen Global Credit Income Fund",
       "cik": "0001615905",
       "exchange": "NYSE",
       "sector": "Other",
@@ -29030,30 +28966,6 @@
       "sicCode": null
     },
     {
-      "symbol": "KOYN",
-      "name": "First Digital Acquisition Corp Ltd.",
-      "cik": "0002068454",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "KOYNU",
-      "name": "First Digital Acquisition Corp Ltd.",
-      "cik": "0002068454",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "KOYNW",
-      "name": "First Digital Acquisition Corp Ltd.",
-      "cik": "0002068454",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "KPET",
       "name": "KPET Ultra Paceline Corp",
       "cik": "0002095297",
@@ -29290,14 +29202,6 @@
       "name": "KEY TRONIC CORP",
       "cik": "0000719733",
       "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "KTF",
-      "name": "DWS MUNICIPAL INCOME TRUST",
-      "cik": "0000839533",
-      "exchange": "NYSE",
       "sector": "Other",
       "sicCode": null
     },
@@ -31318,14 +31222,6 @@
       "sicCode": null
     },
     {
-      "symbol": "LXFR",
-      "name": "LUXFER HOLDINGS PLC",
-      "cik": "0001096056",
-      "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "LXRX",
       "name": "LEXICON PHARMACEUTICALS, INC.",
       "cik": "0001062822",
@@ -31482,30 +31378,6 @@
       "name": "MACERICH CO",
       "cik": "0000912242",
       "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "MACI",
-      "name": "Melar Acquisition Corp. I/Cayman",
-      "cik": "0002016221",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "MACIU",
-      "name": "Melar Acquisition Corp. I/Cayman",
-      "cik": "0002016221",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "MACIW",
-      "name": "Melar Acquisition Corp. I/Cayman",
-      "cik": "0002016221",
-      "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
     },
@@ -32313,14 +32185,6 @@
       "symbol": "MEOH",
       "name": "METHANEX CORP",
       "cik": "0000886977",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "MERC",
-      "name": "MERCER INTERNATIONAL INC.",
-      "cik": "0001333274",
       "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
@@ -35599,7 +35463,7 @@
     },
     {
       "symbol": "NG",
-      "name": "NOVAGOLD RESOURCES INC",
+      "name": "NovaGold Corp",
       "cik": "0001173420",
       "exchange": "NYSE",
       "sector": "Other",
@@ -35926,6 +35790,14 @@
       "sicCode": null
     },
     {
+      "symbol": "NLST",
+      "name": "NETLIST INC",
+      "cik": "0001282631",
+      "exchange": "NASDAQ",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
       "symbol": "NLY",
       "name": "ANNALY CAPITAL MANAGEMENT INC",
       "cik": "0001043219",
@@ -36095,14 +35967,6 @@
     },
     {
       "symbol": "NMZ",
-      "name": "NUVEEN MUNICIPAL HIGH INCOME OPPORTUNITY FUND",
-      "cik": "0001266585",
-      "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "NMZ-RI",
       "name": "NUVEEN MUNICIPAL HIGH INCOME OPPORTUNITY FUND",
       "cik": "0001266585",
       "exchange": "NYSE",
@@ -36375,7 +36239,7 @@
     },
     {
       "symbol": "NPCT",
-      "name": "Nuveen Core Plus Impact Fund",
+      "name": "Nuveen Credit & Impact Bond Fund",
       "cik": "0001835068",
       "exchange": "NYSE",
       "sector": "Other",
@@ -36758,6 +36622,14 @@
       "sicCode": null
     },
     {
+      "symbol": "NTH",
+      "name": "Kensington Capital Acquisition Corp. VI",
+      "cik": "0002102713",
+      "exchange": "NYSE",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
       "symbol": "NTHI",
       "name": "NEONC TECHNOLOGIES HOLDINGS, INC.",
       "cik": "0001979414",
@@ -37063,8 +36935,8 @@
     },
     {
       "symbol": "NVGS",
-      "name": "Navigator Holdings Ltd.",
-      "cik": "0001581804",
+      "name": "Navigator Gas plc",
+      "cik": "0002152859",
       "exchange": "NYSE",
       "sector": "Other",
       "sicCode": null
@@ -37177,14 +37049,6 @@
       "symbol": "NWCLW",
       "name": "newcleo plc",
       "cik": "0002131813",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "NWE",
-      "name": "NorthWestern Energy Group, Inc.",
-      "cik": "0001993004",
       "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
@@ -37569,6 +37433,14 @@
       "symbol": "OBIO",
       "name": "Orchestra BioMed Holdings, Inc.",
       "cik": "0001814114",
+      "exchange": "NASDAQ",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
+      "symbol": "OBMT",
+      "name": "Opportunity Bancorp, Inc.",
+      "cik": "0001478454",
       "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
@@ -38470,30 +38342,6 @@
       "sicCode": null
     },
     {
-      "symbol": "OPENL",
-      "name": "Opendoor Technologies Inc.",
-      "cik": "0001801169",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "OPENW",
-      "name": "Opendoor Technologies Inc.",
-      "cik": "0001801169",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "OPENZ",
-      "name": "Opendoor Technologies Inc.",
-      "cik": "0001801169",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "OPFI",
       "name": "OppFi Inc.",
       "cik": "0001818502",
@@ -38511,7 +38359,7 @@
     },
     {
       "symbol": "OPHI",
-      "name": "CollPlant Biotechnologies Ltd",
+      "name": "OptiPhi Computing Ltd.",
       "cik": "0001631487",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -39511,7 +39359,7 @@
     },
     {
       "symbol": "PASG",
-      "name": "Passage BIO, Inc.",
+      "name": "Remix Therapeutics, Inc.",
       "cik": "0001787297",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -39759,8 +39607,8 @@
     },
     {
       "symbol": "PBT",
-      "name": "PERMIAN BASIN ROYALTY TRUST",
-      "cik": "0000319654",
+      "name": "PBT Land & Minerals, Inc.",
+      "cik": "0002142855",
       "exchange": "NYSE",
       "sector": "Other",
       "sicCode": null
@@ -39882,14 +39730,6 @@
       "name": "PIMCO CALIFORNIA MUNICIPAL INCOME FUND",
       "cik": "0001140411",
       "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "PCRX",
-      "name": "Pacira BioSciences, Inc.",
-      "cik": "0001396814",
-      "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
     },
@@ -40814,14 +40654,6 @@
       "sicCode": null
     },
     {
-      "symbol": "PLCE",
-      "name": "Childrens Place, Inc.",
-      "cik": "0001041859",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "PLCI",
       "name": "Pelican Acquisition II Corp",
       "cik": "0002122392",
@@ -41426,6 +41258,14 @@
       "name": "Post Holdings, Inc.",
       "cik": "0001530950",
       "exchange": "NYSE",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
+      "symbol": "POWB",
+      "name": "POWERBANK Corp",
+      "cik": "0002011053",
+      "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
     },
@@ -42166,14 +42006,6 @@
       "sicCode": null
     },
     {
-      "symbol": "PTLE",
-      "name": "PTL Ltd",
-      "cik": "0002016337",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "PTLO",
       "name": "Portillo's Inc.",
       "cik": "0001871509",
@@ -42678,6 +42510,14 @@
       "sicCode": null
     },
     {
+      "symbol": "QSPC",
+      "name": "Quantum Space, Inc.",
+      "cik": "0002145371",
+      "exchange": "NYSE",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
       "symbol": "QSR",
       "name": "Restaurant Brands International Inc.",
       "cik": "0001618756",
@@ -42874,6 +42714,14 @@
       "name": "Ferrari N.V.",
       "cik": "0001648416",
       "exchange": "NYSE",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
+      "symbol": "RACV",
+      "name": "Research Alliance Corp V",
+      "cik": "0002137779",
+      "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
     },
@@ -44118,14 +43966,6 @@
       "sicCode": null
     },
     {
-      "symbol": "RLYB",
-      "name": "Rallybio Corp",
-      "cik": "0001739410",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "RM",
       "name": "Regional Management Corp.",
       "cik": "0001519401",
@@ -44265,6 +44105,14 @@
       "symbol": "RMTI",
       "name": "ROCKWELL MEDICAL, INC.",
       "cik": "0001041024",
+      "exchange": "NASDAQ",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
+      "symbol": "RMTX",
+      "name": "Remix Therapeutics, Inc.",
+      "cik": "0001787297",
       "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
@@ -45249,14 +45097,6 @@
       "symbol": "SAFT",
       "name": "SAFETY INSURANCE GROUP INC",
       "cik": "0001172052",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "SAFX",
-      "name": "XCF Global, Inc.",
-      "cik": "0002019793",
       "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
@@ -47103,7 +46943,7 @@
     },
     {
       "symbol": "SLE",
-      "name": "Super League Enterprise, Inc.",
+      "name": "Superplanet, Inc.",
       "cik": "0001621672",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -48654,14 +48494,6 @@
       "sicCode": null
     },
     {
-      "symbol": "SSTI",
-      "name": "SOUNDTHINKING, INC.",
-      "cik": "0001351636",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "SSTK",
       "name": "Shutterstock, Inc.",
       "cik": "0001549346",
@@ -48871,14 +48703,6 @@
     },
     {
       "symbol": "STLN",
-      "name": "Starling Oncology, Inc.",
-      "cik": "0001799191",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "STLNW",
       "name": "Starling Oncology, Inc.",
       "cik": "0001799191",
       "exchange": "NASDAQ",
@@ -49177,6 +49001,14 @@
       "symbol": "SUNS",
       "name": "Sunrise Realty Trust, Inc.",
       "cik": "0002012706",
+      "exchange": "NASDAQ",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
+      "symbol": "SUPA",
+      "name": "Superplanet, Inc.",
+      "cik": "0001621672",
       "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
@@ -53031,7 +52863,7 @@
     },
     {
       "symbol": "USB",
-      "name": "US BANCORP \\DE\\",
+      "name": "US BANCORP DE",
       "cik": "0000036104",
       "exchange": "NYSE",
       "sector": "Other",
@@ -53039,7 +52871,7 @@
     },
     {
       "symbol": "USB-PS",
-      "name": "US BANCORP \\DE\\",
+      "name": "US BANCORP DE",
       "cik": "0000036104",
       "exchange": "NYSE",
       "sector": "Other",
@@ -53222,14 +53054,6 @@
       "sicCode": null
     },
     {
-      "symbol": "UTZ",
-      "name": "Utz Brands, Inc.",
-      "cik": "0001739566",
-      "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "UUP",
       "name": "Invesco DB US Dollar Index Bullish Fund",
       "cik": "0001383151",
@@ -53382,14 +53206,6 @@
       "sicCode": null
     },
     {
-      "symbol": "VAL-WT",
-      "name": "Valaris Ltd",
-      "cik": "0000314808",
-      "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "VALE",
       "name": "Vale S.A.",
       "cik": "0000917851",
@@ -53457,14 +53273,6 @@
       "symbol": "VBNB",
       "name": "VanEck BNB ETF",
       "cik": "0002066824",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "VBNK",
-      "name": "VersaBank",
-      "cik": "0001690639",
       "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
@@ -54351,7 +54159,7 @@
     },
     {
       "symbol": "VRDN",
-      "name": "Viridian Therapeutics, Inc.DE",
+      "name": "Viridian Therapeutics, Inc.\\DE",
       "cik": "0001590750",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -54641,14 +54449,6 @@
       "symbol": "VUZI",
       "name": "Vuzix Corp",
       "cik": "0001463972",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "VVOS",
-      "name": "Vivos Therapeutics, Inc.",
-      "cik": "0001716166",
       "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
