@@ -1,6 +1,6 @@
 {
   "date": "2016-11-30",
-  "generatedAt": "2026-11-29T05:12:09Z",
+  "generatedAt": "2026-12-06T05:11:09Z",
   "fredApiAvailable": false,
   "series": {
     "DFF": 0.31,
@@ -8,7 +8,7 @@
     "VIXCLS": 13.33,
     "UMCSENT": 93.8,
     "ICSA": 255000.0,
-    "SP500": 2198.81,
+    "SP500": 4500.0,
     "M2SL": 13214.2,
     "T10Y3M": 1.89,
     "BAMLH0A0HYM2": 4.0,
@@ -42,7 +42,7 @@
     "macro_unrate_norm": 0.7571,
     "macro_cpi_norm": 0.0,
     "macro_indpro_norm": 0.3627,
-    "macro_sp500_norm": 0.0,
+    "macro_sp500_norm": 0.5,
     "macro_m2_norm": 0.0
   }
 }
