@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:13:16Z",
+  "generatedAt": "2026-12-07T10:13:18Z",
   "leaderboard": [
     {
       "politician": "Rohit Khanna",
@@ -60,8 +60,8 @@
     {
       "politician": "Harriet Hageman",
       "buys": 4,
-      "sells": 6,
-      "unique_symbols": 7,
+      "sells": 7,
+      "unique_symbols": 8,
       "weight": 1.0,
       "notable": false
     },
@@ -78,6 +78,22 @@
       "buys": 3,
       "sells": 1,
       "unique_symbols": 4,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
+      "politician": "Sheri Biggs",
+      "buys": 2,
+      "sells": 1,
+      "unique_symbols": 2,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
+      "politician": "William R. Keating",
+      "buys": 1,
+      "sells": 8,
+      "unique_symbols": 9,
       "weight": 1.0,
       "notable": false
     },
@@ -114,14 +130,6 @@
       "notable": false
     },
     {
-      "politician": "Sheri Biggs",
-      "buys": 1,
-      "sells": 1,
-      "unique_symbols": 1,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
       "politician": "A. Mitchell",
       "buys": 1,
       "sells": 0,
@@ -141,6 +149,46 @@
       "politician": "Maria Elvira Salazar",
       "buys": 1,
       "sells": 1,
+      "unique_symbols": 2,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
+      "politician": "Scott A Kupor",
+      "buys": 0,
+      "sells": 11,
+      "unique_symbols": 7,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
+      "politician": "Christopher Phelan",
+      "buys": 0,
+      "sells": 3,
+      "unique_symbols": 3,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
+      "politician": "Walter J Clayton",
+      "buys": 0,
+      "sells": 23,
+      "unique_symbols": 23,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
+      "politician": "Debbie Dingell",
+      "buys": 0,
+      "sells": 1,
+      "unique_symbols": 1,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
+      "politician": "John W Hickenlooper",
+      "buys": 0,
+      "sells": 3,
       "unique_symbols": 2,
       "weight": 1.0,
       "notable": false
@@ -206,14 +254,6 @@
       "buys": 0,
       "sells": 2,
       "unique_symbols": 1,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Scott A Kupor",
-      "buys": 0,
-      "sells": 9,
-      "unique_symbols": 6,
       "weight": 1.0,
       "notable": false
     },
