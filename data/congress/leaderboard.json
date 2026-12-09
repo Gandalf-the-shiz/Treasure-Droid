@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:13:48Z",
+  "generatedAt": "2026-12-09T10:15:57Z",
   "leaderboard": [
     {
       "politician": "Rohit Khanna",
@@ -46,14 +46,6 @@
       "buys": 10,
       "sells": 15,
       "unique_symbols": 20,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "April McClain Delaney",
-      "buys": 5,
-      "sells": 36,
-      "unique_symbols": 33,
       "weight": 1.0,
       "notable": false
     },
@@ -146,14 +138,6 @@
       "notable": false
     },
     {
-      "politician": "Maria Elvira Salazar",
-      "buys": 1,
-      "sells": 1,
-      "unique_symbols": 2,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
       "politician": "Scott A Kupor",
       "buys": 0,
       "sells": 11,
@@ -166,6 +150,14 @@
       "buys": 0,
       "sells": 3,
       "unique_symbols": 3,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
+      "politician": "Greg Steube",
+      "buys": 0,
+      "sells": 1,
+      "unique_symbols": 1,
       "weight": 1.0,
       "notable": false
     },
@@ -291,22 +283,6 @@
     },
     {
       "politician": "John Boozman",
-      "buys": 0,
-      "sells": 1,
-      "unique_symbols": 1,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Cory A Booker",
-      "buys": 0,
-      "sells": 3,
-      "unique_symbols": 3,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Sean McMaster",
       "buys": 0,
       "sells": 1,
       "unique_symbols": 1,

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-08T10:13:48Z",
+  "generatedAt": "2026-12-09T10:15:57Z",
   "windowDays": 90,
-  "tradeCount": 1131,
-  "symbolCount": 526,
+  "tradeCount": 1085,
+  "symbolCount": 506,
   "bySymbol": {
     "OKTA": {
       "symbol": "OKTA",
@@ -158,6 +158,23 @@
       "net_flow_score": 0.0,
       "congress_score": -0.285,
       "congress_boost": 0.9573
+    },
+    "PNFP": {
+      "symbol": "PNFP",
+      "buy_count": 0,
+      "sell_count": 1,
+      "buy_notional_est": 0.0,
+      "sell_notional_est": 32500.5,
+      "politicians": [
+        "Greg Steube"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-04",
+      "net_flow_score": -1.0,
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
     },
     "CVS": {
       "symbol": "CVS",
@@ -371,14 +388,13 @@
     "NVDA": {
       "symbol": "NVDA",
       "buy_count": 5,
-      "sell_count": 5,
+      "sell_count": 4,
       "buy_notional_est": 1982502.5,
-      "sell_notional_est": 1940002.5,
+      "sell_notional_est": 1907502.0,
       "politicians": [
         "Walter J Clayton",
         "Donald J Trump",
-        "Pete Sessions",
-        "Cory A Booker"
+        "Pete Sessions"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -420,9 +436,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-12-03",
-      "net_flow_score": 0.0,
-      "congress_score": 0.085,
-      "congress_boost": 1.0128
+      "net_flow_score": 0.1111,
+      "congress_score": 0.15,
+      "congress_boost": 1.0225
     },
     "MSFT": {
       "symbol": "MSFT",
@@ -1015,14 +1031,13 @@
     "AMZN": {
       "symbol": "AMZN",
       "buy_count": 3,
-      "sell_count": 5,
+      "sell_count": 4,
       "buy_notional_est": 440001.5,
-      "sell_notional_est": 790002.5,
+      "sell_notional_est": 615002.0,
       "politicians": [
         "William R. Keating",
         "Donald J Trump",
-        "Pete Sessions",
-        "Cory A Booker"
+        "Pete Sessions"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -1050,9 +1065,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-12-01",
-      "net_flow_score": -0.25,
-      "congress_score": -0.7,
-      "congress_boost": 0.895
+      "net_flow_score": -0.1429,
+      "congress_score": -0.35,
+      "congress_boost": 0.9475
     },
     "ABBV": {
       "symbol": "ABBV",
@@ -1097,36 +1112,20 @@
     },
     "FWONK": {
       "symbol": "FWONK",
-      "buy_count": 2,
-      "sell_count": 2,
-      "buy_notional_est": 65001.0,
-      "sell_notional_est": 350001.0,
+      "buy_count": 0,
+      "sell_count": 1,
+      "buy_notional_est": 0.0,
+      "sell_notional_est": 175000.5,
       "politicians": [
-        "John W Hickenlooper",
-        "April McClain Delaney"
+        "John W Hickenlooper"
       ],
       "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "April McClain Delaney",
-          "date": "2026-08-07",
-          "filing_date": "2026-09-09",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        },
-        {
-          "politician": "April McClain Delaney",
-          "date": "2026-08-03",
-          "filing_date": "2026-09-09",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
+      "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-29",
-      "net_flow_score": 0.0,
-      "congress_score": -0.57,
-      "congress_boost": 0.9145
+      "net_flow_score": -1.0,
+      "congress_score": -0.35,
+      "congress_boost": 0.9475
     },
     "SIRI": {
       "symbol": "SIRI",
@@ -1764,14 +1763,13 @@
     "MCD": {
       "symbol": "MCD",
       "buy_count": 7,
-      "sell_count": 7,
+      "sell_count": 6,
       "buy_notional_est": 4243253.55,
-      "sell_notional_est": 6347503.5,
+      "sell_notional_est": 6315003.0,
       "politicians": [
         "Donald J Trump",
         "Pete Sessions",
-        "Rohit Khanna",
-        "Cory A Booker"
+        "Rohit Khanna"
       ],
       "notable_politicians": [
         "Rohit Khanna"
@@ -1815,9 +1813,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-19",
-      "net_flow_score": 0.0,
-      "congress_score": -3.7085,
-      "congress_boost": 0.4437
+      "net_flow_score": 0.0769,
+      "congress_score": -3.6435,
+      "congress_boost": 0.4535
     },
     "CMCSA": {
       "symbol": "CMCSA",
@@ -3923,20 +3921,19 @@
     "TDY": {
       "symbol": "TDY",
       "buy_count": 0,
-      "sell_count": 2,
+      "sell_count": 1,
       "buy_notional_est": 0.0,
-      "sell_notional_est": 65001.0,
+      "sell_notional_est": 32500.5,
       "politicians": [
-        "Donald J Trump",
-        "April McClain Delaney"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-19",
       "net_flow_score": -1.0,
-      "congress_score": -0.13,
-      "congress_boost": 0.9805
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
     },
     "LLY": {
       "symbol": "LLY",
@@ -4511,13 +4508,12 @@
     "ROL": {
       "symbol": "ROL",
       "buy_count": 1,
-      "sell_count": 2,
+      "sell_count": 1,
       "buy_notional_est": 175000.5,
-      "sell_notional_est": 107501.0,
+      "sell_notional_est": 32500.5,
       "politicians": [
         "Donald J Trump",
-        "Richard W. Allen",
-        "April McClain Delaney"
+        "Richard W. Allen"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -4531,9 +4527,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-19",
-      "net_flow_score": -0.3333,
-      "congress_score": 0.135,
-      "congress_boost": 1.0203
+      "net_flow_score": 0.0,
+      "congress_score": 0.285,
+      "congress_boost": 1.0428
     },
     "BA": {
       "symbol": "BA",
@@ -5967,20 +5963,19 @@
     "ITT": {
       "symbol": "ITT",
       "buy_count": 0,
-      "sell_count": 3,
+      "sell_count": 2,
       "buy_notional_est": 0.0,
-      "sell_notional_est": 440001.5,
+      "sell_notional_est": 65001.0,
       "politicians": [
-        "Gilbert Cisneros",
-        "April McClain Delaney"
+        "Gilbert Cisneros"
       ],
       "notable_politicians": [],
       "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-10-12",
       "net_flow_score": -1.0,
-      "congress_score": -0.88,
-      "congress_boost": 0.868
+      "congress_score": -0.13,
+      "congress_boost": 0.9805
     },
     "ON": {
       "symbol": "ON",
@@ -6758,12 +6753,11 @@
     "TDG": {
       "symbol": "TDG",
       "buy_count": 2,
-      "sell_count": 3,
+      "sell_count": 2,
       "buy_notional_est": 782501.0,
-      "sell_notional_est": 957501.5,
+      "sell_notional_est": 782501.0,
       "politicians": [
-        "Donald J Trump",
-        "April McClain Delaney"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -6784,9 +6778,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-10-08",
-      "net_flow_score": -0.2,
-      "congress_score": -0.35,
-      "congress_boost": 0.9475
+      "net_flow_score": 0.0,
+      "congress_score": 0.0,
+      "congress_boost": 1.0
     },
     "FLUT": {
       "symbol": "FLUT",
@@ -6953,20 +6947,19 @@
     "MKL": {
       "symbol": "MKL",
       "buy_count": 0,
-      "sell_count": 2,
+      "sell_count": 1,
       "buy_notional_est": 0.0,
-      "sell_notional_est": 207501.0,
+      "sell_notional_est": 32500.5,
       "politicians": [
-        "Donald J Trump",
-        "April McClain Delaney"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-10-08",
       "net_flow_score": -1.0,
-      "congress_score": -0.415,
-      "congress_boost": 0.9377
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
     },
     "RBA": {
       "symbol": "RBA",
@@ -7030,12 +7023,11 @@
     "CNM": {
       "symbol": "CNM",
       "buy_count": 1,
-      "sell_count": 1,
+      "sell_count": 0,
       "buy_notional_est": 32500.5,
-      "sell_notional_est": 175000.5,
+      "sell_notional_est": 0.0,
       "politicians": [
-        "Donald J Trump",
-        "April McClain Delaney"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -7049,9 +7041,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-10-08",
-      "net_flow_score": 0.0,
-      "congress_score": -0.285,
-      "congress_boost": 0.9573
+      "net_flow_score": 1.0,
+      "congress_score": 0.065,
+      "congress_boost": 1.0097
     },
     "AES": {
       "symbol": "AES",
@@ -7431,12 +7423,11 @@
     "TSCO": {
       "symbol": "TSCO",
       "buy_count": 1,
-      "sell_count": 1,
+      "sell_count": 0,
       "buy_notional_est": 32500.5,
-      "sell_notional_est": 32500.5,
+      "sell_notional_est": 0.0,
       "politicians": [
-        "Donald J Trump",
-        "April McClain Delaney"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -7450,9 +7441,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-10-08",
-      "net_flow_score": 0.0,
-      "congress_score": 0.0,
-      "congress_boost": 1.0
+      "net_flow_score": 1.0,
+      "congress_score": 0.065,
+      "congress_boost": 1.0097
     },
     "FISV": {
       "symbol": "FISV",
@@ -7600,20 +7591,19 @@
     "BRO": {
       "symbol": "BRO",
       "buy_count": 0,
-      "sell_count": 2,
+      "sell_count": 1,
       "buy_notional_est": 0.0,
-      "sell_notional_est": 207501.0,
+      "sell_notional_est": 32500.5,
       "politicians": [
-        "Donald J Trump",
-        "April McClain Delaney"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-10-08",
       "net_flow_score": -1.0,
-      "congress_score": -0.415,
-      "congress_boost": 0.9377
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
     },
     "FOXA": {
       "symbol": "FOXA",
@@ -7884,12 +7874,11 @@
     "EME": {
       "symbol": "EME",
       "buy_count": 1,
-      "sell_count": 2,
+      "sell_count": 1,
       "buy_notional_est": 175000.5,
-      "sell_notional_est": 550001.0,
+      "sell_notional_est": 375000.5,
       "politicians": [
-        "Donald J Trump",
-        "April McClain Delaney"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -7903,35 +7892,26 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-10-08",
-      "net_flow_score": -0.3333,
-      "congress_score": -0.75,
-      "congress_boost": 0.8875
+      "net_flow_score": 0.0,
+      "congress_score": -0.4,
+      "congress_boost": 0.94
     },
     "HUBB": {
       "symbol": "HUBB",
-      "buy_count": 1,
-      "sell_count": 2,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 350001.0,
+      "buy_count": 0,
+      "sell_count": 1,
+      "buy_notional_est": 0.0,
+      "sell_notional_est": 175000.5,
       "politicians": [
-        "Donald J Trump",
-        "April McClain Delaney"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "April McClain Delaney",
-          "date": "2026-08-19",
-          "filing_date": "2026-09-09",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
+      "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-10-08",
-      "net_flow_score": -0.3333,
-      "congress_score": -0.635,
-      "congress_boost": 0.9047
+      "net_flow_score": -1.0,
+      "congress_score": -0.35,
+      "congress_boost": 0.9475
     },
     "CNP": {
       "symbol": "CNP",
@@ -8490,20 +8470,19 @@
     "STE": {
       "symbol": "STE",
       "buy_count": 0,
-      "sell_count": 2,
+      "sell_count": 1,
       "buy_notional_est": 0.0,
-      "sell_notional_est": 207501.0,
+      "sell_notional_est": 32500.5,
       "politicians": [
-        "Kevin Hern",
-        "April McClain Delaney"
+        "Kevin Hern"
       ],
       "notable_politicians": [],
       "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-09-25",
       "net_flow_score": -1.0,
-      "congress_score": -0.415,
-      "congress_boost": 0.9377
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
     },
     "OKE": {
       "symbol": "OKE",
@@ -8691,29 +8670,20 @@
     },
     "MRK": {
       "symbol": "MRK",
-      "buy_count": 1,
+      "buy_count": 0,
       "sell_count": 1,
-      "buy_notional_est": 32500.5,
+      "buy_notional_est": 0.0,
       "sell_notional_est": 375000.5,
       "politicians": [
-        "Donald J Trump",
-        "Maria Elvira Salazar"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Maria Elvira Salazar",
-          "date": "2026-08-19",
-          "filing_date": "2026-09-09",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
+      "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-09-22",
-      "net_flow_score": 0.0,
-      "congress_score": -0.685,
-      "congress_boost": 0.8972
+      "net_flow_score": -1.0,
+      "congress_score": -0.75,
+      "congress_boost": 0.8875
     },
     "MS": {
       "symbol": "MS",
@@ -10507,20 +10477,19 @@
     "ESE": {
       "symbol": "ESE",
       "buy_count": 0,
-      "sell_count": 2,
+      "sell_count": 1,
       "buy_notional_est": 0.0,
-      "sell_notional_est": 65001.0,
+      "sell_notional_est": 32500.5,
       "politicians": [
-        "Donald J Trump",
-        "April McClain Delaney"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-09-22",
       "net_flow_score": -1.0,
-      "congress_score": -0.13,
-      "congress_boost": 0.9805
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
     },
     "SLVM": {
       "symbol": "SLVM",
@@ -11175,12 +11144,11 @@
     "PAYX": {
       "symbol": "PAYX",
       "buy_count": 1,
-      "sell_count": 1,
+      "sell_count": 0,
       "buy_notional_est": 750000.5,
-      "sell_notional_est": 175000.5,
+      "sell_notional_est": 0.0,
       "politicians": [
-        "Donald J Trump",
-        "April McClain Delaney"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -11194,7 +11162,7 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-09-22",
-      "net_flow_score": 0.0,
+      "net_flow_score": 1.0,
       "congress_score": 1.0,
       "congress_boost": 1.15
     },
@@ -12276,379 +12244,6 @@
       "net_flow_score": 1.0,
       "congress_score": 0.065,
       "congress_boost": 1.0097
-    },
-    "WAB": {
-      "symbol": "WAB",
-      "buy_count": 0,
-      "sell_count": 2,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 207501.0,
-      "politicians": [
-        "April McClain Delaney"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": -1.0,
-      "congress_score": -0.415,
-      "congress_boost": 0.9377
-    },
-    "VIK": {
-      "symbol": "VIK",
-      "buy_count": 0,
-      "sell_count": 2,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 207501.0,
-      "politicians": [
-        "April McClain Delaney"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": -1.0,
-      "congress_score": -0.415,
-      "congress_boost": 0.9377
-    },
-    "TRMB": {
-      "symbol": "TRMB",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 175000.5,
-      "politicians": [
-        "April McClain Delaney"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": -1.0,
-      "congress_score": -0.35,
-      "congress_boost": 0.9475
-    },
-    "MIDD": {
-      "symbol": "MIDD",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "April McClain Delaney"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "SGI": {
-      "symbol": "SGI",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 175000.5,
-      "politicians": [
-        "April McClain Delaney"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": -1.0,
-      "congress_score": -0.35,
-      "congress_boost": 0.9475
-    },
-    "SIG": {
-      "symbol": "SIG",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 175000.5,
-      "politicians": [
-        "April McClain Delaney"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": -1.0,
-      "congress_score": -0.35,
-      "congress_boost": 0.9475
-    },
-    "SCI": {
-      "symbol": "SCI",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 75000.5,
-      "politicians": [
-        "April McClain Delaney"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": -1.0,
-      "congress_score": -0.15,
-      "congress_boost": 0.9775
-    },
-    "PKG": {
-      "symbol": "PKG",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 75000.5,
-      "politicians": [
-        "April McClain Delaney"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": -1.0,
-      "congress_score": -0.15,
-      "congress_boost": 0.9775
-    },
-    "NDAQ": {
-      "symbol": "NDAQ",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 175000.5,
-      "politicians": [
-        "April McClain Delaney"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": -1.0,
-      "congress_score": -0.35,
-      "congress_boost": 0.9475
-    },
-    "MLM": {
-      "symbol": "MLM",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 375000.5,
-      "politicians": [
-        "April McClain Delaney"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": -1.0,
-      "congress_score": -0.75,
-      "congress_boost": 0.8875
-    },
-    "LYV": {
-      "symbol": "LYV",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 175000.5,
-      "politicians": [
-        "April McClain Delaney"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": -1.0,
-      "congress_score": -0.35,
-      "congress_boost": 0.9475
-    },
-    "LTH": {
-      "symbol": "LTH",
-      "buy_count": 1,
-      "sell_count": 1,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 175000.5,
-      "politicians": [
-        "April McClain Delaney"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "April McClain Delaney",
-          "date": "2026-08-03",
-          "filing_date": "2026-09-09",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": 0.0,
-      "congress_score": -0.285,
-      "congress_boost": 0.9573
-    },
-    "LH": {
-      "symbol": "LH",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 175000.5,
-      "politicians": [
-        "April McClain Delaney"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": -1.0,
-      "congress_score": -0.35,
-      "congress_boost": 0.9475
-    },
-    "ENTG": {
-      "symbol": "ENTG",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 175000.5,
-      "politicians": [
-        "April McClain Delaney"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": -1.0,
-      "congress_score": -0.35,
-      "congress_boost": 0.9475
-    },
-    "CLH": {
-      "symbol": "CLH",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 75000.5,
-      "politicians": [
-        "April McClain Delaney"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": -1.0,
-      "congress_score": -0.15,
-      "congress_boost": 0.9775
-    },
-    "CHRW": {
-      "symbol": "CHRW",
-      "buy_count": 1,
-      "sell_count": 1,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 175000.5,
-      "politicians": [
-        "April McClain Delaney"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "April McClain Delaney",
-          "date": "2026-08-03",
-          "filing_date": "2026-09-09",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": 0.0,
-      "congress_score": -0.285,
-      "congress_boost": 0.9573
-    },
-    "BWXT": {
-      "symbol": "BWXT",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 175000.5,
-      "politicians": [
-        "April McClain Delaney"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": -1.0,
-      "congress_score": -0.35,
-      "congress_boost": 0.9475
-    },
-    "CB": {
-      "symbol": "CB",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Maria Elvira Salazar"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "CPAY": {
-      "symbol": "CPAY",
-      "buy_count": 0,
-      "sell_count": 2,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 65001.0,
-      "politicians": [
-        "April McClain Delaney"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": -1.0,
-      "congress_score": -0.13,
-      "congress_boost": 0.9805
-    },
-    "MFP": {
-      "symbol": "MFP",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "April McClain Delaney"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "ASGN": {
-      "symbol": "ASGN",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Sean McMaster"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-09",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
     }
   },
   "leaderboard": [
@@ -12697,14 +12292,6 @@
       "buys": 10,
       "sells": 15,
       "unique_symbols": 20,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "April McClain Delaney",
-      "buys": 5,
-      "sells": 36,
-      "unique_symbols": 33,
       "weight": 1.0,
       "notable": false
     },
@@ -12797,14 +12384,6 @@
       "notable": false
     },
     {
-      "politician": "Maria Elvira Salazar",
-      "buys": 1,
-      "sells": 1,
-      "unique_symbols": 2,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
       "politician": "Scott A Kupor",
       "buys": 0,
       "sells": 11,
@@ -12817,6 +12396,14 @@
       "buys": 0,
       "sells": 3,
       "unique_symbols": 3,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
+      "politician": "Greg Steube",
+      "buys": 0,
+      "sells": 1,
+      "unique_symbols": 1,
       "weight": 1.0,
       "notable": false
     },
@@ -12942,22 +12529,6 @@
     },
     {
       "politician": "John Boozman",
-      "buys": 0,
-      "sells": 1,
-      "unique_symbols": 1,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Cory A Booker",
-      "buys": 0,
-      "sells": 3,
-      "unique_symbols": 3,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Sean McMaster",
       "buys": 0,
       "sells": 1,
       "unique_symbols": 1,
@@ -14851,48 +14422,6 @@
       "chamber": "house",
       "party": "D",
       "side": "sell",
-      "transaction_date": "2026-08-03",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g131",
-      "symbol": "AVGO",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-08-03",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g130",
-      "symbol": "ORCL",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-08-03",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g129",
-      "symbol": "MSFT",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
       "transaction_date": "2026-08-03",
       "filing_date": "2026-09-04",
       "amount_mid_usd": 32500.5,

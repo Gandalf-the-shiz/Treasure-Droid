@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:13:48Z",
+  "generatedAt": "2026-12-09T10:15:57Z",
   "trades90d": [
     {
       "id": "house_20035780_g0",
@@ -1886,48 +1886,6 @@
       "chamber": "house",
       "party": "D",
       "side": "sell",
-      "transaction_date": "2026-08-03",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g131",
-      "symbol": "AVGO",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-08-03",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g130",
-      "symbol": "ORCL",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-08-03",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g129",
-      "symbol": "MSFT",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
       "transaction_date": "2026-08-03",
       "filing_date": "2026-09-04",
       "amount_mid_usd": 32500.5,
