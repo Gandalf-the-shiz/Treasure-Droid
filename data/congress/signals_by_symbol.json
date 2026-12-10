@@ -1,9 +1,101 @@
 {
-  "generatedAt": "2026-12-09T10:15:57Z",
+  "generatedAt": "2026-12-10T10:15:49Z",
   "windowDays": 90,
-  "tradeCount": 1085,
-  "symbolCount": 506,
+  "tradeCount": 1075,
+  "symbolCount": 500,
   "bySymbol": {
+    "SPGI": {
+      "symbol": "SPGI",
+      "buy_count": 5,
+      "sell_count": 0,
+      "buy_notional_est": 947502.6,
+      "sell_notional_est": 0.0,
+      "politicians": [
+        "Carol Devine Miller",
+        "Michael T. McCaul",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [
+        "Michael T. McCaul"
+      ],
+      "recent_buys": [
+        {
+          "politician": "Carol Devine Miller",
+          "date": "2026-11-02",
+          "filing_date": "2026-12-07",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        },
+        {
+          "politician": "Michael T. McCaul",
+          "date": "2026-08-13",
+          "filing_date": "2026-10-14",
+          "amount_label": "$50,001 - $100,000",
+          "weight": 1.2
+        },
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-08-21",
+          "filing_date": "2026-10-08",
+          "amount_label": "$250,001 - $500,000",
+          "weight": 1.0
+        },
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-07-31",
+          "filing_date": "2026-09-22",
+          "amount_label": "$50,001 - $100,000",
+          "weight": 1.0
+        },
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-07-16",
+          "filing_date": "2026-09-22",
+          "amount_label": "$250,001 - $500,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-07",
+      "net_flow_score": 1.0,
+      "congress_score": 1.0,
+      "congress_boost": 1.15
+    },
+    "CVX": {
+      "symbol": "CVX",
+      "buy_count": 2,
+      "sell_count": 4,
+      "buy_notional_est": 3032501.0,
+      "sell_notional_est": 130002.0,
+      "politicians": [
+        "Carol Devine Miller",
+        "Pete Sessions",
+        "Kevin Hern",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-08-26",
+          "filing_date": "2026-10-08",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        },
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-08-21",
+          "filing_date": "2026-10-08",
+          "amount_label": "$1,000,001 - $5,000,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-07",
+      "net_flow_score": -0.3333,
+      "congress_score": 1.0,
+      "congress_boost": 1.15
+    },
     "OKTA": {
       "symbol": "OKTA",
       "buy_count": 0,
@@ -442,9 +534,9 @@
     },
     "MSFT": {
       "symbol": "MSFT",
-      "buy_count": 9,
+      "buy_count": 8,
       "sell_count": 12,
-      "buy_notional_est": 5390004.65,
+      "buy_notional_est": 5357504.15,
       "sell_notional_est": 20780006.15,
       "politicians": [
         "Walter J Clayton",
@@ -453,7 +545,6 @@
         "Donald J Trump",
         "Pete Sessions",
         "Josh Gottheimer",
-        "Gilbert Cisneros",
         "Rohit Khanna"
       ],
       "notable_politicians": [
@@ -499,9 +590,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-12-03",
-      "net_flow_score": -0.1429,
-      "congress_score": -29.78,
-      "congress_boost": -3.467
+      "net_flow_score": -0.2,
+      "congress_score": -29.845,
+      "congress_boost": -3.4768
     },
     "MU": {
       "symbol": "MU",
@@ -1217,29 +1308,20 @@
     },
     "ETN": {
       "symbol": "ETN",
-      "buy_count": 1,
+      "buy_count": 0,
       "sell_count": 1,
-      "buy_notional_est": 32500.5,
+      "buy_notional_est": 0.0,
       "sell_notional_est": 32500.5,
       "politicians": [
-        "Kevin Hern",
-        "Gilbert Cisneros"
+        "Kevin Hern"
       ],
       "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Gilbert Cisneros",
-          "date": "2026-08-27",
-          "filing_date": "2026-09-10",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
+      "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-24",
-      "net_flow_score": 0.0,
-      "congress_score": 0.0,
-      "congress_boost": 1.0
+      "net_flow_score": -1.0,
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
     },
     "ASML": {
       "symbol": "ASML",
@@ -1866,12 +1948,11 @@
     "NKE": {
       "symbol": "NKE",
       "buy_count": 6,
-      "sell_count": 4,
+      "sell_count": 3,
       "buy_notional_est": 907503.0,
-      "sell_notional_est": 1032502.0,
+      "sell_notional_est": 1000001.5,
       "politicians": [
-        "Donald J Trump",
-        "Gilbert Cisneros"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -1913,9 +1994,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-19",
-      "net_flow_score": 0.2,
-      "congress_score": -0.25,
-      "congress_boost": 0.9625
+      "net_flow_score": 0.3333,
+      "congress_score": -0.185,
+      "congress_boost": 0.9722
     },
     "STZ": {
       "symbol": "STZ",
@@ -4936,40 +5017,6 @@
       "congress_score": 0.7135,
       "congress_boost": 1.107
     },
-    "CVX": {
-      "symbol": "CVX",
-      "buy_count": 2,
-      "sell_count": 3,
-      "buy_notional_est": 3032501.0,
-      "sell_notional_est": 97501.5,
-      "politicians": [
-        "Pete Sessions",
-        "Kevin Hern",
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-08-26",
-          "filing_date": "2026-10-08",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        },
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-08-21",
-          "filing_date": "2026-10-08",
-          "amount_label": "$1,000,001 - $5,000,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-27",
-      "net_flow_score": -0.2,
-      "congress_score": 1.0,
-      "congress_boost": 1.15
-    },
     "TJX": {
       "symbol": "TJX",
       "buy_count": 0,
@@ -5611,55 +5658,6 @@
       "net_flow_score": 1.0,
       "congress_score": 0.92,
       "congress_boost": 1.138
-    },
-    "SPGI": {
-      "symbol": "SPGI",
-      "buy_count": 4,
-      "sell_count": 0,
-      "buy_notional_est": 915002.1,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Michael T. McCaul",
-        "Donald J Trump"
-      ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Michael T. McCaul",
-          "date": "2026-08-13",
-          "filing_date": "2026-10-14",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.2
-        },
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-08-21",
-          "filing_date": "2026-10-08",
-          "amount_label": "$250,001 - $500,000",
-          "weight": 1.0
-        },
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-07-31",
-          "filing_date": "2026-09-22",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.0
-        },
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-07-16",
-          "filing_date": "2026-09-22",
-          "amount_label": "$250,001 - $500,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-14",
-      "net_flow_score": 1.0,
-      "congress_score": 1.0,
-      "congress_boost": 1.15
     },
     "FCN": {
       "symbol": "FCN",
@@ -12118,132 +12116,6 @@
       "net_flow_score": -1.0,
       "congress_score": -0.065,
       "congress_boost": 0.9902
-    },
-    "PWR": {
-      "symbol": "PWR",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Gilbert Cisneros"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Gilbert Cisneros",
-          "date": "2026-08-27",
-          "filing_date": "2026-09-10",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-10",
-      "net_flow_score": 1.0,
-      "congress_score": 0.065,
-      "congress_boost": 1.0097
-    },
-    "LAMR": {
-      "symbol": "LAMR",
-      "buy_count": 0,
-      "sell_count": 4,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 130002.0,
-      "politicians": [
-        "Gilbert Cisneros"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-10",
-      "net_flow_score": -1.0,
-      "congress_score": -0.26,
-      "congress_boost": 0.961
-    },
-    "GMED": {
-      "symbol": "GMED",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Gilbert Cisneros"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Gilbert Cisneros",
-          "date": "2026-08-19",
-          "filing_date": "2026-09-10",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-10",
-      "net_flow_score": 1.0,
-      "congress_score": 0.065,
-      "congress_boost": 1.0097
-    },
-    "DLTR": {
-      "symbol": "DLTR",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Gilbert Cisneros"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-10",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "STRL": {
-      "symbol": "STRL",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Gilbert Cisneros"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-10",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "VONG": {
-      "symbol": "VONG",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Eric M Ueland"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Eric M Ueland",
-          "date": "2026-07-15",
-          "filing_date": "2026-09-10",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-10",
-      "net_flow_score": 1.0,
-      "congress_score": 0.065,
-      "congress_boost": 1.0097
     }
   },
   "leaderboard": [
@@ -12289,9 +12161,9 @@
     },
     {
       "politician": "Gilbert Cisneros",
-      "buys": 10,
-      "sells": 15,
-      "unique_symbols": 20,
+      "buys": 6,
+      "sells": 8,
+      "unique_symbols": 12,
       "weight": 1.0,
       "notable": false
     },
@@ -12322,6 +12194,14 @@
     {
       "politician": "Sheri Biggs",
       "buys": 2,
+      "sells": 1,
+      "unique_symbols": 2,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
+      "politician": "Carol Devine Miller",
+      "buys": 1,
       "sells": 1,
       "unique_symbols": 2,
       "weight": 1.0,
@@ -12369,14 +12249,6 @@
     },
     {
       "politician": "A. Mitchell",
-      "buys": 1,
-      "sells": 0,
-      "unique_symbols": 1,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Eric M Ueland",
       "buys": 1,
       "sells": 0,
       "unique_symbols": 1,
