@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T09:30:28Z",
+  "generatedAt": "2026-12-10T09:27:14Z",
   "probeSymbol": "AAPL",
   "providers": {
     "yfinance": {
       "ok": true,
       "rows": 9,
-      "latencyMs": 1643.09,
+      "latencyMs": 311.27,
       "error": ""
     },
     "stooq": {
@@ -18,13 +18,13 @@
     "fred": {
       "ok": true,
       "rows": 59,
-      "latencyMs": 373.69,
+      "latencyMs": 352.75,
       "error": ""
     },
     "gdelt": {
-      "ok": false,
-      "rows": 0,
-      "latencyMs": 47364.78,
+      "ok": true,
+      "rows": 7,
+      "latencyMs": 15077.64,
       "error": ""
     },
     "tiingo": {
@@ -43,7 +43,7 @@
     }
   },
   "summary": {
-    "okCount": 2,
+    "okCount": 3,
     "totalProviders": 3,
     "skippedProviders": 3
   },
