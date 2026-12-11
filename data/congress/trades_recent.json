@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T10:15:49Z",
-  "count": 1075,
+  "generatedAt": "2026-12-11T10:14:59Z",
+  "count": 1080,
   "trades": [
     {
       "id": "house_20037987_g2",
@@ -98,6 +98,76 @@
       "amount_mid_usd": 15000000.5,
       "amount_label": "$5,000,001 - $25,000,000",
       "is_late": true,
+      "source": "kadoa_congress_monitor"
+    },
+    {
+      "id": "house_9116425_g9",
+      "symbol": "AMD",
+      "politician": "Tony Wied",
+      "chamber": "house",
+      "party": "R",
+      "side": "sell",
+      "transaction_date": "2026-11-09",
+      "filing_date": "2026-12-04",
+      "amount_mid_usd": 75000.5,
+      "amount_label": "$50,001 - $100,000",
+      "is_late": false,
+      "source": "kadoa_congress_monitor"
+    },
+    {
+      "id": "house_9116425_g8",
+      "symbol": "AMZN",
+      "politician": "Tony Wied",
+      "chamber": "house",
+      "party": "R",
+      "side": "sell",
+      "transaction_date": "2026-11-09",
+      "filing_date": "2026-12-04",
+      "amount_mid_usd": 75000.5,
+      "amount_label": "$50,001 - $100,000",
+      "is_late": false,
+      "source": "kadoa_congress_monitor"
+    },
+    {
+      "id": "house_9116425_g5",
+      "symbol": "UPST",
+      "politician": "Tony Wied",
+      "chamber": "house",
+      "party": "R",
+      "side": "sell",
+      "transaction_date": "2026-11-09",
+      "filing_date": "2026-12-04",
+      "amount_mid_usd": 32500.5,
+      "amount_label": "$15,001 - $50,000",
+      "is_late": false,
+      "source": "kadoa_congress_monitor"
+    },
+    {
+      "id": "house_9116425_g1",
+      "symbol": "FIX",
+      "politician": "Tony Wied",
+      "chamber": "house",
+      "party": "R",
+      "side": "buy",
+      "transaction_date": "2026-11-09",
+      "filing_date": "2026-12-04",
+      "amount_mid_usd": 75000.5,
+      "amount_label": "$50,001 - $100,000",
+      "is_late": false,
+      "source": "kadoa_congress_monitor"
+    },
+    {
+      "id": "house_9116425_g0",
+      "symbol": "PEP",
+      "politician": "Tony Wied",
+      "chamber": "house",
+      "party": "R",
+      "side": "buy",
+      "transaction_date": "2026-11-09",
+      "filing_date": "2026-12-04",
+      "amount_mid_usd": 75000.5,
+      "amount_label": "$50,001 - $100,000",
+      "is_late": false,
       "source": "kadoa_congress_monitor"
     },
     {
@@ -602,6 +672,20 @@
       "amount_mid_usd": 32500.5,
       "amount_label": "$15,001 - $50,000",
       "is_late": false,
+      "source": "kadoa_congress_monitor"
+    },
+    {
+      "id": "house_9116426_g25",
+      "symbol": "NFLX",
+      "politician": "Sam T. Liccardo",
+      "chamber": "house",
+      "party": "D",
+      "side": "sell",
+      "transaction_date": "2025-05-07",
+      "filing_date": "2026-11-30",
+      "amount_mid_usd": 32500.5,
+      "amount_label": "$15,001 - $50,000",
+      "is_late": true,
       "source": "kadoa_congress_monitor"
     },
     {
@@ -15036,20 +15120,6 @@
       "amount_mid_usd": 375000.5,
       "amount_label": "$250,001 - $500,000",
       "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "senate_6298991b-e48f-4b11-9bbb-dfc94a7e1b32_t2",
-      "symbol": "WWSYX",
-      "politician": "John Boozman",
-      "chamber": "senate",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-19",
-      "filing_date": "2026-09-11",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
       "source": "kadoa_congress_monitor"
     }
   ]

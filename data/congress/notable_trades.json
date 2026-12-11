@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T10:15:49Z",
+  "generatedAt": "2026-12-11T10:14:59Z",
   "trades90d": [
     {
       "id": "house_20035780_g0",
@@ -1834,62 +1834,6 @@
       "filing_date": "2026-09-04",
       "amount_mid_usd": 75000.5,
       "amount_label": "$50,001 - $100,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g185",
-      "symbol": "NEW",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-08-03",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g184",
-      "symbol": "TSLA",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-08-03",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g183",
-      "symbol": "PEP",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-08-03",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116328_g182",
-      "symbol": "HD",
-      "politician": "Rohit Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-08-03",
-      "filing_date": "2026-09-04",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
       "is_late": false,
       "source": "kadoa_congress_monitor"
     }
