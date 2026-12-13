@@ -2,7 +2,7 @@
   "metadata": {
     "source": "SEC EDGAR",
     "url": "https://www.sec.gov/files/company_tickers_exchange.json",
-    "fetchedAt": "2026-12-06T00:06:42Z",
+    "fetchedAt": "2026-12-13T00:07:49Z",
     "totalTickers": 7153,
     "exchanges": {
       "NYSE": 2817,
@@ -1735,7 +1735,7 @@
     },
     {
       "symbol": "AGXI",
-      "name": "Athena Technology Acquisition Corp. II",
+      "name": "ACE GREEN HOLDINGS, INC.",
       "cik": "0001882198",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -16086,14 +16086,6 @@
       "sicCode": null
     },
     {
-      "symbol": "EBMT",
-      "name": "Opportunity Bancorp, Inc.",
-      "cik": "0001478454",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "EBON",
       "name": "Ebang International Holdings Inc.",
       "cik": "0001799290",
@@ -16583,7 +16575,7 @@
     },
     {
       "symbol": "EHGO",
-      "name": "EShallGo Inc.",
+      "name": "Eshallgo International Inc",
       "cik": "0001879754",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -19878,14 +19870,6 @@
       "sicCode": null
     },
     {
-      "symbol": "FNGR",
-      "name": "BLUEFLARE, INC.",
-      "cik": "0001602409",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "FNGS",
       "name": "BANK OF MONTREAL /CAN/",
       "cik": "0000927971",
@@ -22737,14 +22721,6 @@
       "symbol": "GPK",
       "name": "GRAPHIC PACKAGING HOLDING CO",
       "cik": "0001408075",
-      "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "GPMT",
-      "name": "Granite Point Mortgage Trust Inc.",
-      "cik": "0001703644",
       "exchange": "NYSE",
       "sector": "Other",
       "sicCode": null
@@ -36630,6 +36606,14 @@
       "sicCode": null
     },
     {
+      "symbol": "NTH-WT",
+      "name": "Kensington Capital Acquisition Corp. VI",
+      "cik": "0002102713",
+      "exchange": "NYSE",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
       "symbol": "NTHI",
       "name": "NEONC TECHNOLOGIES HOLDINGS, INC.",
       "cik": "0001979414",
@@ -38110,6 +38094,14 @@
       "sicCode": null
     },
     {
+      "symbol": "OMSW",
+      "name": "Ohmyswift Ltd",
+      "cik": "0001944902",
+      "exchange": "NASDAQ",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
       "symbol": "ON",
       "name": "ON SEMICONDUCTOR CORP",
       "cik": "0001097864",
@@ -39354,14 +39346,6 @@
       "name": "PAR PACIFIC HOLDINGS, INC.",
       "cik": "0000821483",
       "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "PASG",
-      "name": "Remix Therapeutics, Inc.",
-      "cik": "0001787297",
-      "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
     },
@@ -43838,6 +43822,14 @@
       "sicCode": null
     },
     {
+      "symbol": "RITR",
+      "name": "Reitar Logtech Holdings Ltd",
+      "cik": "0001951229",
+      "exchange": "NASDAQ",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
       "symbol": "RIV",
       "name": "RIVERNORTH OPPORTUNITIES FUND, INC.",
       "cik": "0001501072",
@@ -46702,14 +46694,6 @@
       "sicCode": null
     },
     {
-      "symbol": "SITC",
-      "name": "SITE Centers Corp.",
-      "cik": "0000894315",
-      "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "SITE",
       "name": "SiteOne Landscape Supply, Inc.",
       "cik": "0001650729",
@@ -47202,6 +47186,14 @@
       "name": "Super Micro Computer, Inc.",
       "cik": "0001375365",
       "exchange": "NASDAQ",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
+      "symbol": "SMDS",
+      "name": "DS SMITH PLC",
+      "cik": "0002145470",
+      "exchange": "NYSE",
       "sector": "Other",
       "sicCode": null
     },
@@ -51606,6 +51598,14 @@
       "sicCode": null
     },
     {
+      "symbol": "TSGB",
+      "name": "TREASURE GLOBAL INC",
+      "cik": "0001905956",
+      "exchange": "NASDAQ",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
       "symbol": "TSHA",
       "name": "Taysha Gene Therapies, Inc.",
       "cik": "0001806310",
@@ -55424,7 +55424,7 @@
     {
       "symbol": "WQEY",
       "name": "WISeQey Corp.",
-      "cik": "0002107968",
+      "cik": "0001738699",
       "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
