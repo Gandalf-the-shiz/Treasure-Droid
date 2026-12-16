@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:15:09Z",
+  "generatedAt": "2026-12-16T10:11:48Z",
   "leaderboard": [
     {
       "politician": "Rohit Khanna",
@@ -50,6 +50,14 @@
       "notable": false
     },
     {
+      "politician": "Jonathan Jackson",
+      "buys": 5,
+      "sells": 5,
+      "unique_symbols": 7,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
       "politician": "Harriet Hageman",
       "buys": 4,
       "sells": 7,
@@ -58,18 +66,18 @@
       "notable": false
     },
     {
-      "politician": "Jonathan Jackson",
-      "buys": 3,
-      "sells": 2,
-      "unique_symbols": 5,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
       "politician": "Lisa McClain",
       "buys": 3,
       "sells": 1,
       "unique_symbols": 4,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
+      "politician": "A. Mitchell",
+      "buys": 2,
+      "sells": 0,
+      "unique_symbols": 1,
       "weight": 1.0,
       "notable": false
     },
@@ -134,14 +142,6 @@
       "buys": 1,
       "sells": 1,
       "unique_symbols": 2,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "A. Mitchell",
-      "buys": 1,
-      "sells": 0,
-      "unique_symbols": 1,
       "weight": 1.0,
       "notable": false
     },
