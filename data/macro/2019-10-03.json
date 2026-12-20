@@ -1,20 +1,20 @@
 {
   "date": "2019-10-03",
-  "generatedAt": "2026-12-13T05:14:53Z",
+  "generatedAt": "2026-12-20T05:11:56Z",
   "fredApiAvailable": false,
   "series": {
-    "DFF": 1.83,
-    "T10Y2Y": 0.15,
-    "VIXCLS": 19.12,
+    "DFF": 5.0,
+    "T10Y2Y": 0.0,
+    "VIXCLS": 20.0,
     "UMCSENT": 95.5,
-    "ICSA": 215000.0,
-    "SP500": 2910.63,
-    "M2SL": 15185.6,
-    "T10Y3M": -0.16,
+    "ICSA": 230000.0,
+    "SP500": 4500.0,
+    "M2SL": 20000.0,
+    "T10Y3M": 0.0,
     "BAMLH0A0HYM2": 4.0,
-    "UNRATE": 3.6,
-    "CPIAUCSL": 257.155,
-    "INDPRO": 100.33
+    "UNRATE": 4.0,
+    "CPIAUCSL": 300.0,
+    "INDPRO": 100.0
   },
   "seriesSource": {
     "DFF": "fred-graph",
@@ -32,17 +32,17 @@
   },
   "regime": "SIDEWAYS",
   "normalisedFeatures": {
-    "macro_vix_norm": 0.1303,
-    "macro_spread_norm": 0.5375,
-    "macro_fed_norm": 0.183,
+    "macro_vix_norm": 0.1429,
+    "macro_spread_norm": 0.5,
+    "macro_fed_norm": 0.5,
     "macro_sentiment_norm": 0.7583,
-    "macro_claims_norm": 0.8556,
-    "macro_t10y3m_norm": 0.46,
+    "macro_claims_norm": 0.8222,
+    "macro_t10y3m_norm": 0.5,
     "macro_hy_oas_norm": 0.25,
-    "macro_unrate_norm": 0.9143,
-    "macro_cpi_norm": 0.0715,
-    "macro_indpro_norm": 0.5165,
-    "macro_sp500_norm": 0.0,
-    "macro_m2_norm": 0.0
+    "macro_unrate_norm": 0.8571,
+    "macro_cpi_norm": 0.5,
+    "macro_indpro_norm": 0.5,
+    "macro_sp500_norm": 0.5,
+    "macro_m2_norm": 0.3333
   }
 }
