@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-21T10:13:29Z",
+  "generatedAt": "2026-12-22T10:12:15Z",
   "leaderboard": [
     {
-      "politician": "Rohit Khanna",
-      "buys": 26,
-      "sells": 26,
-      "unique_symbols": 34,
+      "politician": "Ro Khanna",
+      "buys": 27,
+      "sells": 39,
+      "unique_symbols": 48,
       "weight": 1.1,
       "notable": true
     },
     {
       "politician": "Michael T. McCaul",
       "buys": 13,
-      "sells": 11,
-      "unique_symbols": 20,
+      "sells": 12,
+      "unique_symbols": 21,
       "weight": 1.2,
       "notable": true
     },
@@ -26,7 +26,7 @@
       "notable": true
     },
     {
-      "politician": "Thomas H Tuberville",
+      "politician": "Tommy Tuberville",
       "buys": 0,
       "sells": 2,
       "unique_symbols": 2,
@@ -43,22 +43,22 @@
     },
     {
       "politician": "Donald J Trump",
-      "buys": 376,
-      "sells": 405,
-      "unique_symbols": 425,
+      "buys": 116,
+      "sells": 79,
+      "unique_symbols": 159,
       "weight": 1.0,
       "notable": false
     },
     {
-      "politician": "Gilbert Cisneros",
-      "buys": 7,
-      "sells": 13,
-      "unique_symbols": 18,
+      "politician": "Gilbert Ray Cisneros, Jr.",
+      "buys": 6,
+      "sells": 14,
+      "unique_symbols": 19,
       "weight": 1.0,
       "notable": false
     },
     {
-      "politician": "Jonathan Jackson",
+      "politician": "Jonathan L. Jackson",
       "buys": 5,
       "sells": 5,
       "unique_symbols": 7,
@@ -66,15 +66,23 @@
       "notable": false
     },
     {
-      "politician": "Harriet Hageman",
+      "politician": "Harriet M. Hageman",
       "buys": 4,
-      "sells": 7,
+      "sells": 4,
       "unique_symbols": 8,
       "weight": 1.0,
       "notable": false
     },
     {
-      "politician": "Lisa McClain",
+      "politician": "Tony Wied",
+      "buys": 3,
+      "sells": 10,
+      "unique_symbols": 12,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
+      "politician": "Lisa C. McClain",
       "buys": 3,
       "sells": 1,
       "unique_symbols": 4,
@@ -82,23 +90,7 @@
       "notable": false
     },
     {
-      "politician": "Tony Wied",
-      "buys": 2,
-      "sells": 6,
-      "unique_symbols": 7,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Sheri Biggs",
-      "buys": 2,
-      "sells": 1,
-      "unique_symbols": 2,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "A. Mitchell",
+      "politician": "Mitch McConnell",
       "buys": 1,
       "sells": 0,
       "unique_symbols": 1,
@@ -106,7 +98,7 @@
       "notable": false
     },
     {
-      "politician": "Carol Devine Miller",
+      "politician": "Carol D. Miller",
       "buys": 1,
       "sells": 1,
       "unique_symbols": 2,
@@ -116,21 +108,13 @@
     {
       "politician": "William R. Keating",
       "buys": 1,
-      "sells": 8,
-      "unique_symbols": 9,
+      "sells": 5,
+      "unique_symbols": 6,
       "weight": 1.0,
       "notable": false
     },
     {
-      "politician": "Diana Harshbarger",
-      "buys": 1,
-      "sells": 0,
-      "unique_symbols": 1,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Michael J Kratsios",
+      "politician": "Laurel M. Lee",
       "buys": 1,
       "sells": 1,
       "unique_symbols": 2,
@@ -138,7 +122,7 @@
       "notable": false
     },
     {
-      "politician": "Laurel Lee",
+      "politician": "Maria Elvira Salazar",
       "buys": 1,
       "sells": 1,
       "unique_symbols": 2,
@@ -162,34 +146,10 @@
       "notable": false
     },
     {
-      "politician": "Scott A Kupor",
-      "buys": 0,
-      "sells": 8,
-      "unique_symbols": 5,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Christopher Phelan",
-      "buys": 0,
-      "sells": 3,
-      "unique_symbols": 3,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Greg Steube",
+      "politician": "W. Gregory Steube",
       "buys": 0,
       "sells": 1,
       "unique_symbols": 1,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Walter J Clayton",
-      "buys": 0,
-      "sells": 23,
-      "unique_symbols": 23,
       "weight": 1.0,
       "notable": false
     },
@@ -210,7 +170,7 @@
       "notable": false
     },
     {
-      "politician": "John W Hickenlooper",
+      "politician": "John W. Hickenlooper",
       "buys": 0,
       "sells": 3,
       "unique_symbols": 2,
@@ -220,13 +180,13 @@
     {
       "politician": "Kevin Hern",
       "buys": 0,
-      "sells": 72,
+      "sells": 70,
       "unique_symbols": 38,
       "weight": 1.0,
       "notable": false
     },
     {
-      "politician": "Robert For Onder",
+      "politician": "Robert F. Onder, Jr.",
       "buys": 0,
       "sells": 4,
       "unique_symbols": 4,
@@ -234,7 +194,7 @@
       "notable": false
     },
     {
-      "politician": "Jennifer McClellan",
+      "politician": "Jennifer L. McClellan",
       "buys": 0,
       "sells": 1,
       "unique_symbols": 1,
@@ -242,7 +202,7 @@
       "notable": false
     },
     {
-      "politician": "Rafael E Cruz",
+      "politician": "Ted Cruz",
       "buys": 0,
       "sells": 1,
       "unique_symbols": 1,
@@ -250,7 +210,7 @@
       "notable": false
     },
     {
-      "politician": "Thomas H. Kean Jr",
+      "politician": "Thomas H. Kean, Jr.",
       "buys": 0,
       "sells": 1,
       "unique_symbols": 1,
@@ -266,18 +226,34 @@
       "notable": false
     },
     {
+      "politician": "Walter J Clayton",
+      "buys": 0,
+      "sells": 25,
+      "unique_symbols": 25,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
       "politician": "Pete Sessions",
       "buys": 0,
-      "sells": 21,
+      "sells": 20,
       "unique_symbols": 18,
       "weight": 1.0,
       "notable": false
     },
     {
-      "politician": "Richard Blumenthal",
+      "politician": "Scott A Kupor",
       "buys": 0,
       "sells": 2,
-      "unique_symbols": 1,
+      "unique_symbols": 2,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
+      "politician": "Christopher Phelan",
+      "buys": 0,
+      "sells": 4,
+      "unique_symbols": 4,
       "weight": 1.0,
       "notable": false
     },
@@ -290,7 +266,7 @@
       "notable": false
     },
     {
-      "politician": "Michael Rulli",
+      "politician": "Michael A. Rulli",
       "buys": 0,
       "sells": 1,
       "unique_symbols": 1,
@@ -298,10 +274,10 @@
       "notable": false
     },
     {
-      "politician": "Richard W. Allen",
+      "politician": "Rick W. Allen",
       "buys": 0,
-      "sells": 2,
-      "unique_symbols": 2,
+      "sells": 1,
+      "unique_symbols": 1,
       "weight": 1.0,
       "notable": false
     }
