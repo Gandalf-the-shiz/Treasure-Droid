@@ -1,9 +1,61 @@
 {
-  "generatedAt": "2026-12-22T10:12:15Z",
+  "generatedAt": "2026-12-23T10:12:35Z",
   "windowDays": 90,
-  "tradeCount": 500,
+  "tradeCount": 502,
   "symbolCount": 268,
   "bySymbol": {
+    "AMZN": {
+      "symbol": "AMZN",
+      "buy_count": 1,
+      "sell_count": 6,
+      "buy_notional_est": 175000.5,
+      "sell_notional_est": 665003.0,
+      "politicians": [
+        "Jared Moskowitz",
+        "Tony Wied",
+        "William R. Keating",
+        "Walter J Clayton",
+        "Donald J Trump",
+        "Pete Sessions"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-02",
+          "filing_date": "2026-11-01",
+          "amount_label": "$100,001 - $250,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-21",
+      "net_flow_score": -0.7143,
+      "congress_score": -0.98,
+      "congress_boost": 0.853
+    },
+    "AVGO": {
+      "symbol": "AVGO",
+      "buy_count": 0,
+      "sell_count": 6,
+      "buy_notional_est": 0.0,
+      "sell_notional_est": 389753.14999999997,
+      "politicians": [
+        "Jared Moskowitz",
+        "Ro Khanna",
+        "Walter J Clayton",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [
+        "Ro Khanna"
+      ],
+      "recent_buys": [],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-21",
+      "net_flow_score": -1.0,
+      "congress_score": -0.2795,
+      "congress_boost": 0.9581
+    },
     "WFC": {
       "symbol": "WFC",
       "buy_count": 2,
@@ -722,27 +774,6 @@
       "congress_score": 0.4285,
       "congress_boost": 1.0643
     },
-    "AVGO": {
-      "symbol": "AVGO",
-      "buy_count": 0,
-      "sell_count": 5,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 357252.64999999997,
-      "politicians": [
-        "Ro Khanna",
-        "Walter J Clayton",
-        "Donald J Trump"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-12-10",
-      "net_flow_score": -1.0,
-      "congress_score": -0.2145,
-      "congress_boost": 0.9678
-    },
     "MAR": {
       "symbol": "MAR",
       "buy_count": 0,
@@ -1245,35 +1276,6 @@
       "net_flow_score": -1.0,
       "congress_score": -0.15,
       "congress_boost": 0.9775
-    },
-    "AMZN": {
-      "symbol": "AMZN",
-      "buy_count": 1,
-      "sell_count": 5,
-      "buy_notional_est": 175000.5,
-      "sell_notional_est": 490002.5,
-      "politicians": [
-        "Tony Wied",
-        "William R. Keating",
-        "Walter J Clayton",
-        "Donald J Trump",
-        "Pete Sessions"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-02",
-          "filing_date": "2026-11-01",
-          "amount_label": "$100,001 - $250,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-12-04",
-      "net_flow_score": -0.6667,
-      "congress_score": -0.63,
-      "congress_boost": 0.9055
     },
     "PNFP": {
       "symbol": "PNFP",
@@ -6372,6 +6374,14 @@
       "politician": "Maria Elvira Salazar",
       "buys": 1,
       "sells": 1,
+      "unique_symbols": 2,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
+      "politician": "Jared Moskowitz",
+      "buys": 0,
+      "sells": 2,
       "unique_symbols": 2,
       "weight": 1.0,
       "notable": false
