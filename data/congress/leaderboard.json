@@ -1,20 +1,12 @@
 {
-  "generatedAt": "2026-12-23T10:12:35Z",
+  "generatedAt": "2026-12-24T10:12:26Z",
   "leaderboard": [
     {
       "politician": "Ro Khanna",
-      "buys": 27,
-      "sells": 39,
-      "unique_symbols": 48,
-      "weight": 1.1,
-      "notable": true
-    },
-    {
-      "politician": "Michael T. McCaul",
-      "buys": 13,
-      "sells": 12,
+      "buys": 9,
+      "sells": 15,
       "unique_symbols": 21,
-      "weight": 1.2,
+      "weight": 1.1,
       "notable": true
     },
     {
@@ -34,34 +26,18 @@
       "notable": true
     },
     {
-      "politician": "Nancy Pelosi",
-      "buys": 0,
-      "sells": 1,
-      "unique_symbols": 1,
-      "weight": 2.0,
-      "notable": true
-    },
-    {
       "politician": "Donald J Trump",
       "buys": 116,
-      "sells": 79,
-      "unique_symbols": 159,
+      "sells": 72,
+      "unique_symbols": 156,
       "weight": 1.0,
       "notable": false
     },
     {
-      "politician": "Gilbert Ray Cisneros, Jr.",
-      "buys": 6,
-      "sells": 14,
-      "unique_symbols": 19,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Jonathan L. Jackson",
-      "buys": 5,
-      "sells": 5,
-      "unique_symbols": 7,
+      "politician": "Lucia Kay McBath",
+      "buys": 12,
+      "sells": 1,
+      "unique_symbols": 9,
       "weight": 1.0,
       "notable": false
     },
@@ -76,15 +52,15 @@
     {
       "politician": "Tony Wied",
       "buys": 3,
-      "sells": 10,
-      "unique_symbols": 12,
+      "sells": 6,
+      "unique_symbols": 9,
       "weight": 1.0,
       "notable": false
     },
     {
-      "politician": "Lisa C. McClain",
-      "buys": 3,
-      "sells": 1,
+      "politician": "Jonathan L. Jackson",
+      "buys": 2,
+      "sells": 3,
       "unique_symbols": 4,
       "weight": 1.0,
       "notable": false
@@ -94,6 +70,14 @@
       "buys": 1,
       "sells": 0,
       "unique_symbols": 1,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
+      "politician": "Gilbert Ray Cisneros, Jr.",
+      "buys": 1,
+      "sells": 6,
+      "unique_symbols": 7,
       "weight": 1.0,
       "notable": false
     },
@@ -114,18 +98,10 @@
       "notable": false
     },
     {
-      "politician": "Laurel M. Lee",
-      "buys": 1,
-      "sells": 1,
-      "unique_symbols": 2,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Maria Elvira Salazar",
-      "buys": 1,
-      "sells": 1,
-      "unique_symbols": 2,
+      "politician": "Kevin Hern",
+      "buys": 0,
+      "sells": 42,
+      "unique_symbols": 23,
       "weight": 1.0,
       "notable": false
     },
@@ -186,14 +162,6 @@
       "notable": false
     },
     {
-      "politician": "Kevin Hern",
-      "buys": 0,
-      "sells": 70,
-      "unique_symbols": 38,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
       "politician": "Robert F. Onder, Jr.",
       "buys": 0,
       "sells": 4,
@@ -226,26 +194,10 @@
       "notable": false
     },
     {
-      "politician": "Sheldon Whitehouse",
-      "buys": 0,
-      "sells": 2,
-      "unique_symbols": 2,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
       "politician": "Walter J Clayton",
       "buys": 0,
       "sells": 25,
       "unique_symbols": 25,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Pete Sessions",
-      "buys": 0,
-      "sells": 20,
-      "unique_symbols": 18,
       "weight": 1.0,
       "notable": false
     },
@@ -262,30 +214,6 @@
       "buys": 0,
       "sells": 4,
       "unique_symbols": 4,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Alan Armstrong",
-      "buys": 0,
-      "sells": 1,
-      "unique_symbols": 1,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Michael A. Rulli",
-      "buys": 0,
-      "sells": 1,
-      "unique_symbols": 1,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Rick W. Allen",
-      "buys": 0,
-      "sells": 1,
-      "unique_symbols": 1,
       "weight": 1.0,
       "notable": false
     }

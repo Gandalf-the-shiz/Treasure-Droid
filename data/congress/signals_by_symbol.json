@@ -1,22 +1,801 @@
 {
-  "generatedAt": "2026-12-23T10:12:35Z",
+  "generatedAt": "2026-12-24T10:12:26Z",
   "windowDays": 90,
-  "tradeCount": 502,
-  "symbolCount": 268,
+  "tradeCount": 357,
+  "symbolCount": 210,
   "bySymbol": {
+    "CMI": {
+      "symbol": "CMI",
+      "buy_count": 0,
+      "sell_count": 3,
+      "buy_notional_est": 0.0,
+      "sell_notional_est": 97501.5,
+      "politicians": [
+        "Kevin Hern"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": -1.0,
+      "congress_score": -0.195,
+      "congress_boost": 0.9708
+    },
+    "XOM": {
+      "symbol": "XOM",
+      "buy_count": 2,
+      "sell_count": 4,
+      "buy_notional_est": 65001.0,
+      "sell_notional_est": 272502.0,
+      "politicians": [
+        "Kevin Hern",
+        "Lucia Kay McBath",
+        "Walter J Clayton",
+        "Donald J Trump",
+        "Christopher Phelan"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Lucia Kay McBath",
+          "date": "2023-02-23",
+          "filing_date": "2026-12-22",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        },
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-02",
+          "filing_date": "2026-11-01",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": -0.3333,
+      "congress_score": -0.415,
+      "congress_boost": 0.9377
+    },
+    "ORLY": {
+      "symbol": "ORLY",
+      "buy_count": 1,
+      "sell_count": 1,
+      "buy_notional_est": 75000.5,
+      "sell_notional_est": 32500.5,
+      "politicians": [
+        "Kevin Hern",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-01",
+          "filing_date": "2026-11-01",
+          "amount_label": "$50,001 - $100,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": 0.0,
+      "congress_score": 0.085,
+      "congress_boost": 1.0128
+    },
+    "V": {
+      "symbol": "V",
+      "buy_count": 1,
+      "sell_count": 3,
+      "buy_notional_est": 32500.5,
+      "sell_notional_est": 97501.5,
+      "politicians": [
+        "Kevin Hern",
+        "Walter J Clayton",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-02",
+          "filing_date": "2026-11-01",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": -0.5,
+      "congress_score": -0.13,
+      "congress_boost": 0.9805
+    },
+    "WMT": {
+      "symbol": "WMT",
+      "buy_count": 1,
+      "sell_count": 2,
+      "buy_notional_est": 32500.5,
+      "sell_notional_est": 65001.0,
+      "politicians": [
+        "Kevin Hern",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-02",
+          "filing_date": "2026-11-01",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": -0.3333,
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
+    },
+    "WELL": {
+      "symbol": "WELL",
+      "buy_count": 0,
+      "sell_count": 2,
+      "buy_notional_est": 0.0,
+      "sell_notional_est": 65001.0,
+      "politicians": [
+        "Kevin Hern"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": -1.0,
+      "congress_score": -0.13,
+      "congress_boost": 0.9805
+    },
+    "WMB": {
+      "symbol": "WMB",
+      "buy_count": 0,
+      "sell_count": 2,
+      "buy_notional_est": 0.0,
+      "sell_notional_est": 65001.0,
+      "politicians": [
+        "Kevin Hern",
+        "Harriet M. Hageman"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": -1.0,
+      "congress_score": -0.13,
+      "congress_boost": 0.9805
+    },
+    "ASML": {
+      "symbol": "ASML",
+      "buy_count": 0,
+      "sell_count": 2,
+      "buy_notional_est": 0.0,
+      "sell_notional_est": 65001.0,
+      "politicians": [
+        "Kevin Hern"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": -1.0,
+      "congress_score": -0.13,
+      "congress_boost": 0.9805
+    },
+    "CVX": {
+      "symbol": "CVX",
+      "buy_count": 0,
+      "sell_count": 3,
+      "buy_notional_est": 0.0,
+      "sell_notional_est": 97501.5,
+      "politicians": [
+        "Kevin Hern",
+        "Carol D. Miller"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": -1.0,
+      "congress_score": -0.195,
+      "congress_boost": 0.9708
+    },
+    "JPM": {
+      "symbol": "JPM",
+      "buy_count": 1,
+      "sell_count": 5,
+      "buy_notional_est": 75000.5,
+      "sell_notional_est": 547502.5,
+      "politicians": [
+        "Kevin Hern",
+        "William R. Keating",
+        "Walter J Clayton",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-02",
+          "filing_date": "2026-11-01",
+          "amount_label": "$50,001 - $100,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": -0.6667,
+      "congress_score": -0.945,
+      "congress_boost": 0.8582
+    },
+    "LOW": {
+      "symbol": "LOW",
+      "buy_count": 0,
+      "sell_count": 2,
+      "buy_notional_est": 0.0,
+      "sell_notional_est": 65001.0,
+      "politicians": [
+        "Kevin Hern"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": -1.0,
+      "congress_score": -0.13,
+      "congress_boost": 0.9805
+    },
+    "MSFT": {
+      "symbol": "MSFT",
+      "buy_count": 4,
+      "sell_count": 5,
+      "buy_notional_est": 337502.15,
+      "sell_notional_est": 960002.65,
+      "politicians": [
+        "Kevin Hern",
+        "Lucia Kay McBath",
+        "Josh Gottheimer",
+        "William R. Keating",
+        "Thomas H. Kean, Jr.",
+        "Walter J Clayton",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [
+        "Josh Gottheimer"
+      ],
+      "recent_buys": [
+        {
+          "politician": "Lucia Kay McBath",
+          "date": "2023-09-11",
+          "filing_date": "2026-12-22",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        },
+        {
+          "politician": "Lucia Kay McBath",
+          "date": "2023-02-23",
+          "filing_date": "2026-12-22",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        },
+        {
+          "politician": "Josh Gottheimer",
+          "date": "2026-11-11",
+          "filing_date": "2026-12-15",
+          "amount_label": "$50,001 - $100,000",
+          "weight": 1.3
+        },
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-02",
+          "filing_date": "2026-11-01",
+          "amount_label": "$100,001 - $250,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": -0.1111,
+      "congress_score": -0.745,
+      "congress_boost": 0.8882
+    },
+    "OKE": {
+      "symbol": "OKE",
+      "buy_count": 0,
+      "sell_count": 1,
+      "buy_notional_est": 0.0,
+      "sell_notional_est": 32500.5,
+      "politicians": [
+        "Kevin Hern"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": -1.0,
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
+    },
+    "PSX": {
+      "symbol": "PSX",
+      "buy_count": 0,
+      "sell_count": 3,
+      "buy_notional_est": 0.0,
+      "sell_notional_est": 97501.5,
+      "politicians": [
+        "Kevin Hern",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": -1.0,
+      "congress_score": -0.195,
+      "congress_boost": 0.9708
+    },
+    "ROK": {
+      "symbol": "ROK",
+      "buy_count": 0,
+      "sell_count": 8,
+      "buy_notional_est": 0.0,
+      "sell_notional_est": 730004.0,
+      "politicians": [
+        "Kevin Hern",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": -1.0,
+      "congress_score": -1.46,
+      "congress_boost": 0.781
+    },
+    "STX": {
+      "symbol": "STX",
+      "buy_count": 0,
+      "sell_count": 2,
+      "buy_notional_est": 0.0,
+      "sell_notional_est": 65001.0,
+      "politicians": [
+        "Kevin Hern"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": -1.0,
+      "congress_score": -0.13,
+      "congress_boost": 0.9805
+    },
+    "PWR": {
+      "symbol": "PWR",
+      "buy_count": 0,
+      "sell_count": 1,
+      "buy_notional_est": 0.0,
+      "sell_notional_est": 32500.5,
+      "politicians": [
+        "Kevin Hern"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": -1.0,
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
+    },
+    "INTC": {
+      "symbol": "INTC",
+      "buy_count": 1,
+      "sell_count": 5,
+      "buy_notional_est": 32500.5,
+      "sell_notional_est": 165752.55,
+      "politicians": [
+        "Kevin Hern",
+        "Ro Khanna",
+        "Walter J Clayton",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [
+        "Ro Khanna"
+      ],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-02",
+          "filing_date": "2026-11-01",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": -0.6667,
+      "congress_score": 0.2335,
+      "congress_boost": 1.035
+    },
+    "TXN": {
+      "symbol": "TXN",
+      "buy_count": 1,
+      "sell_count": 2,
+      "buy_notional_est": 35750.55,
+      "sell_notional_est": 65001.0,
+      "politicians": [
+        "Kevin Hern",
+        "Ro Khanna"
+      ],
+      "notable_politicians": [
+        "Ro Khanna"
+      ],
+      "recent_buys": [
+        {
+          "politician": "Ro Khanna",
+          "date": "2026-11-02",
+          "filing_date": "2026-12-10",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.1
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": -0.3333,
+      "congress_score": 0.4415,
+      "congress_boost": 1.0662
+    },
+    "CDNS": {
+      "symbol": "CDNS",
+      "buy_count": 1,
+      "sell_count": 1,
+      "buy_notional_est": 32500.5,
+      "sell_notional_est": 32500.5,
+      "politicians": [
+        "Kevin Hern",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-02",
+          "filing_date": "2026-11-01",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": 0.0,
+      "congress_score": 0.0,
+      "congress_boost": 1.0
+    },
+    "HD": {
+      "symbol": "HD",
+      "buy_count": 1,
+      "sell_count": 3,
+      "buy_notional_est": 32500.5,
+      "sell_notional_est": 3065001.5,
+      "politicians": [
+        "Kevin Hern",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-02",
+          "filing_date": "2026-11-01",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": -0.5,
+      "congress_score": -6.065,
+      "congress_boost": 0.0902
+    },
+    "TJX": {
+      "symbol": "TJX",
+      "buy_count": 3,
+      "sell_count": 2,
+      "buy_notional_est": 782501.5,
+      "sell_notional_est": 207501.0,
+      "politicians": [
+        "Kevin Hern",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-16",
+          "filing_date": "2026-11-01",
+          "amount_label": "$250,001 - $500,000",
+          "weight": 1.0
+        },
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-15",
+          "filing_date": "2026-11-01",
+          "amount_label": "$250,001 - $500,000",
+          "weight": 1.0
+        },
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-02",
+          "filing_date": "2026-11-01",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": 0.2,
+      "congress_score": 1.0,
+      "congress_boost": 1.15
+    },
+    "SHEL": {
+      "symbol": "SHEL",
+      "buy_count": 1,
+      "sell_count": 0,
+      "buy_notional_est": 32500.5,
+      "sell_notional_est": 0.0,
+      "politicians": [
+        "Lucia Kay McBath"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Lucia Kay McBath",
+          "date": "2024-04-09",
+          "filing_date": "2026-12-22",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": 1.0,
+      "congress_score": 0.065,
+      "congress_boost": 1.0097
+    },
+    "GOOGL": {
+      "symbol": "GOOGL",
+      "buy_count": 3,
+      "sell_count": 3,
+      "buy_notional_est": 282501.5,
+      "sell_notional_est": 253001.7,
+      "politicians": [
+        "Lucia Kay McBath",
+        "Tommy Tuberville",
+        "William R. Keating",
+        "Walter J Clayton",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [
+        "Tommy Tuberville"
+      ],
+      "recent_buys": [
+        {
+          "politician": "Lucia Kay McBath",
+          "date": "2023-09-11",
+          "filing_date": "2026-12-22",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        },
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-02",
+          "filing_date": "2026-11-01",
+          "amount_label": "$100,001 - $250,000",
+          "weight": 1.0
+        },
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-01",
+          "filing_date": "2026-11-01",
+          "amount_label": "$50,001 - $100,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": 0.0,
+      "congress_score": 0.559,
+      "congress_boost": 1.0838
+    },
+    "NVDA": {
+      "symbol": "NVDA",
+      "buy_count": 3,
+      "sell_count": 3,
+      "buy_notional_est": 240001.5,
+      "sell_notional_est": 440001.5,
+      "politicians": [
+        "Lucia Kay McBath",
+        "Gilbert Ray Cisneros, Jr.",
+        "Jonathan L. Jackson",
+        "Walter J Clayton",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Lucia Kay McBath",
+          "date": "2023-09-11",
+          "filing_date": "2026-12-22",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        },
+        {
+          "politician": "Lucia Kay McBath",
+          "date": "2023-02-23",
+          "filing_date": "2026-12-22",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        },
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-02",
+          "filing_date": "2026-11-01",
+          "amount_label": "$100,001 - $250,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": 0.0,
+      "congress_score": -0.4,
+      "congress_boost": 0.94
+    },
+    "AAPL": {
+      "symbol": "AAPL",
+      "buy_count": 3,
+      "sell_count": 3,
+      "buy_notional_est": 240001.5,
+      "sell_notional_est": 512501.7,
+      "politicians": [
+        "Lucia Kay McBath",
+        "Tommy Tuberville",
+        "Walter J Clayton",
+        "Donald J Trump",
+        "Christopher Phelan"
+      ],
+      "notable_politicians": [
+        "Tommy Tuberville"
+      ],
+      "recent_buys": [
+        {
+          "politician": "Lucia Kay McBath",
+          "date": "2023-02-23",
+          "filing_date": "2026-12-22",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        },
+        {
+          "politician": "Lucia Kay McBath",
+          "date": "2022-03-14",
+          "filing_date": "2026-12-22",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        },
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-02",
+          "filing_date": "2026-11-01",
+          "amount_label": "$100,001 - $250,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": 0.0,
+      "congress_score": -0.045,
+      "congress_boost": 0.9932
+    },
+    "UNH": {
+      "symbol": "UNH",
+      "buy_count": 2,
+      "sell_count": 1,
+      "buy_notional_est": 65001.0,
+      "sell_notional_est": 32500.5,
+      "politicians": [
+        "Lucia Kay McBath",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Lucia Kay McBath",
+          "date": "2023-02-23",
+          "filing_date": "2026-12-22",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        },
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-02",
+          "filing_date": "2026-11-01",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": 0.3333,
+      "congress_score": 0.065,
+      "congress_boost": 1.0097
+    },
+    "DAL": {
+      "symbol": "DAL",
+      "buy_count": 1,
+      "sell_count": 1,
+      "buy_notional_est": 32500.5,
+      "sell_notional_est": 32500.5,
+      "politicians": [
+        "Lucia Kay McBath"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Lucia Kay McBath",
+          "date": "2023-02-16",
+          "filing_date": "2026-12-22",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": 0.0,
+      "congress_score": 0.0,
+      "congress_boost": 1.0
+    },
+    "QCOM": {
+      "symbol": "QCOM",
+      "buy_count": 1,
+      "sell_count": 1,
+      "buy_notional_est": 32500.5,
+      "sell_notional_est": 175000.5,
+      "politicians": [
+        "Lucia Kay McBath",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Lucia Kay McBath",
+          "date": "2022-03-14",
+          "filing_date": "2026-12-22",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-22",
+      "net_flow_score": 0.0,
+      "congress_score": -0.285,
+      "congress_boost": 0.9573
+    },
     "AMZN": {
       "symbol": "AMZN",
       "buy_count": 1,
-      "sell_count": 6,
+      "sell_count": 4,
       "buy_notional_est": 175000.5,
-      "sell_notional_est": 665003.0,
+      "sell_notional_est": 457502.0,
       "politicians": [
         "Jared Moskowitz",
         "Tony Wied",
         "William R. Keating",
         "Walter J Clayton",
-        "Donald J Trump",
-        "Pete Sessions"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -30,21 +809,20 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-12-21",
-      "net_flow_score": -0.7143,
-      "congress_score": -0.98,
-      "congress_boost": 0.853
+      "net_flow_score": -0.6,
+      "congress_score": -0.565,
+      "congress_boost": 0.9153
     },
     "AVGO": {
       "symbol": "AVGO",
       "buy_count": 0,
-      "sell_count": 6,
+      "sell_count": 4,
       "buy_notional_est": 0.0,
-      "sell_notional_est": 389753.14999999997,
+      "sell_notional_est": 179002.1,
       "politicians": [
         "Jared Moskowitz",
         "Ro Khanna",
-        "Walter J Clayton",
-        "Donald J Trump"
+        "Walter J Clayton"
       ],
       "notable_politicians": [
         "Ro Khanna"
@@ -53,8 +831,8 @@
       "pelosi_buy": false,
       "last_filing_date": "2026-12-21",
       "net_flow_score": -1.0,
-      "congress_score": -0.2795,
-      "congress_boost": 0.9581
+      "congress_score": 0.142,
+      "congress_boost": 1.0213
     },
     "WFC": {
       "symbol": "WFC",
@@ -124,35 +902,6 @@
       "net_flow_score": -1.0,
       "congress_score": -0.065,
       "congress_boost": 0.9902
-    },
-    "NVDA": {
-      "symbol": "NVDA",
-      "buy_count": 1,
-      "sell_count": 4,
-      "buy_notional_est": 175000.5,
-      "sell_notional_est": 472502.0,
-      "politicians": [
-        "Gilbert Ray Cisneros, Jr.",
-        "Jonathan L. Jackson",
-        "Walter J Clayton",
-        "Donald J Trump",
-        "Pete Sessions"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-02",
-          "filing_date": "2026-11-01",
-          "amount_label": "$100,001 - $250,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-12-15",
-      "net_flow_score": -0.6,
-      "congress_score": -0.595,
-      "congress_boost": 0.9107
     },
     "COO": {
       "symbol": "COO",
@@ -247,45 +996,6 @@
       "congress_score": -0.065,
       "congress_boost": 0.9902
     },
-    "MSFT": {
-      "symbol": "MSFT",
-      "buy_count": 2,
-      "sell_count": 6,
-      "buy_notional_est": 272501.15,
-      "sell_notional_est": 1477503.15,
-      "politicians": [
-        "Josh Gottheimer",
-        "William R. Keating",
-        "Thomas H. Kean, Jr.",
-        "Walter J Clayton",
-        "Donald J Trump",
-        "Pete Sessions"
-      ],
-      "notable_politicians": [
-        "Josh Gottheimer"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Josh Gottheimer",
-          "date": "2026-11-11",
-          "filing_date": "2026-12-15",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.3
-        },
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-02",
-          "filing_date": "2026-11-01",
-          "amount_label": "$100,001 - $250,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-12-15",
-      "net_flow_score": -0.5,
-      "congress_score": -1.91,
-      "congress_boost": 0.7135
-    },
     "PANW": {
       "symbol": "PANW",
       "buy_count": 3,
@@ -328,53 +1038,37 @@
     },
     "DDOG": {
       "symbol": "DDOG",
-      "buy_count": 1,
+      "buy_count": 0,
       "sell_count": 1,
-      "buy_notional_est": 75000.5,
+      "buy_notional_est": 0.0,
       "sell_notional_est": 32500.5,
       "politicians": [
         "Jonathan L. Jackson"
       ],
       "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Jonathan L. Jackson",
-          "date": "2026-09-28",
-          "filing_date": "2026-10-19",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.0
-        }
-      ],
+      "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-12-14",
-      "net_flow_score": 0.0,
-      "congress_score": 0.085,
-      "congress_boost": 1.0128
+      "net_flow_score": -1.0,
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
     },
     "GH": {
       "symbol": "GH",
-      "buy_count": 1,
+      "buy_count": 0,
       "sell_count": 1,
-      "buy_notional_est": 32500.5,
+      "buy_notional_est": 0.0,
       "sell_notional_est": 32500.5,
       "politicians": [
         "Jonathan L. Jackson"
       ],
       "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Jonathan L. Jackson",
-          "date": "2026-09-28",
-          "filing_date": "2026-10-19",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
+      "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-12-14",
-      "net_flow_score": 0.0,
-      "congress_score": 0.0,
-      "congress_boost": 1.0
+      "net_flow_score": -1.0,
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
     },
     "NVT": {
       "symbol": "NVT",
@@ -415,9 +1109,9 @@
     "JNJ": {
       "symbol": "JNJ",
       "buy_count": 2,
-      "sell_count": 1,
+      "sell_count": 0,
       "buy_notional_est": 68251.05,
-      "sell_notional_est": 35750.55,
+      "sell_notional_est": 0.0,
       "politicians": [
         "Ro Khanna",
         "Donald J Trump"
@@ -443,9 +1137,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-12-10",
-      "net_flow_score": 0.3333,
-      "congress_score": 0.565,
-      "congress_boost": 1.0848
+      "net_flow_score": 1.0,
+      "congress_score": 0.6365,
+      "congress_boost": 1.0955
     },
     "AMD": {
       "symbol": "AMD",
@@ -494,15 +1188,14 @@
     "BAC": {
       "symbol": "BAC",
       "buy_count": 1,
-      "sell_count": 4,
+      "sell_count": 3,
       "buy_notional_est": 32500.5,
-      "sell_notional_est": 175752.05,
+      "sell_notional_est": 100751.55,
       "politicians": [
         "Ro Khanna",
         "Harriet M. Hageman",
         "Walter J Clayton",
-        "Donald J Trump",
-        "Laurel M. Lee"
+        "Donald J Trump"
       ],
       "notable_politicians": [
         "Ro Khanna"
@@ -518,9 +1211,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-12-10",
-      "net_flow_score": -0.6,
-      "congress_score": 0.2135,
-      "congress_boost": 1.032
+      "net_flow_score": -0.5,
+      "congress_score": 0.3635,
+      "congress_boost": 1.0545
     },
     "MS": {
       "symbol": "MS",
@@ -550,36 +1243,6 @@
       "congress_score": 0.422,
       "congress_boost": 1.0633
     },
-    "INTC": {
-      "symbol": "INTC",
-      "buy_count": 1,
-      "sell_count": 3,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 100751.55,
-      "politicians": [
-        "Ro Khanna",
-        "Kevin Hern",
-        "Walter J Clayton",
-        "Donald J Trump"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-02",
-          "filing_date": "2026-11-01",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-12-10",
-      "net_flow_score": -0.5,
-      "congress_score": 0.3635,
-      "congress_boost": 1.0545
-    },
     "ODFL": {
       "symbol": "ODFL",
       "buy_count": 0,
@@ -602,9 +1265,9 @@
     "ORCL": {
       "symbol": "ORCL",
       "buy_count": 2,
-      "sell_count": 1,
+      "sell_count": 0,
       "buy_notional_est": 210751.05,
-      "sell_notional_est": 35750.55,
+      "sell_notional_est": 0.0,
       "politicians": [
         "Ro Khanna",
         "Donald J Trump"
@@ -630,9 +1293,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-12-10",
-      "net_flow_score": 0.3333,
-      "congress_score": 0.85,
-      "congress_boost": 1.1275
+      "net_flow_score": 1.0,
+      "congress_score": 0.9215,
+      "congress_boost": 1.1382
     },
     "HBAN": {
       "symbol": "HBAN",
@@ -796,14 +1459,13 @@
     },
     "TSLA": {
       "symbol": "TSLA",
-      "buy_count": 3,
-      "sell_count": 2,
-      "buy_notional_est": 285751.55,
-      "sell_notional_est": 68251.05,
+      "buy_count": 2,
+      "sell_count": 1,
+      "buy_notional_est": 250001.0,
+      "sell_notional_est": 35750.55,
       "politicians": [
         "Ro Khanna",
-        "Donald J Trump",
-        "Pete Sessions"
+        "Donald J Trump"
       ],
       "notable_politicians": [
         "Ro Khanna"
@@ -822,30 +1484,22 @@
           "filing_date": "2026-11-01",
           "amount_label": "$100,001 - $250,000",
           "weight": 1.0
-        },
-        {
-          "politician": "Ro Khanna",
-          "date": "2026-09-11",
-          "filing_date": "2026-10-07",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
         }
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-12-10",
-      "net_flow_score": 0.2,
-      "congress_score": 0.935,
-      "congress_boost": 1.1402
+      "net_flow_score": 0.3333,
+      "congress_score": 0.9285,
+      "congress_boost": 1.1393
     },
     "NOW": {
       "symbol": "NOW",
       "buy_count": 0,
-      "sell_count": 2,
+      "sell_count": 1,
       "buy_notional_est": 0.0,
-      "sell_notional_est": 110751.05,
+      "sell_notional_est": 35750.55,
       "politicians": [
-        "Ro Khanna",
-        "Tony Wied"
+        "Ro Khanna"
       ],
       "notable_politicians": [
         "Ro Khanna"
@@ -854,8 +1508,8 @@
       "pelosi_buy": false,
       "last_filing_date": "2026-12-10",
       "net_flow_score": -1.0,
-      "congress_score": 0.2785,
-      "congress_boost": 1.0418
+      "congress_score": 0.4285,
+      "congress_boost": 1.0643
     },
     "T": {
       "symbol": "T",
@@ -888,13 +1542,11 @@
     "GOOG": {
       "symbol": "GOOG",
       "buy_count": 1,
-      "sell_count": 2,
+      "sell_count": 0,
       "buy_notional_est": 35750.55,
-      "sell_notional_est": 250001.0,
+      "sell_notional_est": 0.0,
       "politicians": [
-        "Ro Khanna",
-        "Pete Sessions",
-        "Michael A. Rulli"
+        "Ro Khanna"
       ],
       "notable_politicians": [
         "Ro Khanna"
@@ -910,9 +1562,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-12-10",
-      "net_flow_score": -0.3333,
-      "congress_score": 0.0715,
-      "congress_boost": 1.0107
+      "net_flow_score": 1.0,
+      "congress_score": 0.5715,
+      "congress_boost": 1.0857
     },
     "RSP": {
       "symbol": "RSP",
@@ -941,143 +1593,16 @@
       "congress_score": 0.5715,
       "congress_boost": 1.0857
     },
-    "TXN": {
-      "symbol": "TXN",
-      "buy_count": 1,
-      "sell_count": 2,
-      "buy_notional_est": 35750.55,
-      "sell_notional_est": 68251.05,
-      "politicians": [
-        "Ro Khanna",
-        "Kevin Hern"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Ro Khanna",
-          "date": "2026-11-02",
-          "filing_date": "2026-12-10",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-12-10",
-      "net_flow_score": -0.3333,
-      "congress_score": 0.435,
-      "congress_boost": 1.0653
-    },
-    "AAPL": {
-      "symbol": "AAPL",
-      "buy_count": 2,
-      "sell_count": 4,
-      "buy_notional_est": 210751.05,
-      "sell_notional_est": 887502.2,
-      "politicians": [
-        "Tommy Tuberville",
-        "Ro Khanna",
-        "Walter J Clayton",
-        "Donald J Trump",
-        "Pete Sessions",
-        "Christopher Phelan"
-      ],
-      "notable_politicians": [
-        "Tommy Tuberville",
-        "Ro Khanna"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Ro Khanna",
-          "date": "2026-10-02",
-          "filing_date": "2026-11-05",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
-        },
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-02",
-          "filing_date": "2026-11-01",
-          "amount_label": "$100,001 - $250,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-12-07",
-      "net_flow_score": -0.3333,
-      "congress_score": -0.3535,
-      "congress_boost": 0.947
-    },
-    "GOOGL": {
-      "symbol": "GOOGL",
-      "buy_count": 2,
-      "sell_count": 3,
-      "buy_notional_est": 250001.0,
-      "sell_notional_est": 253001.7,
-      "politicians": [
-        "Tommy Tuberville",
-        "William R. Keating",
-        "Walter J Clayton",
-        "Donald J Trump"
-      ],
-      "notable_politicians": [
-        "Tommy Tuberville"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-02",
-          "filing_date": "2026-11-01",
-          "amount_label": "$100,001 - $250,000",
-          "weight": 1.0
-        },
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-01",
-          "filing_date": "2026-11-01",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-12-07",
-      "net_flow_score": -0.2,
-      "congress_score": 0.494,
-      "congress_boost": 1.0741
-    },
-    "CVX": {
-      "symbol": "CVX",
-      "buy_count": 0,
-      "sell_count": 3,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 97501.5,
-      "politicians": [
-        "Carol D. Miller",
-        "Pete Sessions",
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-12-07",
-      "net_flow_score": -1.0,
-      "congress_score": -0.195,
-      "congress_boost": 0.9708
-    },
     "SPGI": {
       "symbol": "SPGI",
-      "buy_count": 2,
+      "buy_count": 1,
       "sell_count": 0,
-      "buy_notional_est": 122501.09999999999,
+      "buy_notional_est": 32500.5,
       "sell_notional_est": 0.0,
       "politicians": [
-        "Carol D. Miller",
-        "Michael T. McCaul"
+        "Carol D. Miller"
       ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
+      "notable_politicians": [],
       "recent_buys": [
         {
           "politician": "Carol D. Miller",
@@ -1085,37 +1610,27 @@
           "filing_date": "2026-12-07",
           "amount_label": "$15,001 - $50,000",
           "weight": 1.0
-        },
-        {
-          "politician": "Michael T. McCaul",
-          "date": "2026-08-13",
-          "filing_date": "2026-10-14",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.2
         }
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-12-07",
       "net_flow_score": 1.0,
-      "congress_score": 0.745,
-      "congress_boost": 1.1118
+      "congress_score": 0.065,
+      "congress_boost": 1.0097
     },
     "PEP": {
       "symbol": "PEP",
-      "buy_count": 7,
-      "sell_count": 2,
-      "buy_notional_est": 422253.64999999997,
-      "sell_notional_est": 68251.05,
+      "buy_count": 4,
+      "sell_count": 1,
+      "buy_notional_est": 315002.0,
+      "sell_notional_est": 32500.5,
       "politicians": [
         "Tony Wied",
         "Harriet M. Hageman",
         "Robert F. Onder, Jr.",
-        "Ro Khanna",
         "Donald J Trump"
       ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
+      "notable_politicians": [],
       "recent_buys": [
         {
           "politician": "Tony Wied",
@@ -1130,13 +1645,6 @@
           "filing_date": "2026-12-03",
           "amount_label": "$15,001 - $50,000",
           "weight": 1.0
-        },
-        {
-          "politician": "Ro Khanna",
-          "date": "2026-10-13",
-          "filing_date": "2026-11-05",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
         },
         {
           "politician": "Donald J Trump",
@@ -1155,9 +1663,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-12-04",
-      "net_flow_score": 0.5556,
-      "congress_score": 1.0,
-      "congress_boost": 1.15
+      "net_flow_score": 0.6,
+      "congress_score": 0.565,
+      "congress_boost": 1.0848
     },
     "FIX": {
       "symbol": "FIX",
@@ -1229,9 +1737,9 @@
     "UPST": {
       "symbol": "UPST",
       "buy_count": 0,
-      "sell_count": 2,
+      "sell_count": 1,
       "buy_notional_est": 0.0,
-      "sell_notional_est": 65001.0,
+      "sell_notional_est": 32500.5,
       "politicians": [
         "Tony Wied"
       ],
@@ -1240,8 +1748,8 @@
       "pelosi_buy": false,
       "last_filing_date": "2026-12-04",
       "net_flow_score": -1.0,
-      "congress_score": -0.13,
-      "congress_boost": 0.9805
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
     },
     "ABNB": {
       "symbol": "ABNB",
@@ -1336,34 +1844,6 @@
       "congress_score": 0.15,
       "congress_boost": 1.0225
     },
-    "JPM": {
-      "symbol": "JPM",
-      "buy_count": 1,
-      "sell_count": 4,
-      "buy_notional_est": 75000.5,
-      "sell_notional_est": 515002.0,
-      "politicians": [
-        "William R. Keating",
-        "Walter J Clayton",
-        "Donald J Trump",
-        "Sheldon Whitehouse"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-02",
-          "filing_date": "2026-11-01",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-12-01",
-      "net_flow_score": -0.6,
-      "congress_score": -0.88,
-      "congress_boost": 0.868
-    },
     "NFLX": {
       "symbol": "NFLX",
       "buy_count": 1,
@@ -1424,41 +1904,6 @@
       "congress_score": -0.5,
       "congress_boost": 0.925
     },
-    "ROK": {
-      "symbol": "ROK",
-      "buy_count": 0,
-      "sell_count": 8,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 445004.0,
-      "politicians": [
-        "Kevin Hern",
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-24",
-      "net_flow_score": -1.0,
-      "congress_score": -0.89,
-      "congress_boost": 0.8665
-    },
-    "CMI": {
-      "symbol": "CMI",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-24",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
     "ETN": {
       "symbol": "ETN",
       "buy_count": 0,
@@ -1475,70 +1920,6 @@
       "net_flow_score": -1.0,
       "congress_score": -0.065,
       "congress_boost": 0.9902
-    },
-    "PSX": {
-      "symbol": "PSX",
-      "buy_count": 0,
-      "sell_count": 2,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 65001.0,
-      "politicians": [
-        "Kevin Hern",
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-24",
-      "net_flow_score": -1.0,
-      "congress_score": -0.13,
-      "congress_boost": 0.9805
-    },
-    "STX": {
-      "symbol": "STX",
-      "buy_count": 0,
-      "sell_count": 3,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 97501.5,
-      "politicians": [
-        "Kevin Hern",
-        "Lisa C. McClain"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-24",
-      "net_flow_score": -1.0,
-      "congress_score": -0.195,
-      "congress_boost": 0.9708
-    },
-    "ASML": {
-      "symbol": "ASML",
-      "buy_count": 1,
-      "sell_count": 2,
-      "buy_notional_est": 90000.59999999999,
-      "sell_notional_est": 65001.0,
-      "politicians": [
-        "Kevin Hern",
-        "Michael T. McCaul"
-      ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Michael T. McCaul",
-          "date": "2026-08-07",
-          "filing_date": "2026-10-14",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.2
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-24",
-      "net_flow_score": -0.3333,
-      "congress_score": 0.55,
-      "congress_boost": 1.0825
     },
     "DUK": {
       "symbol": "DUK",
@@ -1603,20 +1984,16 @@
     },
     "VZ": {
       "symbol": "VZ",
-      "buy_count": 3,
-      "sell_count": 3,
-      "buy_notional_est": 100751.55,
-      "sell_notional_est": 140001.5,
+      "buy_count": 2,
+      "sell_count": 2,
+      "buy_notional_est": 65001.0,
+      "sell_notional_est": 107501.0,
       "politicians": [
         "Harriet M. Hageman",
         "Jennifer L. McClellan",
-        "Donald J Trump",
-        "Pete Sessions",
-        "Ro Khanna"
+        "Donald J Trump"
       ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
+      "notable_politicians": [],
       "recent_buys": [
         {
           "politician": "Donald J Trump",
@@ -1631,20 +2008,13 @@
           "filing_date": "2026-11-01",
           "amount_label": "$15,001 - $50,000",
           "weight": 1.0
-        },
-        {
-          "politician": "Ro Khanna",
-          "date": "2026-09-25",
-          "filing_date": "2026-10-07",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
         }
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-23",
       "net_flow_score": 0.0,
-      "congress_score": 0.4215,
-      "congress_boost": 1.0632
+      "congress_score": -0.085,
+      "congress_boost": 0.9872
     },
     "GIS": {
       "symbol": "GIS",
@@ -1696,24 +2066,6 @@
       "congress_score": 0.065,
       "congress_boost": 1.0097
     },
-    "WMB": {
-      "symbol": "WMB",
-      "buy_count": 0,
-      "sell_count": 2,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 407501.0,
-      "politicians": [
-        "Harriet M. Hageman",
-        "Alan Armstrong"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-23",
-      "net_flow_score": -1.0,
-      "congress_score": -0.815,
-      "congress_boost": 0.8778
-    },
     "CVS": {
       "symbol": "CVS",
       "buy_count": 0,
@@ -1734,16 +2086,13 @@
     "UPS": {
       "symbol": "UPS",
       "buy_count": 1,
-      "sell_count": 1,
+      "sell_count": 0,
       "buy_notional_est": 32500.5,
-      "sell_notional_est": 35750.55,
+      "sell_notional_est": 0.0,
       "politicians": [
-        "Harriet M. Hageman",
-        "Ro Khanna"
+        "Harriet M. Hageman"
       ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
+      "notable_politicians": [],
       "recent_buys": [
         {
           "politician": "Harriet M. Hageman",
@@ -1755,9 +2104,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-23",
-      "net_flow_score": 0.0,
-      "congress_score": 0.4935,
-      "congress_boost": 1.074
+      "net_flow_score": 1.0,
+      "congress_score": 0.065,
+      "congress_boost": 1.0097
     },
     "GS": {
       "symbol": "GS",
@@ -1785,527 +2134,22 @@
       "congress_score": -1.035,
       "congress_boost": 0.8448
     },
-    "PTC": {
-      "symbol": "PTC",
-      "buy_count": 0,
-      "sell_count": 3,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 182501.5,
-      "politicians": [
-        "Gilbert Ray Cisneros, Jr.",
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-10",
-      "net_flow_score": -1.0,
-      "congress_score": -0.365,
-      "congress_boost": 0.9453
-    },
-    "MBGL": {
-      "symbol": "MBGL",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 75000.5,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Gilbert Ray Cisneros, Jr."
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Gilbert Ray Cisneros, Jr.",
-          "date": "2026-10-15",
-          "filing_date": "2026-11-10",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-10",
-      "net_flow_score": 1.0,
-      "congress_score": 0.15,
-      "congress_boost": 1.0225
-    },
-    "STRC": {
-      "symbol": "STRC",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 75000.5,
-      "politicians": [
-        "Gilbert Ray Cisneros, Jr."
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-10",
-      "net_flow_score": -1.0,
-      "congress_score": -0.15,
-      "congress_boost": 0.9775
-    },
-    "APP": {
-      "symbol": "APP",
-      "buy_count": 0,
-      "sell_count": 2,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 107501.0,
-      "politicians": [
-        "Gilbert Ray Cisneros, Jr.",
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-10",
-      "net_flow_score": -1.0,
-      "congress_score": -0.215,
-      "congress_boost": 0.9677
-    },
-    "ARGX": {
-      "symbol": "ARGX",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Gilbert Ray Cisneros, Jr."
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Gilbert Ray Cisneros, Jr.",
-          "date": "2026-10-14",
-          "filing_date": "2026-11-10",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-10",
-      "net_flow_score": 1.0,
-      "congress_score": 0.065,
-      "congress_boost": 1.0097
-    },
-    "WBD": {
-      "symbol": "WBD",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 150001.0,
-      "politicians": [
-        "Nancy Pelosi"
-      ],
-      "notable_politicians": [
-        "Nancy Pelosi"
-      ],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-06",
-      "net_flow_score": -1.0,
-      "congress_score": 0.2,
-      "congress_boost": 1.03
-    },
-    "HD": {
-      "symbol": "HD",
-      "buy_count": 2,
-      "sell_count": 9,
-      "buy_notional_est": 68251.05,
-      "sell_notional_est": 3412254.6499999994,
-      "politicians": [
-        "Ro Khanna",
-        "Donald J Trump",
-        "Kevin Hern"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Ro Khanna",
-          "date": "2026-10-13",
-          "filing_date": "2026-11-05",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
-        },
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-02",
-          "filing_date": "2026-11-01",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-05",
-      "net_flow_score": -0.6364,
-      "congress_score": -6.188,
-      "congress_boost": 0.0718
-    },
-    "WMT": {
-      "symbol": "WMT",
-      "buy_count": 2,
-      "sell_count": 4,
-      "buy_notional_est": 68251.05,
-      "sell_notional_est": 360752.05,
-      "politicians": [
-        "Ro Khanna",
-        "Donald J Trump",
-        "Pete Sessions",
-        "Jonathan L. Jackson"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Ro Khanna",
-          "date": "2026-10-13",
-          "filing_date": "2026-11-05",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
-        },
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-02",
-          "filing_date": "2026-11-01",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-05",
-      "net_flow_score": -0.3333,
-      "congress_score": -0.085,
-      "congress_boost": 0.9872
-    },
-    "IR": {
-      "symbol": "IR",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 35750.55,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Ro Khanna"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Ro Khanna",
-          "date": "2026-10-13",
-          "filing_date": "2026-11-05",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-05",
-      "net_flow_score": 1.0,
-      "congress_score": 0.5715,
-      "congress_boost": 1.0857
-    },
-    "LOW": {
-      "symbol": "LOW",
-      "buy_count": 1,
-      "sell_count": 2,
-      "buy_notional_est": 35750.55,
-      "sell_notional_est": 68251.05,
-      "politicians": [
-        "Ro Khanna",
-        "Pete Sessions"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Ro Khanna",
-          "date": "2026-10-13",
-          "filing_date": "2026-11-05",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-05",
-      "net_flow_score": -0.3333,
-      "congress_score": 0.435,
-      "congress_boost": 1.0653
-    },
-    "TMO": {
-      "symbol": "TMO",
-      "buy_count": 1,
-      "sell_count": 1,
-      "buy_notional_est": 75000.5,
-      "sell_notional_est": 35750.55,
-      "politicians": [
-        "Ro Khanna",
-        "Donald J Trump"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-10",
-          "filing_date": "2026-11-01",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-05",
-      "net_flow_score": 0.0,
-      "congress_score": 0.5785,
-      "congress_boost": 1.0868
-    },
-    "MCD": {
-      "symbol": "MCD",
-      "buy_count": 3,
-      "sell_count": 3,
-      "buy_notional_est": 285751.55,
-      "sell_notional_est": 3068251.55,
-      "politicians": [
-        "Ro Khanna",
-        "Donald J Trump",
-        "Pete Sessions"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-11",
-          "filing_date": "2026-11-01",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.0
-        },
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-01",
-          "filing_date": "2026-11-01",
-          "amount_label": "$100,001 - $250,000",
-          "weight": 1.0
-        },
-        {
-          "politician": "Ro Khanna",
-          "date": "2026-09-11",
-          "filing_date": "2026-10-07",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-05",
-      "net_flow_score": 0.0,
-      "congress_score": -5.065,
-      "congress_boost": 0.2402
-    },
-    "IBM": {
-      "symbol": "IBM",
-      "buy_count": 1,
-      "sell_count": 1,
-      "buy_notional_est": 175000.5,
-      "sell_notional_est": 35750.55,
-      "politicians": [
-        "Ro Khanna",
-        "Donald J Trump"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-01",
-          "filing_date": "2026-11-01",
-          "amount_label": "$100,001 - $250,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-05",
-      "net_flow_score": 0.0,
-      "congress_score": 0.7785,
-      "congress_boost": 1.1168
-    },
-    "QCOM": {
-      "symbol": "QCOM",
-      "buy_count": 1,
-      "sell_count": 2,
-      "buy_notional_est": 35750.55,
-      "sell_notional_est": 210751.05,
-      "politicians": [
-        "Ro Khanna",
-        "Donald J Trump"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Ro Khanna",
-          "date": "2026-09-11",
-          "filing_date": "2026-10-07",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-05",
-      "net_flow_score": -0.3333,
-      "congress_score": 0.15,
-      "congress_boost": 1.0225
-    },
-    "CMCSA": {
-      "symbol": "CMCSA",
-      "buy_count": 0,
-      "sell_count": 2,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 3035751.05,
-      "politicians": [
-        "Ro Khanna",
-        "Donald J Trump"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-05",
-      "net_flow_score": -1.0,
-      "congress_score": -5.5715,
-      "congress_boost": 0.1643
-    },
     "AXP": {
       "symbol": "AXP",
-      "buy_count": 1,
+      "buy_count": 0,
       "sell_count": 1,
-      "buy_notional_est": 35750.55,
+      "buy_notional_est": 0.0,
       "sell_notional_est": 750000.5,
       "politicians": [
-        "Ro Khanna",
         "Walter J Clayton"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Ro Khanna",
-          "date": "2026-10-02",
-          "filing_date": "2026-11-05",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-05",
-      "net_flow_score": 0.0,
-      "congress_score": -0.9285,
-      "congress_boost": 0.8607
-    },
-    "APH": {
-      "symbol": "APH",
-      "buy_count": 3,
-      "sell_count": 0,
-      "buy_notional_est": 243251.55,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Ro Khanna",
-        "Donald J Trump"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Ro Khanna",
-          "date": "2026-10-02",
-          "filing_date": "2026-11-05",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
-        },
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-02",
-          "filing_date": "2026-11-01",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        },
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-01",
-          "filing_date": "2026-11-01",
-          "amount_label": "$100,001 - $250,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-05",
-      "net_flow_score": 1.0,
-      "congress_score": 0.9865,
-      "congress_boost": 1.148
-    },
-    "COF": {
-      "symbol": "COF",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 35750.55,
-      "politicians": [
-        "Ro Khanna"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-05",
-      "net_flow_score": -1.0,
-      "congress_score": 0.4285,
-      "congress_boost": 1.0643
-    },
-    "AMT": {
-      "symbol": "AMT",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 35750.55,
-      "politicians": [
-        "Ro Khanna"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-05",
-      "net_flow_score": -1.0,
-      "congress_score": 0.4285,
-      "congress_boost": 1.0643
-    },
-    "AMGN": {
-      "symbol": "AMGN",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Sheldon Whitehouse"
       ],
       "notable_politicians": [],
       "recent_buys": [],
       "pelosi_buy": false,
-      "last_filing_date": "2026-11-02",
+      "last_filing_date": "2026-11-01",
       "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
+      "congress_score": -1.5,
+      "congress_boost": 0.775
     },
     "ADI": {
       "symbol": "ADI",
@@ -2354,20 +2198,19 @@
     "CSCO": {
       "symbol": "CSCO",
       "buy_count": 0,
-      "sell_count": 2,
+      "sell_count": 1,
       "buy_notional_est": 0.0,
-      "sell_notional_est": 65001.0,
+      "sell_notional_est": 32500.5,
       "politicians": [
-        "Walter J Clayton",
-        "Maria Elvira Salazar"
+        "Walter J Clayton"
       ],
       "notable_politicians": [],
       "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-01",
       "net_flow_score": -1.0,
-      "congress_score": -0.13,
-      "congress_boost": 0.9805
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
     },
     "COP": {
       "symbol": "COP",
@@ -2387,44 +2230,15 @@
       "congress_score": -0.13,
       "congress_boost": 0.9805
     },
-    "XOM": {
-      "symbol": "XOM",
-      "buy_count": 1,
-      "sell_count": 3,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 382501.5,
-      "politicians": [
-        "Walter J Clayton",
-        "Donald J Trump",
-        "Christopher Phelan",
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-02",
-          "filing_date": "2026-11-01",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -0.5,
-      "congress_score": -0.7,
-      "congress_boost": 0.895
-    },
     "MA": {
       "symbol": "MA",
       "buy_count": 1,
-      "sell_count": 2,
+      "sell_count": 1,
       "buy_notional_est": 32500.5,
-      "sell_notional_est": 65001.0,
+      "sell_notional_est": 32500.5,
       "politicians": [
         "Walter J Clayton",
-        "Donald J Trump",
-        "Pete Sessions"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -2438,16 +2252,16 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-01",
-      "net_flow_score": -0.3333,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
+      "net_flow_score": 0.0,
+      "congress_score": 0.0,
+      "congress_boost": 1.0
     },
     "META": {
       "symbol": "META",
       "buy_count": 1,
-      "sell_count": 3,
+      "sell_count": 2,
       "buy_notional_est": 75000.5,
-      "sell_notional_est": 1000001.5,
+      "sell_notional_est": 825001.0,
       "politicians": [
         "Walter J Clayton",
         "Donald J Trump",
@@ -2465,9 +2279,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-01",
-      "net_flow_score": -0.5,
-      "congress_score": -1.85,
-      "congress_boost": 0.7225
+      "net_flow_score": -0.3333,
+      "congress_score": -1.5,
+      "congress_boost": 0.775
     },
     "MU": {
       "symbol": "MU",
@@ -2512,42 +2326,14 @@
       "congress_score": -0.065,
       "congress_boost": 0.9902
     },
-    "V": {
-      "symbol": "V",
-      "buy_count": 1,
-      "sell_count": 2,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 65001.0,
-      "politicians": [
-        "Walter J Clayton",
-        "Donald J Trump",
-        "Pete Sessions"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-02",
-          "filing_date": "2026-11-01",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -0.3333,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
     "COST": {
       "symbol": "COST",
       "buy_count": 2,
-      "sell_count": 3,
+      "sell_count": 1,
       "buy_notional_est": 207501.0,
-      "sell_notional_est": 582501.5,
+      "sell_notional_est": 32500.5,
       "politicians": [
-        "Donald J Trump",
-        "Pete Sessions"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -2568,9 +2354,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-01",
-      "net_flow_score": -0.2,
-      "congress_score": -0.75,
-      "congress_boost": 0.8875
+      "net_flow_score": 0.3333,
+      "congress_score": 0.35,
+      "congress_boost": 1.0525
     },
     "GOVT": {
       "symbol": "GOVT",
@@ -2606,6 +2392,23 @@
       "congress_score": -1.5,
       "congress_boost": 0.775
     },
+    "CMCSA": {
+      "symbol": "CMCSA",
+      "buy_count": 0,
+      "sell_count": 1,
+      "buy_notional_est": 0.0,
+      "sell_notional_est": 3000000.5,
+      "politicians": [
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-11-01",
+      "net_flow_score": -1.0,
+      "congress_score": -6.0,
+      "congress_boost": 0.1
+    },
     "FIS": {
       "symbol": "FIS",
       "buy_count": 1,
@@ -2631,6 +2434,38 @@
       "congress_score": -5.935,
       "congress_boost": 0.1098
     },
+    "MCD": {
+      "symbol": "MCD",
+      "buy_count": 2,
+      "sell_count": 1,
+      "buy_notional_est": 250001.0,
+      "sell_notional_est": 3000000.5,
+      "politicians": [
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-11",
+          "filing_date": "2026-11-01",
+          "amount_label": "$50,001 - $100,000",
+          "weight": 1.0
+        },
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-01",
+          "filing_date": "2026-11-01",
+          "amount_label": "$100,001 - $250,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-11-01",
+      "net_flow_score": 0.3333,
+      "congress_score": -5.5,
+      "congress_boost": 0.175
+    },
     "CORT": {
       "symbol": "CORT",
       "buy_count": 0,
@@ -2651,12 +2486,11 @@
     "TTD": {
       "symbol": "TTD",
       "buy_count": 2,
-      "sell_count": 1,
+      "sell_count": 0,
       "buy_notional_est": 150001.0,
-      "sell_notional_est": 32500.5,
+      "sell_notional_est": 0.0,
       "politicians": [
-        "Donald J Trump",
-        "Tony Wied"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -2677,9 +2511,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-01",
-      "net_flow_score": 0.3333,
-      "congress_score": 0.235,
-      "congress_boost": 1.0353
+      "net_flow_score": 1.0,
+      "congress_score": 0.3,
+      "congress_boost": 1.045
     },
     "BLDR": {
       "symbol": "BLDR",
@@ -2781,57 +2615,6 @@
       "congress_score": 0.15,
       "congress_boost": 1.0225
     },
-    "TJX": {
-      "symbol": "TJX",
-      "buy_count": 4,
-      "sell_count": 4,
-      "buy_notional_est": 818252.05,
-      "sell_notional_est": 272502.0,
-      "politicians": [
-        "Donald J Trump",
-        "Pete Sessions",
-        "Ro Khanna",
-        "Kevin Hern"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-16",
-          "filing_date": "2026-11-01",
-          "amount_label": "$250,001 - $500,000",
-          "weight": 1.0
-        },
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-15",
-          "filing_date": "2026-11-01",
-          "amount_label": "$250,001 - $500,000",
-          "weight": 1.0
-        },
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-02",
-          "filing_date": "2026-11-01",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        },
-        {
-          "politician": "Ro Khanna",
-          "date": "2026-09-11",
-          "filing_date": "2026-10-07",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": 0.0,
-      "congress_score": 1.0,
-      "congress_boost": 1.15
-    },
     "MSI": {
       "symbol": "MSI",
       "buy_count": 0,
@@ -2913,32 +2696,6 @@
       "congress_score": 0.13,
       "congress_boost": 1.0195
     },
-    "UNH": {
-      "symbol": "UNH",
-      "buy_count": 1,
-      "sell_count": 3,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 97501.5,
-      "politicians": [
-        "Donald J Trump",
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-02",
-          "filing_date": "2026-11-01",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -0.5,
-      "congress_score": -0.13,
-      "congress_boost": 0.9805
-    },
     "TRGP": {
       "symbol": "TRGP",
       "buy_count": 1,
@@ -2963,6 +2720,31 @@
       "net_flow_score": 1.0,
       "congress_score": 0.065,
       "congress_boost": 1.0097
+    },
+    "TMO": {
+      "symbol": "TMO",
+      "buy_count": 1,
+      "sell_count": 0,
+      "buy_notional_est": 75000.5,
+      "sell_notional_est": 0.0,
+      "politicians": [
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-10",
+          "filing_date": "2026-11-01",
+          "amount_label": "$50,001 - $100,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-11-01",
+      "net_flow_score": 1.0,
+      "congress_score": 0.15,
+      "congress_boost": 1.0225
     },
     "AJG": {
       "symbol": "AJG",
@@ -3017,16 +2799,13 @@
     "BKNG": {
       "symbol": "BKNG",
       "buy_count": 1,
-      "sell_count": 1,
+      "sell_count": 0,
       "buy_notional_est": 32500.5,
-      "sell_notional_est": 39000.6,
+      "sell_notional_est": 0.0,
       "politicians": [
-        "Donald J Trump",
-        "Michael T. McCaul"
+        "Donald J Trump"
       ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
+      "notable_politicians": [],
       "recent_buys": [
         {
           "politician": "Donald J Trump",
@@ -3038,9 +2817,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-01",
-      "net_flow_score": 0.0,
-      "congress_score": 0.487,
-      "congress_boost": 1.0731
+      "net_flow_score": 1.0,
+      "congress_score": 0.065,
+      "congress_boost": 1.0097
     },
     "TW": {
       "symbol": "TW",
@@ -3270,41 +3049,29 @@
     },
     "PHM": {
       "symbol": "PHM",
-      "buy_count": 1,
+      "buy_count": 0,
       "sell_count": 1,
-      "buy_notional_est": 35750.55,
+      "buy_notional_est": 0.0,
       "sell_notional_est": 32500.5,
       "politicians": [
-        "Donald J Trump",
-        "Ro Khanna"
+        "Donald J Trump"
       ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Ro Khanna",
-          "date": "2026-09-11",
-          "filing_date": "2026-10-07",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
-        }
-      ],
+      "notable_politicians": [],
+      "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-01",
-      "net_flow_score": 0.0,
-      "congress_score": 0.5065,
-      "congress_boost": 1.076
+      "net_flow_score": -1.0,
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
     },
     "SNOW": {
       "symbol": "SNOW",
-      "buy_count": 2,
+      "buy_count": 1,
       "sell_count": 1,
-      "buy_notional_est": 65001.0,
+      "buy_notional_est": 32500.5,
       "sell_notional_est": 75000.5,
       "politicians": [
-        "Donald J Trump",
-        "Maria Elvira Salazar"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -3314,20 +3081,13 @@
           "filing_date": "2026-11-01",
           "amount_label": "$15,001 - $50,000",
           "weight": 1.0
-        },
-        {
-          "politician": "Maria Elvira Salazar",
-          "date": "2026-09-04",
-          "filing_date": "2026-10-07",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
         }
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-01",
-      "net_flow_score": 0.3333,
-      "congress_score": -0.02,
-      "congress_boost": 0.997
+      "net_flow_score": 0.0,
+      "congress_score": -0.085,
+      "congress_boost": 0.9872
     },
     "NET": {
       "symbol": "NET",
@@ -3349,34 +3109,30 @@
     "IQV": {
       "symbol": "IQV",
       "buy_count": 0,
-      "sell_count": 2,
+      "sell_count": 1,
       "buy_notional_est": 0.0,
-      "sell_notional_est": 65001.0,
+      "sell_notional_est": 32500.5,
       "politicians": [
-        "Donald J Trump",
-        "Kevin Hern"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-01",
       "net_flow_score": -1.0,
-      "congress_score": -0.13,
-      "congress_boost": 0.9805
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
     },
     "ISRG": {
       "symbol": "ISRG",
-      "buy_count": 2,
+      "buy_count": 1,
       "sell_count": 1,
-      "buy_notional_est": 265001.1,
+      "buy_notional_est": 175000.5,
       "sell_notional_est": 32500.5,
       "politicians": [
-        "Donald J Trump",
-        "Michael T. McCaul"
+        "Donald J Trump"
       ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
+      "notable_politicians": [],
       "recent_buys": [
         {
           "politician": "Donald J Trump",
@@ -3384,20 +3140,13 @@
           "filing_date": "2026-11-01",
           "amount_label": "$100,001 - $250,000",
           "weight": 1.0
-        },
-        {
-          "politician": "Michael T. McCaul",
-          "date": "2026-08-07",
-          "filing_date": "2026-10-14",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.2
         }
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-01",
-      "net_flow_score": 0.3333,
-      "congress_score": 0.965,
-      "congress_boost": 1.1447
+      "net_flow_score": 0.0,
+      "congress_score": 0.285,
+      "congress_boost": 1.0428
     },
     "CRWV": {
       "symbol": "CRWV",
@@ -3448,6 +3197,38 @@
       "net_flow_score": 1.0,
       "congress_score": 0.065,
       "congress_boost": 1.0097
+    },
+    "APH": {
+      "symbol": "APH",
+      "buy_count": 2,
+      "sell_count": 0,
+      "buy_notional_est": 207501.0,
+      "sell_notional_est": 0.0,
+      "politicians": [
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-02",
+          "filing_date": "2026-11-01",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        },
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-01",
+          "filing_date": "2026-11-01",
+          "amount_label": "$100,001 - $250,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-11-01",
+      "net_flow_score": 1.0,
+      "congress_score": 0.415,
+      "congress_boost": 1.0622
     },
     "ABBV": {
       "symbol": "ABBV",
@@ -3523,32 +3304,6 @@
       "net_flow_score": 1.0,
       "congress_score": 0.065,
       "congress_boost": 1.0097
-    },
-    "CDNS": {
-      "symbol": "CDNS",
-      "buy_count": 1,
-      "sell_count": 2,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 65001.0,
-      "politicians": [
-        "Donald J Trump",
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-02",
-          "filing_date": "2026-11-01",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -0.3333,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
     },
     "LLY": {
       "symbol": "LLY",
@@ -3728,16 +3483,13 @@
     "ANET": {
       "symbol": "ANET",
       "buy_count": 1,
-      "sell_count": 1,
+      "sell_count": 0,
       "buy_notional_est": 32500.5,
-      "sell_notional_est": 39000.6,
+      "sell_notional_est": 0.0,
       "politicians": [
-        "Donald J Trump",
-        "Michael T. McCaul"
+        "Donald J Trump"
       ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
+      "notable_politicians": [],
       "recent_buys": [
         {
           "politician": "Donald J Trump",
@@ -3749,9 +3501,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-01",
-      "net_flow_score": 0.0,
-      "congress_score": 0.487,
-      "congress_boost": 1.0731
+      "net_flow_score": 1.0,
+      "congress_score": 0.065,
+      "congress_boost": 1.0097
     },
     "PFE": {
       "symbol": "PFE",
@@ -3995,12 +3747,11 @@
     "BSX": {
       "symbol": "BSX",
       "buy_count": 1,
-      "sell_count": 3,
+      "sell_count": 0,
       "buy_notional_est": 175000.5,
-      "sell_notional_est": 182501.5,
+      "sell_notional_est": 0.0,
       "politicians": [
-        "Donald J Trump",
-        "Kevin Hern"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [
@@ -4014,9 +3765,34 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-01",
-      "net_flow_score": -0.5,
-      "congress_score": -0.015,
-      "congress_boost": 0.9978
+      "net_flow_score": 1.0,
+      "congress_score": 0.35,
+      "congress_boost": 1.0525
+    },
+    "IBM": {
+      "symbol": "IBM",
+      "buy_count": 1,
+      "sell_count": 0,
+      "buy_notional_est": 175000.5,
+      "sell_notional_est": 0.0,
+      "politicians": [
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-01",
+          "filing_date": "2026-11-01",
+          "amount_label": "$100,001 - $250,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-11-01",
+      "net_flow_score": 1.0,
+      "congress_score": 0.35,
+      "congress_boost": 1.0525
     },
     "JCI": {
       "symbol": "JCI",
@@ -4117,32 +3893,6 @@
       "net_flow_score": 1.0,
       "congress_score": 0.15,
       "congress_boost": 1.0225
-    },
-    "ORLY": {
-      "symbol": "ORLY",
-      "buy_count": 1,
-      "sell_count": 2,
-      "buy_notional_est": 75000.5,
-      "sell_notional_est": 65001.0,
-      "politicians": [
-        "Donald J Trump",
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-01",
-          "filing_date": "2026-11-01",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -0.3333,
-      "congress_score": 0.02,
-      "congress_boost": 1.003
     },
     "PODD": {
       "symbol": "PODD",
@@ -4608,20 +4358,19 @@
     "ITW": {
       "symbol": "ITW",
       "buy_count": 0,
-      "sell_count": 5,
+      "sell_count": 1,
       "buy_notional_est": 0.0,
-      "sell_notional_est": 205002.5,
+      "sell_notional_est": 32500.5,
       "politicians": [
-        "Donald J Trump",
-        "Kevin Hern"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-01",
       "net_flow_score": -1.0,
-      "congress_score": -0.41,
-      "congress_boost": 0.9385
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
     },
     "NI": {
       "symbol": "NI",
@@ -4728,23 +4477,19 @@
     "LIN": {
       "symbol": "LIN",
       "buy_count": 0,
-      "sell_count": 5,
+      "sell_count": 1,
       "buy_notional_est": 0.0,
-      "sell_notional_est": 165752.55,
+      "sell_notional_est": 32500.5,
       "politicians": [
-        "Donald J Trump",
-        "Kevin Hern",
-        "Ro Khanna"
+        "Donald J Trump"
       ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
+      "notable_politicians": [],
       "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-01",
       "net_flow_score": -1.0,
-      "congress_score": 0.1685,
-      "congress_boost": 1.0253
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
     },
     "CASY": {
       "symbol": "CASY",
@@ -4884,32 +4629,20 @@
     },
     "NEE": {
       "symbol": "NEE",
-      "buy_count": 1,
-      "sell_count": 3,
-      "buy_notional_est": 35750.55,
-      "sell_notional_est": 97501.5,
+      "buy_count": 0,
+      "sell_count": 1,
+      "buy_notional_est": 0.0,
+      "sell_notional_est": 32500.5,
       "politicians": [
-        "Donald J Trump",
-        "Kevin Hern",
-        "Ro Khanna"
+        "Donald J Trump"
       ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Ro Khanna",
-          "date": "2026-09-25",
-          "filing_date": "2026-10-07",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
-        }
-      ],
+      "notable_politicians": [],
+      "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-01",
-      "net_flow_score": -0.5,
-      "congress_score": 0.3765,
-      "congress_boost": 1.0565
+      "net_flow_score": -1.0,
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
     },
     "CARR": {
       "symbol": "CARR",
@@ -4931,20 +4664,19 @@
     "HON": {
       "symbol": "HON",
       "buy_count": 0,
-      "sell_count": 2,
+      "sell_count": 1,
       "buy_notional_est": 0.0,
-      "sell_notional_est": 107501.0,
+      "sell_notional_est": 75000.5,
       "politicians": [
-        "Donald J Trump",
-        "Kevin Hern"
+        "Donald J Trump"
       ],
       "notable_politicians": [],
       "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-01",
       "net_flow_score": -1.0,
-      "congress_score": -0.215,
-      "congress_boost": 0.9677
+      "congress_score": -0.15,
+      "congress_boost": 0.9775
     },
     "LHX": {
       "symbol": "LHX",
@@ -4999,29 +4731,20 @@
     },
     "NXPI": {
       "symbol": "NXPI",
-      "buy_count": 1,
+      "buy_count": 0,
       "sell_count": 1,
-      "buy_notional_est": 32500.5,
+      "buy_notional_est": 0.0,
       "sell_notional_est": 75000.5,
       "politicians": [
-        "Donald J Trump",
-        "Gilbert Ray Cisneros, Jr."
+        "Donald J Trump"
       ],
       "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Gilbert Ray Cisneros, Jr.",
-          "date": "2026-09-09",
-          "filing_date": "2026-10-12",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
+      "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-01",
-      "net_flow_score": 0.0,
-      "congress_score": -0.085,
-      "congress_boost": 0.9872
+      "net_flow_score": -1.0,
+      "congress_score": -0.15,
+      "congress_boost": 0.9775
     },
     "CITR": {
       "symbol": "CITR",
@@ -5074,6 +4797,23 @@
       "congress_score": -0.15,
       "congress_boost": 0.9775
     },
+    "APP": {
+      "symbol": "APP",
+      "buy_count": 0,
+      "sell_count": 1,
+      "buy_notional_est": 0.0,
+      "sell_notional_est": 75000.5,
+      "politicians": [
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-11-01",
+      "net_flow_score": -1.0,
+      "congress_score": -0.15,
+      "congress_boost": 0.9775
+    },
     "TT": {
       "symbol": "TT",
       "buy_count": 0,
@@ -5090,93 +4830,6 @@
       "net_flow_score": -1.0,
       "congress_score": -0.35,
       "congress_boost": 0.9475
-    },
-    "CI": {
-      "symbol": "CI",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 175000.5,
-      "politicians": [
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -1.0,
-      "congress_score": -0.35,
-      "congress_boost": 0.9475
-    },
-    "FICO": {
-      "symbol": "FICO",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 175000.5,
-      "politicians": [
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -1.0,
-      "congress_score": -0.35,
-      "congress_boost": 0.9475
-    },
-    "ABT": {
-      "symbol": "ABT",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 75000.5,
-      "politicians": [
-        "Pete Sessions"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-27",
-      "net_flow_score": -1.0,
-      "congress_score": -0.15,
-      "congress_boost": 0.9775
-    },
-    "CMG": {
-      "symbol": "CMG",
-      "buy_count": 0,
-      "sell_count": 2,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 65001.0,
-      "politicians": [
-        "Pete Sessions",
-        "Tony Wied"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-27",
-      "net_flow_score": -1.0,
-      "congress_score": -0.13,
-      "congress_boost": 0.9805
-    },
-    "SBUX": {
-      "symbol": "SBUX",
-      "buy_count": 0,
-      "sell_count": 2,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 65001.0,
-      "politicians": [
-        "Pete Sessions",
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-27",
-      "net_flow_score": -1.0,
-      "congress_score": -0.13,
-      "congress_boost": 0.9805
     },
     "EPD": {
       "symbol": "EPD",
@@ -5228,1042 +4881,15 @@
       "net_flow_score": -1.0,
       "congress_score": -0.75,
       "congress_boost": 0.8875
-    },
-    "EL": {
-      "symbol": "EL",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 75000.5,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Jonathan L. Jackson"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Jonathan L. Jackson",
-          "date": "2026-09-28",
-          "filing_date": "2026-10-19",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-19",
-      "net_flow_score": 1.0,
-      "congress_score": 0.15,
-      "congress_boost": 1.0225
-    },
-    "VSAT": {
-      "symbol": "VSAT",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 75000.5,
-      "politicians": [
-        "Jonathan L. Jackson"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-19",
-      "net_flow_score": -1.0,
-      "congress_score": -0.15,
-      "congress_boost": 0.9775
-    },
-    "NOKBF": {
-      "symbol": "NOKBF",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Laurel M. Lee"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Laurel M. Lee",
-          "date": "2026-09-18",
-          "filing_date": "2026-10-16",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-16",
-      "net_flow_score": 1.0,
-      "congress_score": 0.065,
-      "congress_boost": 1.0097
-    },
-    "AZO": {
-      "symbol": "AZO",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Rick W. Allen"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-14",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "ACN": {
-      "symbol": "ACN",
-      "buy_count": 2,
-      "sell_count": 0,
-      "buy_notional_est": 180001.19999999998,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Michael T. McCaul"
-      ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Michael T. McCaul",
-          "date": "2026-08-28",
-          "filing_date": "2026-10-14",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.2
-        },
-        {
-          "politician": "Michael T. McCaul",
-          "date": "2026-08-25",
-          "filing_date": "2026-10-14",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.2
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-14",
-      "net_flow_score": 1.0,
-      "congress_score": 0.86,
-      "congress_boost": 1.129
-    },
-    "MRK": {
-      "symbol": "MRK",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 90000.59999999999,
-      "politicians": [
-        "Michael T. McCaul"
-      ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-14",
-      "net_flow_score": -1.0,
-      "congress_score": 0.32,
-      "congress_boost": 1.048
-    },
-    "NUE": {
-      "symbol": "NUE",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 90000.59999999999,
-      "politicians": [
-        "Michael T. McCaul"
-      ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-14",
-      "net_flow_score": -1.0,
-      "congress_score": 0.32,
-      "congress_boost": 1.048
-    },
-    "MWA": {
-      "symbol": "MWA",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 90000.59999999999,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Michael T. McCaul"
-      ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Michael T. McCaul",
-          "date": "2026-08-24",
-          "filing_date": "2026-10-14",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.2
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-14",
-      "net_flow_score": 1.0,
-      "congress_score": 0.68,
-      "congress_boost": 1.102
-    },
-    "ALH": {
-      "symbol": "ALH",
-      "buy_count": 2,
-      "sell_count": 0,
-      "buy_notional_est": 180001.19999999998,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Michael T. McCaul"
-      ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Michael T. McCaul",
-          "date": "2026-08-21",
-          "filing_date": "2026-10-14",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.2
-        },
-        {
-          "politician": "Michael T. McCaul",
-          "date": "2026-08-10",
-          "filing_date": "2026-10-14",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.2
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-14",
-      "net_flow_score": 1.0,
-      "congress_score": 0.86,
-      "congress_boost": 1.129
-    },
-    "HURN": {
-      "symbol": "HURN",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 39000.6,
-      "politicians": [
-        "Michael T. McCaul"
-      ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-14",
-      "net_flow_score": -1.0,
-      "congress_score": 0.422,
-      "congress_boost": 1.0633
-    },
-    "LPX": {
-      "symbol": "LPX",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 90000.59999999999,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Michael T. McCaul"
-      ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Michael T. McCaul",
-          "date": "2026-08-20",
-          "filing_date": "2026-10-14",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.2
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-14",
-      "net_flow_score": 1.0,
-      "congress_score": 0.68,
-      "congress_boost": 1.102
-    },
-    "HAYW": {
-      "symbol": "HAYW",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 90000.59999999999,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Michael T. McCaul"
-      ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Michael T. McCaul",
-          "date": "2026-08-20",
-          "filing_date": "2026-10-14",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.2
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-14",
-      "net_flow_score": 1.0,
-      "congress_score": 0.68,
-      "congress_boost": 1.102
-    },
-    "WDAY": {
-      "symbol": "WDAY",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 39000.6,
-      "politicians": [
-        "Michael T. McCaul"
-      ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-14",
-      "net_flow_score": -1.0,
-      "congress_score": 0.422,
-      "congress_boost": 1.0633
-    },
-    "FBIN": {
-      "symbol": "FBIN",
-      "buy_count": 0,
-      "sell_count": 2,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 129001.19999999998,
-      "politicians": [
-        "Michael T. McCaul"
-      ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-14",
-      "net_flow_score": -1.0,
-      "congress_score": 0.242,
-      "congress_boost": 1.0363
-    },
-    "VVV": {
-      "symbol": "VVV",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 210000.6,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Michael T. McCaul"
-      ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Michael T. McCaul",
-          "date": "2026-08-19",
-          "filing_date": "2026-10-14",
-          "amount_label": "$100,001 - $250,000",
-          "weight": 1.2
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-14",
-      "net_flow_score": 1.0,
-      "congress_score": 0.92,
-      "congress_boost": 1.138
-    },
-    "FCN": {
-      "symbol": "FCN",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 90000.59999999999,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Michael T. McCaul"
-      ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Michael T. McCaul",
-          "date": "2026-08-12",
-          "filing_date": "2026-10-14",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.2
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-14",
-      "net_flow_score": 1.0,
-      "congress_score": 0.68,
-      "congress_boost": 1.102
-    },
-    "TSEM": {
-      "symbol": "TSEM",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 90000.59999999999,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Michael T. McCaul"
-      ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Michael T. McCaul",
-          "date": "2026-08-07",
-          "filing_date": "2026-10-14",
-          "amount_label": "$50,001 - $100,000",
-          "weight": 1.2
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-14",
-      "net_flow_score": 1.0,
-      "congress_score": 0.68,
-      "congress_boost": 1.102
-    },
-    "UBER": {
-      "symbol": "UBER",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 39000.6,
-      "politicians": [
-        "Michael T. McCaul"
-      ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-14",
-      "net_flow_score": -1.0,
-      "congress_score": 0.422,
-      "congress_boost": 1.0633
-    },
-    "RDDT": {
-      "symbol": "RDDT",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 39000.6,
-      "politicians": [
-        "Michael T. McCaul"
-      ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-14",
-      "net_flow_score": -1.0,
-      "congress_score": 0.422,
-      "congress_boost": 1.0633
-    },
-    "NSIT": {
-      "symbol": "NSIT",
-      "buy_count": 0,
-      "sell_count": 2,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 129001.19999999998,
-      "politicians": [
-        "Michael T. McCaul"
-      ],
-      "notable_politicians": [
-        "Michael T. McCaul"
-      ],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-14",
-      "net_flow_score": -1.0,
-      "congress_score": 0.242,
-      "congress_boost": 1.0363
-    },
-    "DVN": {
-      "symbol": "DVN",
-      "buy_count": 0,
-      "sell_count": 5,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 632502.5,
-      "politicians": [
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-13",
-      "net_flow_score": -1.0,
-      "congress_score": -1.265,
-      "congress_boost": 0.8103
-    },
-    "LMT": {
-      "symbol": "LMT",
-      "buy_count": 0,
-      "sell_count": 3,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 97501.5,
-      "politicians": [
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-13",
-      "net_flow_score": -1.0,
-      "congress_score": -0.195,
-      "congress_boost": 0.9708
-    },
-    "MRSH": {
-      "symbol": "MRSH",
-      "buy_count": 0,
-      "sell_count": 3,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 325001.5,
-      "politicians": [
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-13",
-      "net_flow_score": -1.0,
-      "congress_score": -0.65,
-      "congress_boost": 0.9025
-    },
-    "AIO": {
-      "symbol": "AIO",
-      "buy_count": 0,
-      "sell_count": 3,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 97501.5,
-      "politicians": [
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-13",
-      "net_flow_score": -1.0,
-      "congress_score": -0.195,
-      "congress_boost": 0.9708
-    },
-    "EMR": {
-      "symbol": "EMR",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-13",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "BHE": {
-      "symbol": "BHE",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Gilbert Ray Cisneros, Jr."
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Gilbert Ray Cisneros, Jr.",
-          "date": "2026-10-01",
-          "filing_date": "2026-10-12",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-12",
-      "net_flow_score": 1.0,
-      "congress_score": 0.065,
-      "congress_boost": 1.0097
-    },
-    "ITT": {
-      "symbol": "ITT",
-      "buy_count": 0,
-      "sell_count": 2,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 65001.0,
-      "politicians": [
-        "Gilbert Ray Cisneros, Jr."
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-12",
-      "net_flow_score": -1.0,
-      "congress_score": -0.13,
-      "congress_boost": 0.9805
-    },
-    "MTSI": {
-      "symbol": "MTSI",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Gilbert Ray Cisneros, Jr."
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-12",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "ON": {
-      "symbol": "ON",
-      "buy_count": 2,
-      "sell_count": 0,
-      "buy_notional_est": 68251.05,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Gilbert Ray Cisneros, Jr.",
-        "Ro Khanna"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [
-        {
-          "politician": "Gilbert Ray Cisneros, Jr.",
-          "date": "2026-09-28",
-          "filing_date": "2026-10-12",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        },
-        {
-          "politician": "Ro Khanna",
-          "date": "2026-09-23",
-          "filing_date": "2026-10-07",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.1
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-12",
-      "net_flow_score": 1.0,
-      "congress_score": 0.6365,
-      "congress_boost": 1.0955
-    },
-    "CACI": {
-      "symbol": "CACI",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Lisa C. McClain"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Lisa C. McClain",
-          "date": "2026-09-14",
-          "filing_date": "2026-10-12",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-12",
-      "net_flow_score": 1.0,
-      "congress_score": 0.065,
-      "congress_boost": 1.0097
-    },
-    "OLN": {
-      "symbol": "OLN",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Lisa C. McClain"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Lisa C. McClain",
-          "date": "2026-09-14",
-          "filing_date": "2026-10-12",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-12",
-      "net_flow_score": 1.0,
-      "congress_score": 0.065,
-      "congress_boost": 1.0097
-    },
-    "RIG": {
-      "symbol": "RIG",
-      "buy_count": 1,
-      "sell_count": 0,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Lisa C. McClain"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Lisa C. McClain",
-          "date": "2026-09-14",
-          "filing_date": "2026-10-12",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-12",
-      "net_flow_score": 1.0,
-      "congress_score": 0.065,
-      "congress_boost": 1.0097
-    },
-    "RBC": {
-      "symbol": "RBC",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Gilbert Ray Cisneros, Jr."
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-12",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "RVTY": {
-      "symbol": "RVTY",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Gilbert Ray Cisneros, Jr."
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-12",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "AEP": {
-      "symbol": "AEP",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 35750.55,
-      "politicians": [
-        "Ro Khanna"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-07",
-      "net_flow_score": -1.0,
-      "congress_score": 0.4285,
-      "congress_boost": 1.0643
-    },
-    "ED": {
-      "symbol": "ED",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 35750.55,
-      "politicians": [
-        "Ro Khanna"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-07",
-      "net_flow_score": -1.0,
-      "congress_score": 0.4285,
-      "congress_boost": 1.0643
-    },
-    "PLD": {
-      "symbol": "PLD",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 35750.55,
-      "politicians": [
-        "Ro Khanna"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-07",
-      "net_flow_score": -1.0,
-      "congress_score": 0.4285,
-      "congress_boost": 1.0643
-    },
-    "SYK": {
-      "symbol": "SYK",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 35750.55,
-      "politicians": [
-        "Ro Khanna"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-07",
-      "net_flow_score": -1.0,
-      "congress_score": 0.4285,
-      "congress_boost": 1.0643
-    },
-    "IDXX": {
-      "symbol": "IDXX",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 35750.55,
-      "politicians": [
-        "Ro Khanna"
-      ],
-      "notable_politicians": [
-        "Ro Khanna"
-      ],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-10-07",
-      "net_flow_score": -1.0,
-      "congress_score": 0.4285,
-      "congress_boost": 1.0643
-    },
-    "CNP": {
-      "symbol": "CNP",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-25",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "STE": {
-      "symbol": "STE",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-25",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "OKE": {
-      "symbol": "OKE",
-      "buy_count": 0,
-      "sell_count": 2,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 107501.0,
-      "politicians": [
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-25",
-      "net_flow_score": -1.0,
-      "congress_score": -0.215,
-      "congress_boost": 0.9677
-    },
-    "RA": {
-      "symbol": "RA",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-25",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "CR": {
-      "symbol": "CR",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 75000.5,
-      "politicians": [
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-25",
-      "net_flow_score": -1.0,
-      "congress_score": -0.15,
-      "congress_boost": 0.9775
-    },
-    "CXT": {
-      "symbol": "CXT",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-25",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "DHR": {
-      "symbol": "DHR",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-25",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "PRGS": {
-      "symbol": "PRGS",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-25",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "NVS": {
-      "symbol": "NVS",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-25",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "PBA": {
-      "symbol": "PBA",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Kevin Hern"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-09-25",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
     }
   },
   "leaderboard": [
     {
       "politician": "Ro Khanna",
-      "buys": 27,
-      "sells": 39,
-      "unique_symbols": 48,
-      "weight": 1.1,
-      "notable": true
-    },
-    {
-      "politician": "Michael T. McCaul",
-      "buys": 13,
-      "sells": 12,
+      "buys": 9,
+      "sells": 15,
       "unique_symbols": 21,
-      "weight": 1.2,
+      "weight": 1.1,
       "notable": true
     },
     {
@@ -6283,34 +4909,18 @@
       "notable": true
     },
     {
-      "politician": "Nancy Pelosi",
-      "buys": 0,
-      "sells": 1,
-      "unique_symbols": 1,
-      "weight": 2.0,
-      "notable": true
-    },
-    {
       "politician": "Donald J Trump",
       "buys": 116,
-      "sells": 79,
-      "unique_symbols": 159,
+      "sells": 72,
+      "unique_symbols": 156,
       "weight": 1.0,
       "notable": false
     },
     {
-      "politician": "Gilbert Ray Cisneros, Jr.",
-      "buys": 6,
-      "sells": 14,
-      "unique_symbols": 19,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Jonathan L. Jackson",
-      "buys": 5,
-      "sells": 5,
-      "unique_symbols": 7,
+      "politician": "Lucia Kay McBath",
+      "buys": 12,
+      "sells": 1,
+      "unique_symbols": 9,
       "weight": 1.0,
       "notable": false
     },
@@ -6325,15 +4935,15 @@
     {
       "politician": "Tony Wied",
       "buys": 3,
-      "sells": 10,
-      "unique_symbols": 12,
+      "sells": 6,
+      "unique_symbols": 9,
       "weight": 1.0,
       "notable": false
     },
     {
-      "politician": "Lisa C. McClain",
-      "buys": 3,
-      "sells": 1,
+      "politician": "Jonathan L. Jackson",
+      "buys": 2,
+      "sells": 3,
       "unique_symbols": 4,
       "weight": 1.0,
       "notable": false
@@ -6343,6 +4953,14 @@
       "buys": 1,
       "sells": 0,
       "unique_symbols": 1,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
+      "politician": "Gilbert Ray Cisneros, Jr.",
+      "buys": 1,
+      "sells": 6,
+      "unique_symbols": 7,
       "weight": 1.0,
       "notable": false
     },
@@ -6363,18 +4981,10 @@
       "notable": false
     },
     {
-      "politician": "Laurel M. Lee",
-      "buys": 1,
-      "sells": 1,
-      "unique_symbols": 2,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Maria Elvira Salazar",
-      "buys": 1,
-      "sells": 1,
-      "unique_symbols": 2,
+      "politician": "Kevin Hern",
+      "buys": 0,
+      "sells": 42,
+      "unique_symbols": 23,
       "weight": 1.0,
       "notable": false
     },
@@ -6435,14 +5045,6 @@
       "notable": false
     },
     {
-      "politician": "Kevin Hern",
-      "buys": 0,
-      "sells": 70,
-      "unique_symbols": 38,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
       "politician": "Robert F. Onder, Jr.",
       "buys": 0,
       "sells": 4,
@@ -6475,26 +5077,10 @@
       "notable": false
     },
     {
-      "politician": "Sheldon Whitehouse",
-      "buys": 0,
-      "sells": 2,
-      "unique_symbols": 2,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
       "politician": "Walter J Clayton",
       "buys": 0,
       "sells": 25,
       "unique_symbols": 25,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Pete Sessions",
-      "buys": 0,
-      "sells": 20,
-      "unique_symbols": 18,
       "weight": 1.0,
       "notable": false
     },
@@ -6511,30 +5097,6 @@
       "buys": 0,
       "sells": 4,
       "unique_symbols": 4,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Alan Armstrong",
-      "buys": 0,
-      "sells": 1,
-      "unique_symbols": 1,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Michael A. Rulli",
-      "buys": 0,
-      "sells": 1,
-      "unique_symbols": 1,
-      "weight": 1.0,
-      "notable": false
-    },
-    {
-      "politician": "Rick W. Allen",
-      "buys": 0,
-      "sells": 1,
-      "unique_symbols": 1,
       "weight": 1.0,
       "notable": false
     }
@@ -6931,958 +5493,6 @@
       "amount_label": "$15,001 - $50,000",
       "is_late": false,
       "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_20035780_t0",
-      "symbol": "WBD",
-      "politician": "Nancy Pelosi",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-07",
-      "filing_date": "2026-11-06",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g32",
-      "symbol": "HD",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g33",
-      "symbol": "WMT",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g34",
-      "symbol": "IR",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g36",
-      "symbol": "LOW",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g83",
-      "symbol": "PEP",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g84",
-      "symbol": "ORCL",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g85",
-      "symbol": "TMO",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g86",
-      "symbol": "MCD",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g88",
-      "symbol": "IBM",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g89",
-      "symbol": "QCOM",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g90",
-      "symbol": "UPS",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g178",
-      "symbol": "JNJ",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-07",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g179",
-      "symbol": "HD",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-07",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g183",
-      "symbol": "PEP",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-07",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g184",
-      "symbol": "CMCSA",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-07",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g3",
-      "symbol": "AXP",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-10-02",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g4",
-      "symbol": "AAPL",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-10-02",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g5",
-      "symbol": "APH",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-10-02",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g13",
-      "symbol": "COF",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-02",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g14",
-      "symbol": "AMT",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-02",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g87",
-      "symbol": "ACN",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-28",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g88",
-      "symbol": "MRK",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-28",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g86",
-      "symbol": "ACN",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-25",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g89",
-      "symbol": "NUE",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-25",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g18",
-      "symbol": "MWA",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-24",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g19",
-      "symbol": "ALH",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-21",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g75",
-      "symbol": "HURN",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-21",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g16",
-      "symbol": "LPX",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-20",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g17",
-      "symbol": "HAYW",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-20",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g73",
-      "symbol": "WDAY",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-20",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g81",
-      "symbol": "FBIN",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-20",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g11",
-      "symbol": "VVV",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-19",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 175000.5,
-      "amount_label": "$100,001 - $250,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g76",
-      "symbol": "FBIN",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-19",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g23",
-      "symbol": "SPGI",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-13",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g14",
-      "symbol": "FCN",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-12",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g15",
-      "symbol": "ALH",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-10",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g20",
-      "symbol": "TSEM",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-07",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g21",
-      "symbol": "ISRG",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-07",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g22",
-      "symbol": "ASML",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-07",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g69",
-      "symbol": "BKNG",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-07",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g71",
-      "symbol": "UBER",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-07",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g72",
-      "symbol": "RDDT",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-07",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g70",
-      "symbol": "ANET",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-04",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g74",
-      "symbol": "NSIT",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-04",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g80",
-      "symbol": "NSIT",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-03",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g125",
-      "symbol": "VZ",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-25",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g126",
-      "symbol": "NEE",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-25",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g127",
-      "symbol": "PEP",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-25",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g200",
-      "symbol": "AEP",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-25",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g201",
-      "symbol": "ED",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-25",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g202",
-      "symbol": "LIN",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-25",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g203",
-      "symbol": "HD",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-25",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g420",
-      "symbol": "ON",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-23",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g433",
-      "symbol": "AVGO",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-23",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g18",
-      "symbol": "MCD",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g19",
-      "symbol": "TJX",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g20",
-      "symbol": "PHM",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g21",
-      "symbol": "PEP",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g22",
-      "symbol": "QCOM",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g23",
-      "symbol": "TSLA",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g73",
-      "symbol": "HD",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g74",
-      "symbol": "WMT",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g75",
-      "symbol": "TXN",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g76",
-      "symbol": "PLD",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g77",
-      "symbol": "SYK",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g78",
-      "symbol": "LOW",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g79",
-      "symbol": "IDXX",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
     }
   ],
   "watchlistHistory": [
@@ -8273,958 +5883,6 @@
       "side": "sell",
       "transaction_date": "2026-11-30",
       "filing_date": "2026-12-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_20035780_t0",
-      "symbol": "WBD",
-      "politician": "Nancy Pelosi",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-07",
-      "filing_date": "2026-11-06",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g32",
-      "symbol": "HD",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g33",
-      "symbol": "WMT",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g34",
-      "symbol": "IR",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g36",
-      "symbol": "LOW",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g83",
-      "symbol": "PEP",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g84",
-      "symbol": "ORCL",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g85",
-      "symbol": "TMO",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g86",
-      "symbol": "MCD",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g88",
-      "symbol": "IBM",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g89",
-      "symbol": "QCOM",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g90",
-      "symbol": "UPS",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-13",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g178",
-      "symbol": "JNJ",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-07",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g179",
-      "symbol": "HD",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-07",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g183",
-      "symbol": "PEP",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-07",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g184",
-      "symbol": "CMCSA",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-07",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g3",
-      "symbol": "AXP",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-10-02",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g4",
-      "symbol": "AAPL",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-10-02",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g5",
-      "symbol": "APH",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-10-02",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g13",
-      "symbol": "COF",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-02",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116399_g14",
-      "symbol": "AMT",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-10-02",
-      "filing_date": "2026-11-05",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g87",
-      "symbol": "ACN",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-28",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g88",
-      "symbol": "MRK",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-28",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g86",
-      "symbol": "ACN",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-25",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g89",
-      "symbol": "NUE",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-25",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g18",
-      "symbol": "MWA",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-24",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g19",
-      "symbol": "ALH",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-21",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g75",
-      "symbol": "HURN",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-21",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g16",
-      "symbol": "LPX",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-20",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g17",
-      "symbol": "HAYW",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-20",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g73",
-      "symbol": "WDAY",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-20",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g81",
-      "symbol": "FBIN",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-20",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g11",
-      "symbol": "VVV",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-19",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 175000.5,
-      "amount_label": "$100,001 - $250,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g76",
-      "symbol": "FBIN",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-19",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g23",
-      "symbol": "SPGI",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-13",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g14",
-      "symbol": "FCN",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-12",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g15",
-      "symbol": "ALH",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-10",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g20",
-      "symbol": "TSEM",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-07",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g21",
-      "symbol": "ISRG",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-07",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g22",
-      "symbol": "ASML",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "buy",
-      "transaction_date": "2026-08-07",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g69",
-      "symbol": "BKNG",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-07",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g71",
-      "symbol": "UBER",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-07",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g72",
-      "symbol": "RDDT",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-07",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g70",
-      "symbol": "ANET",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-04",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g74",
-      "symbol": "NSIT",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-04",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116378_g80",
-      "symbol": "NSIT",
-      "politician": "Michael T. McCaul",
-      "chamber": "house",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-08-03",
-      "filing_date": "2026-10-14",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g125",
-      "symbol": "VZ",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-25",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g126",
-      "symbol": "NEE",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-25",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g127",
-      "symbol": "PEP",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-25",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g200",
-      "symbol": "AEP",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-25",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g201",
-      "symbol": "ED",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-25",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g202",
-      "symbol": "LIN",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-25",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g203",
-      "symbol": "HD",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-25",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g420",
-      "symbol": "ON",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-23",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g433",
-      "symbol": "AVGO",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-23",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g18",
-      "symbol": "MCD",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g19",
-      "symbol": "TJX",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g20",
-      "symbol": "PHM",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g21",
-      "symbol": "PEP",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g22",
-      "symbol": "QCOM",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g23",
-      "symbol": "TSLA",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "buy",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g73",
-      "symbol": "HD",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g74",
-      "symbol": "WMT",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g75",
-      "symbol": "TXN",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g76",
-      "symbol": "PLD",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g77",
-      "symbol": "SYK",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g78",
-      "symbol": "LOW",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "house_9116376_g79",
-      "symbol": "IDXX",
-      "politician": "Ro Khanna",
-      "chamber": "house",
-      "party": "D",
-      "side": "sell",
-      "transaction_date": "2026-09-11",
-      "filing_date": "2026-10-07",
       "amount_mid_usd": 32500.5,
       "amount_label": "$15,001 - $50,000",
       "is_late": false,
