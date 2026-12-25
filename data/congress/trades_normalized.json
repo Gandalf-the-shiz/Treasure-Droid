@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2026-12-24T10:12:26Z",
-  "count": 4355,
+  "generatedAt": "2026-12-25T10:12:31Z",
+  "count": 4354,
   "trades": [
+    {
+      "id": "house_20038106_t0",
+      "symbol": "NVDA",
+      "politician": "Dwight Evans",
+      "chamber": "house",
+      "party": "D",
+      "side": "sell",
+      "transaction_date": "2026-12-11",
+      "filing_date": "2026-12-23",
+      "amount_mid_usd": 8000.5,
+      "amount_label": "$1,001 - $15,000",
+      "is_late": false,
+      "source": "kadoa_congress_monitor"
+    },
     {
       "id": "house_20038076_t2",
       "symbol": "BOKF",
@@ -51594,7 +51608,7 @@
     },
     {
       "id": "senate_8f97b859-75e2-4739-8392-d375744aea97_t18",
-      "symbol": "WEJTY",
+      "symbol": "WEBJF",
       "politician": "Alan Armstrong",
       "chamber": "senate",
       "party": "R",
@@ -53527,20 +53541,6 @@
     {
       "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g55",
       "symbol": "NKE",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-24",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 8000.5,
-      "amount_label": "$1,001 - $15,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g56",
-      "symbol": "AES",
       "politician": "Donald J Trump",
       "chamber": "executive",
       "party": "",
@@ -60751,20 +60751,6 @@
     {
       "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g727",
       "symbol": "TT",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 175000.5,
-      "amount_label": "$100,001 - $250,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g728",
-      "symbol": "TJX",
       "politician": "Donald J Trump",
       "chamber": "executive",
       "party": "",

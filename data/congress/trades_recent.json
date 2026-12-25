@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T10:12:26Z",
-  "count": 357,
+  "generatedAt": "2026-12-25T10:12:31Z",
+  "count": 356,
   "trades": [
     {
       "id": "house_20038076_t11",
@@ -4891,20 +4891,6 @@
     {
       "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g727",
       "symbol": "TT",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 175000.5,
-      "amount_label": "$100,001 - $250,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g728",
-      "symbol": "TJX",
       "politician": "Donald J Trump",
       "chamber": "executive",
       "party": "",
