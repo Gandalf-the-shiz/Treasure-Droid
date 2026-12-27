@@ -1,20 +1,20 @@
 {
   "date": "2008-08-01",
-  "generatedAt": "2026-12-20T05:11:56Z",
+  "generatedAt": "2026-12-27T05:11:48Z",
   "fredApiAvailable": false,
   "series": {
-    "DFF": 5.0,
-    "T10Y2Y": 0.0,
-    "VIXCLS": 20.0,
+    "DFF": 2.04,
+    "T10Y2Y": 1.46,
+    "VIXCLS": 22.57,
     "UMCSENT": 63.0,
-    "ICSA": 230000.0,
+    "ICSA": 434000.0,
     "SP500": 4500.0,
-    "M2SL": 20000.0,
-    "T10Y3M": 0.0,
+    "M2SL": 7808.8,
+    "T10Y3M": 2.31,
     "BAMLH0A0HYM2": 4.0,
-    "UNRATE": 4.0,
-    "CPIAUCSL": 300.0,
-    "INDPRO": 100.0
+    "UNRATE": 6.1,
+    "CPIAUCSL": 218.69,
+    "INDPRO": 96.9867
   },
   "seriesSource": {
     "DFF": "fred-graph",
@@ -32,17 +32,17 @@
   },
   "regime": "SIDEWAYS",
   "normalisedFeatures": {
-    "macro_vix_norm": 0.1429,
-    "macro_spread_norm": 0.5,
-    "macro_fed_norm": 0.5,
+    "macro_vix_norm": 0.1796,
+    "macro_spread_norm": 0.865,
+    "macro_fed_norm": 0.204,
     "macro_sentiment_norm": 0.2167,
-    "macro_claims_norm": 0.8222,
-    "macro_t10y3m_norm": 0.5,
+    "macro_claims_norm": 0.3689,
+    "macro_t10y3m_norm": 1.0,
     "macro_hy_oas_norm": 0.25,
-    "macro_unrate_norm": 0.8571,
-    "macro_cpi_norm": 0.5,
-    "macro_indpro_norm": 0.5,
+    "macro_unrate_norm": 0.5571,
+    "macro_cpi_norm": 0.0,
+    "macro_indpro_norm": 0.3493,
     "macro_sp500_norm": 0.5,
-    "macro_m2_norm": 0.3333
+    "macro_m2_norm": 0.0
   }
 }
