@@ -2,14 +2,14 @@
   "metadata": {
     "source": "SEC EDGAR",
     "url": "https://www.sec.gov/files/company_tickers_exchange.json",
-    "fetchedAt": "2026-12-20T00:06:21Z",
-    "totalTickers": 7136,
+    "fetchedAt": "2026-12-27T00:06:14Z",
+    "totalTickers": 7115,
     "exchanges": {
-      "NYSE": 2805,
-      "NASDAQ": 4331
+      "NYSE": 2797,
+      "NASDAQ": 4318
     },
     "sectors": {
-      "Other": 7136
+      "Other": 7115
     }
   },
   "tickers": [
@@ -1422,14 +1422,6 @@
       "sicCode": null
     },
     {
-      "symbol": "AFJK",
-      "name": "Aimei Health Technology Co., Ltd.",
-      "cik": "0001979005",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "AFL",
       "name": "AFLAC INC",
       "cik": "0000004977",
@@ -2335,22 +2327,6 @@
     },
     {
       "symbol": "ALIS",
-      "name": "Goodvision AI Holding Ltd",
-      "cik": "0002026767",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "ALISR",
-      "name": "Goodvision AI Holding Ltd",
-      "cik": "0002026767",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "ALISU",
       "name": "Goodvision AI Holding Ltd",
       "cik": "0002026767",
       "exchange": "NASDAQ",
@@ -3319,7 +3295,7 @@
     },
     {
       "symbol": "AOMC",
-      "name": "ODYSSEY MARINE EXPLORATION INC",
+      "name": "American Ocean Minerals Corp",
       "cik": "0000798528",
       "exchange": "NASDAQ",
       "sector": "Other",
@@ -4321,30 +4297,6 @@
       "symbol": "ASO",
       "name": "Academy Sports & Outdoors, Inc.",
       "cik": "0001817358",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "ASPC",
-      "name": "ASPAC III Acquisition Corp.",
-      "cik": "0001890361",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "ASPCR",
-      "name": "ASPAC III Acquisition Corp.",
-      "cik": "0001890361",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "ASPCU",
-      "name": "ASPAC III Acquisition Corp.",
-      "cik": "0001890361",
       "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
@@ -6138,22 +6090,6 @@
       "name": "BTC Development Corp.",
       "cik": "0002042292",
       "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "BDCX",
-      "name": "UBS AG",
-      "cik": "0001114446",
-      "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "BDCZ",
-      "name": "UBS AG",
-      "cik": "0001114446",
-      "exchange": "NYSE",
       "sector": "Other",
       "sicCode": null
     },
@@ -10281,14 +10217,6 @@
       "symbol": "CEF",
       "name": "Sprott Physical Gold & Silver Trust",
       "cik": "0001726122",
-      "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "CEFD",
-      "name": "UBS AG",
-      "cik": "0001114446",
       "exchange": "NYSE",
       "sector": "Other",
       "sicCode": null
@@ -24222,14 +24150,6 @@
       "sicCode": null
     },
     {
-      "symbol": "HL-PB",
-      "name": "HECLA MINING CO/DE/",
-      "cik": "0000719413",
-      "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "HLF",
       "name": "HERBALIFE LTD.",
       "cik": "0001180262",
@@ -25786,14 +25706,6 @@
       "name": "Infobird Co., Ltd",
       "cik": "0001815566",
       "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "IFED",
-      "name": "UBS AG",
-      "cik": "0001114446",
-      "exchange": "NYSE",
       "sector": "Other",
       "sicCode": null
     },
@@ -27462,25 +27374,9 @@
       "sicCode": null
     },
     {
-      "symbol": "JATT",
-      "name": "JATT II Acquisition Corp.",
-      "cik": "0002112446",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "JAZZ",
       "name": "Jazz Pharmaceuticals plc",
       "cik": "0001232524",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "JBDI",
-      "name": "JBDI Holdings Ltd",
-      "cik": "0001964314",
       "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
@@ -29242,14 +29138,6 @@
       "name": "LOEWS CORP",
       "cik": "0000060086",
       "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "LAB",
-      "name": "TREELINE BIOSCIENCES, INC.",
-      "cik": "0001162194",
-      "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
     },
@@ -32862,14 +32750,6 @@
       "sicCode": null
     },
     {
-      "symbol": "MLPR",
-      "name": "UBS AG",
-      "cik": "0001114446",
-      "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "MLR",
       "name": "MILLER INDUSTRIES INC /TN/",
       "cik": "0000924822",
@@ -34226,14 +34106,6 @@
       "name": "MICROVISION, INC.",
       "cik": "0000065770",
       "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "MVRL",
-      "name": "UBS AG",
-      "cik": "0001114446",
-      "exchange": "NYSE",
       "sector": "Other",
       "sicCode": null
     },
@@ -36678,6 +36550,14 @@
       "sicCode": null
     },
     {
+      "symbol": "NTZ",
+      "name": "NATUZZI S P A",
+      "cik": "0000900391",
+      "exchange": "NYSE",
+      "sector": "Other",
+      "sicCode": null
+    },
+    {
       "symbol": "NU",
       "name": "Nu Holdings Ltd.",
       "cik": "0001691493",
@@ -37990,26 +37870,10 @@
       "sicCode": null
     },
     {
-      "symbol": "OMEX",
-      "name": "ODYSSEY MARINE EXPLORATION INC",
-      "cik": "0000798528",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "OMF",
       "name": "OneMain Holdings, Inc.",
       "cik": "0001584207",
       "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "OMH",
-      "name": "Ohmyswift Ltd",
-      "cik": "0001944902",
-      "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
     },
@@ -44262,14 +44126,6 @@
       "sicCode": null
     },
     {
-      "symbol": "RPID",
-      "name": "RAPID MICRO BIOSYSTEMS, INC.",
-      "cik": "0001380106",
-      "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
       "symbol": "RPM",
       "name": "RPM INTERNATIONAL INC/DE/",
       "cik": "0000110621",
@@ -48191,7 +48047,7 @@
     },
     {
       "symbol": "SRV",
-      "name": "NXG Cushing Midstream Energy Fund",
+      "name": "NXG Cushing Energy Infrastructure Fund",
       "cik": "0001400897",
       "exchange": "NYSE",
       "sector": "Other",
@@ -48417,14 +48273,6 @@
       "symbol": "STE",
       "name": "STERIS plc",
       "cik": "0001757898",
-      "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "STEM",
-      "name": "STEM, INC.",
-      "cik": "0001758766",
       "exchange": "NYSE",
       "sector": "Other",
       "sicCode": null
@@ -50114,14 +49962,6 @@
       "name": "TECOGEN INC.",
       "cik": "0001537435",
       "exchange": "NYSE",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "TGHL",
-      "name": "GrowHub Ltd",
-      "cik": "0002024114",
-      "exchange": "NASDAQ",
       "sector": "Other",
       "sicCode": null
     },
@@ -52162,14 +52002,6 @@
       "name": "CN Healthy Food Tech Group Corp.",
       "cik": "0001901203",
       "exchange": "NASDAQ",
-      "sector": "Other",
-      "sicCode": null
-    },
-    {
-      "symbol": "UCIB",
-      "name": "UBS AG",
-      "cik": "0001114446",
-      "exchange": "NYSE",
       "sector": "Other",
       "sicCode": null
     },
