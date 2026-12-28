@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:12:31Z",
+  "generatedAt": "2026-12-28T10:13:17Z",
   "leaderboard": [
     {
       "politician": "Ro Khanna",
@@ -28,13 +28,13 @@
     {
       "politician": "Donald J Trump",
       "buys": 116,
-      "sells": 71,
-      "unique_symbols": 156,
+      "sells": 69,
+      "unique_symbols": 155,
       "weight": 1.0,
       "notable": false
     },
     {
-      "politician": "Lucia Kay McBath",
+      "politician": "Lucy McBath",
       "buys": 12,
       "sells": 1,
       "unique_symbols": 9,
