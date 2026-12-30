@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T10:12:04Z",
-  "count": 4354,
+  "generatedAt": "2026-12-30T10:13:09Z",
+  "count": 4349,
   "trades": [
     {
       "id": "house_20038106_t0",
@@ -14340,7 +14340,7 @@
     },
     {
       "id": "house_20035402_t1695",
-      "symbol": "MMC",
+      "symbol": "MRSH",
       "politician": "Lucy McBath",
       "chamber": "house",
       "party": "D",
@@ -14774,7 +14774,7 @@
     },
     {
       "id": "house_20035402_t1694",
-      "symbol": "MMC",
+      "symbol": "MRSH",
       "politician": "Lucy McBath",
       "chamber": "house",
       "party": "D",
@@ -15922,7 +15922,7 @@
     },
     {
       "id": "house_20035402_t1693",
-      "symbol": "MMC",
+      "symbol": "MRSH",
       "politician": "Lucy McBath",
       "chamber": "house",
       "party": "D",
@@ -16034,7 +16034,7 @@
     },
     {
       "id": "house_20035402_t2605",
-      "symbol": "BK",
+      "symbol": "BNY",
       "politician": "Lucy McBath",
       "chamber": "house",
       "party": "D",
@@ -17084,7 +17084,7 @@
     },
     {
       "id": "house_20035402_t2604",
-      "symbol": "BK",
+      "symbol": "BNY",
       "politician": "Lucy McBath",
       "chamber": "house",
       "party": "D",
@@ -20164,7 +20164,7 @@
     },
     {
       "id": "house_20035402_t1696",
-      "symbol": "MMC",
+      "symbol": "MRSH",
       "politician": "Lucy McBath",
       "chamber": "house",
       "party": "D",
@@ -30272,7 +30272,7 @@
     },
     {
       "id": "house_20035402_t1698",
-      "symbol": "MMC",
+      "symbol": "MRSH",
       "politician": "Lucy McBath",
       "chamber": "house",
       "party": "D",
@@ -34584,7 +34584,7 @@
     },
     {
       "id": "house_20035402_t1697",
-      "symbol": "MMC",
+      "symbol": "MRSH",
       "politician": "Lucy McBath",
       "chamber": "house",
       "party": "D",
@@ -37104,7 +37104,7 @@
     },
     {
       "id": "house_20035402_t1790",
-      "symbol": "FB",
+      "symbol": "META",
       "politician": "Lucy McBath",
       "chamber": "house",
       "party": "D",
@@ -37468,7 +37468,7 @@
     },
     {
       "id": "house_20035402_t315",
-      "symbol": "ANTM",
+      "symbol": "ELV",
       "politician": "Lucy McBath",
       "chamber": "house",
       "party": "D",
@@ -38070,7 +38070,7 @@
     },
     {
       "id": "house_20035402_t1699",
-      "symbol": "MMC",
+      "symbol": "MRSH",
       "politician": "Lucy McBath",
       "chamber": "house",
       "party": "D",
@@ -38112,7 +38112,7 @@
     },
     {
       "id": "house_20035402_t1791",
-      "symbol": "FB",
+      "symbol": "META",
       "politician": "Lucy McBath",
       "chamber": "house",
       "party": "D",
@@ -39708,7 +39708,7 @@
     },
     {
       "id": "house_20035402_t314",
-      "symbol": "ANTM",
+      "symbol": "ELV",
       "politician": "Lucy McBath",
       "chamber": "house",
       "party": "D",
@@ -41402,7 +41402,7 @@
     },
     {
       "id": "house_20035402_t1792",
-      "symbol": "FB",
+      "symbol": "META",
       "politician": "Lucy McBath",
       "chamber": "house",
       "party": "D",
@@ -42599,8 +42599,8 @@
       "side": "sell",
       "transaction_date": "2026-11-27",
       "filing_date": "2026-12-16",
-      "amount_mid_usd": 8000.5,
-      "amount_label": "$1,001 - $15,000",
+      "amount_mid_usd": 75000.5,
+      "amount_label": "$50,001 - $100,000",
       "is_late": false,
       "source": "kadoa_congress_monitor"
     },
@@ -42613,8 +42613,8 @@
       "side": "sell",
       "transaction_date": "2026-11-27",
       "filing_date": "2026-12-16",
-      "amount_mid_usd": 8000.5,
-      "amount_label": "$1,001 - $15,000",
+      "amount_mid_usd": 175000.5,
+      "amount_label": "$100,001 - $250,000",
       "is_late": false,
       "source": "kadoa_congress_monitor"
     },
@@ -43921,7 +43921,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g20",
+      "id": "house_9116437_t20",
       "symbol": "NFLX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -43935,7 +43935,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g291",
+      "id": "house_9116437_t291",
       "symbol": "BWXT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -43949,7 +43949,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g292",
+      "id": "house_9116437_t292",
       "symbol": "NEE",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -43963,7 +43963,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g293",
+      "id": "house_9116437_t293",
       "symbol": "MPWR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -43977,7 +43977,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g297",
+      "id": "house_9116437_t297",
       "symbol": "EME",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -43991,7 +43991,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g301",
+      "id": "house_9116437_t301",
       "symbol": "NVT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44005,7 +44005,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g307",
+      "id": "house_9116437_t307",
       "symbol": "BKNG",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44019,7 +44019,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g309",
+      "id": "house_9116437_t309",
       "symbol": "UNH",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44033,7 +44033,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g310",
+      "id": "house_9116437_t310",
       "symbol": "INTC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44047,7 +44047,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g311",
+      "id": "house_9116437_t311",
       "symbol": "IBM",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44061,7 +44061,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g312",
+      "id": "house_9116437_t312",
       "symbol": "KMB",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44075,7 +44075,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g313",
+      "id": "house_9116437_t313",
       "symbol": "SUI",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44089,7 +44089,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g289",
+      "id": "house_9116437_t289",
       "symbol": "ANT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44103,7 +44103,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g290",
+      "id": "house_9116437_t290",
       "symbol": "CRWD",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44117,7 +44117,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g294",
+      "id": "house_9116437_t294",
       "symbol": "KLAC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44131,7 +44131,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g296",
+      "id": "house_9116437_t296",
       "symbol": "AMD",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44145,7 +44145,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g298",
+      "id": "house_9116437_t298",
       "symbol": "DDOG",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44159,7 +44159,21 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g302",
+      "id": "house_9116437_t299",
+      "symbol": "TSM",
+      "politician": "Ro Khanna",
+      "chamber": "house",
+      "party": "D",
+      "side": "buy",
+      "transaction_date": "2026-11-20",
+      "filing_date": "2026-12-10",
+      "amount_mid_usd": 8000.5,
+      "amount_label": "$1,001 - $15,000",
+      "is_late": false,
+      "source": "kadoa_congress_monitor"
+    },
+    {
+      "id": "house_9116437_t302",
       "symbol": "ZS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44173,7 +44187,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g303",
+      "id": "house_9116437_t303",
       "symbol": "DELL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44187,7 +44201,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g304",
+      "id": "house_9116437_t304",
       "symbol": "MRVL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44201,7 +44215,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g305",
+      "id": "house_9116437_t305",
       "symbol": "MU",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44215,7 +44229,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g306",
+      "id": "house_9116437_t306",
       "symbol": "MSFT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44229,7 +44243,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g154",
+      "id": "house_9116437_t154",
       "symbol": "NFLX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44243,7 +44257,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g169",
+      "id": "house_9116437_t169",
       "symbol": "UBER",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44271,7 +44285,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g24",
+      "id": "house_9116437_t24",
       "symbol": "DIS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44285,7 +44299,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g246",
+      "id": "house_9116437_t246",
       "symbol": "TM",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44299,7 +44313,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g283",
+      "id": "house_9116437_t283",
       "symbol": "TAK",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44313,7 +44327,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g21",
+      "id": "house_9116437_t21",
       "symbol": "NFLX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44327,7 +44341,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g205",
+      "id": "house_9116437_t205",
       "symbol": "JNJ",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44341,7 +44355,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g206",
+      "id": "house_9116437_t206",
       "symbol": "AMD",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44355,7 +44369,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g208",
+      "id": "house_9116437_t208",
       "symbol": "ETN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44369,7 +44383,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g209",
+      "id": "house_9116437_t209",
       "symbol": "KKR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44383,7 +44397,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g210",
+      "id": "house_9116437_t210",
       "symbol": "GOOGL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44397,7 +44411,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g211",
+      "id": "house_9116437_t211",
       "symbol": "LRCX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44411,7 +44425,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g212",
+      "id": "house_9116437_t212",
       "symbol": "AVGO",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44425,7 +44439,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g213",
+      "id": "house_9116437_t213",
       "symbol": "APP",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44439,7 +44453,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g214",
+      "id": "house_9116437_t214",
       "symbol": "ARES",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44453,7 +44467,21 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g216",
+      "id": "house_9116437_t215",
+      "symbol": "BNY",
+      "politician": "Ro Khanna",
+      "chamber": "house",
+      "party": "D",
+      "side": "buy",
+      "transaction_date": "2026-11-10",
+      "filing_date": "2026-12-10",
+      "amount_mid_usd": 8000.5,
+      "amount_label": "$1,001 - $15,000",
+      "is_late": false,
+      "source": "kadoa_congress_monitor"
+    },
+    {
+      "id": "house_9116437_t216",
       "symbol": "TFC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44467,7 +44495,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g217",
+      "id": "house_9116437_t217",
       "symbol": "UBER",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44481,7 +44509,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g218",
+      "id": "house_9116437_t218",
       "symbol": "JBHT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44495,7 +44523,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g219",
+      "id": "house_9116437_t219",
       "symbol": "CDNS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44509,7 +44537,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g220",
+      "id": "house_9116437_t220",
       "symbol": "UPS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44523,7 +44551,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g221",
+      "id": "house_9116437_t221",
       "symbol": "BKNG",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44537,7 +44565,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g222",
+      "id": "house_9116437_t222",
       "symbol": "COHR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44551,7 +44579,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g223",
+      "id": "house_9116437_t223",
       "symbol": "FDX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44565,7 +44593,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g224",
+      "id": "house_9116437_t224",
       "symbol": "IBKR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44579,7 +44607,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g225",
+      "id": "house_9116437_t225",
       "symbol": "MRVL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44593,7 +44621,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g226",
+      "id": "house_9116437_t226",
       "symbol": "LITE",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44607,7 +44635,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g227",
+      "id": "house_9116437_t227",
       "symbol": "FIX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44621,7 +44649,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g228",
+      "id": "house_9116437_t228",
       "symbol": "SNDK",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44635,7 +44663,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g229",
+      "id": "house_9116437_t229",
       "symbol": "CIEN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44649,7 +44677,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g230",
+      "id": "house_9116437_t230",
       "symbol": "CHTR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44663,7 +44691,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g231",
+      "id": "house_9116437_t231",
       "symbol": "ALL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44677,7 +44705,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g232",
+      "id": "house_9116437_t232",
       "symbol": "AMT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44691,7 +44719,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g233",
+      "id": "house_9116437_t233",
       "symbol": "SCHW",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44705,7 +44733,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g234",
+      "id": "house_9116437_t234",
       "symbol": "PCAR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44719,7 +44747,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g235",
+      "id": "house_9116437_t235",
       "symbol": "DAL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44733,7 +44761,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g236",
+      "id": "house_9116437_t236",
       "symbol": "GNRC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44747,7 +44775,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g237",
+      "id": "house_9116437_t237",
       "symbol": "CFG",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44761,7 +44789,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g238",
+      "id": "house_9116437_t238",
       "symbol": "CVS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44775,7 +44803,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g239",
+      "id": "house_9116437_t239",
       "symbol": "PFG",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44789,7 +44817,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g240",
+      "id": "house_9116437_t240",
       "symbol": "HBAN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44803,7 +44831,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g241",
+      "id": "house_9116437_t241",
       "symbol": "IVZ",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44817,7 +44845,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g242",
+      "id": "house_9116437_t242",
       "symbol": "FLEX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44831,7 +44859,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g243",
+      "id": "house_9116437_t243",
       "symbol": "NDSN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44845,7 +44873,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g244",
+      "id": "house_9116437_t244",
       "symbol": "COF",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44859,7 +44887,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g245",
+      "id": "house_9116437_t245",
       "symbol": "NFLX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44873,7 +44901,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g254",
+      "id": "house_9116437_t254",
       "symbol": "BAC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44887,7 +44915,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g255",
+      "id": "house_9116437_t255",
       "symbol": "MS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44901,7 +44929,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g256",
+      "id": "house_9116437_t256",
       "symbol": "INTC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44915,7 +44943,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g257",
+      "id": "house_9116437_t257",
       "symbol": "ODFL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44929,7 +44957,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g258",
+      "id": "house_9116437_t258",
       "symbol": "ORCL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44943,7 +44971,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g259",
+      "id": "house_9116437_t259",
       "symbol": "KLAC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44957,7 +44985,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g260",
+      "id": "house_9116437_t260",
       "symbol": "CSCO",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44971,7 +44999,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g261",
+      "id": "house_9116437_t261",
       "symbol": "CAT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44985,7 +45013,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g262",
+      "id": "house_9116437_t262",
       "symbol": "VRT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -44999,7 +45027,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g263",
+      "id": "house_9116437_t263",
       "symbol": "HOOD",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45013,7 +45041,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g264",
+      "id": "house_9116437_t264",
       "symbol": "SNPS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45027,7 +45055,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g265",
+      "id": "house_9116437_t265",
       "symbol": "IFF",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45041,7 +45069,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g266",
+      "id": "house_9116437_t266",
       "symbol": "AMAT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45055,7 +45083,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g267",
+      "id": "house_9116437_t267",
       "symbol": "TMUS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45069,7 +45097,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g268",
+      "id": "house_9116437_t268",
       "symbol": "T",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45083,7 +45111,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g269",
+      "id": "house_9116437_t269",
       "symbol": "C",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45097,7 +45125,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g270",
+      "id": "house_9116437_t270",
       "symbol": "GLW",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45111,7 +45139,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g271",
+      "id": "house_9116437_t271",
       "symbol": "BE",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45125,7 +45153,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g272",
+      "id": "house_9116437_t272",
       "symbol": "ROST",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45139,7 +45167,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g273",
+      "id": "house_9116437_t273",
       "symbol": "HUBB",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45153,7 +45181,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g274",
+      "id": "house_9116437_t274",
       "symbol": "ROK",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45167,7 +45195,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g275",
+      "id": "house_9116437_t275",
       "symbol": "DLR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45181,7 +45209,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g276",
+      "id": "house_9116437_t276",
       "symbol": "LII",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45195,7 +45223,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g277",
+      "id": "house_9116437_t277",
       "symbol": "FCX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45209,7 +45237,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g278",
+      "id": "house_9116437_t278",
       "symbol": "FFIV",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45223,7 +45251,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g279",
+      "id": "house_9116437_t279",
       "symbol": "VYLR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45237,7 +45265,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g280",
+      "id": "house_9116437_t280",
       "symbol": "KEYS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45251,7 +45279,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g281",
+      "id": "house_9116437_t281",
       "symbol": "COIN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45265,7 +45293,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g282",
+      "id": "house_9116437_t282",
       "symbol": "AMCR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45279,7 +45307,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g27",
+      "id": "house_9116437_t27",
       "symbol": "ORCL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45293,7 +45321,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g29",
+      "id": "house_9116437_t29",
       "symbol": "HBAN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45307,7 +45335,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g30",
+      "id": "house_9116437_t30",
       "symbol": "KLAC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45321,7 +45349,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g31",
+      "id": "house_9116437_t31",
       "symbol": "LRCX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45335,7 +45363,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g32",
+      "id": "house_9116437_t32",
       "symbol": "PH",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45349,7 +45377,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g33",
+      "id": "house_9116437_t33",
       "symbol": "AME",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45363,7 +45391,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g34",
+      "id": "house_9116437_t34",
       "symbol": "AMAT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45377,7 +45405,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g35",
+      "id": "house_9116437_t35",
       "symbol": "TXN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45391,7 +45419,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g36",
+      "id": "house_9116437_t36",
       "symbol": "ITW",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45405,7 +45433,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g37",
+      "id": "house_9116437_t37",
       "symbol": "FIX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45419,7 +45447,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g38",
+      "id": "house_9116437_t38",
       "symbol": "TMO",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45433,7 +45461,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g39",
+      "id": "house_9116437_t39",
       "symbol": "GOOGL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45447,7 +45475,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g40",
+      "id": "house_9116437_t40",
       "symbol": "GNRC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45461,7 +45489,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g41",
+      "id": "house_9116437_t41",
       "symbol": "WMT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45475,7 +45503,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g42",
+      "id": "house_9116437_t42",
       "symbol": "HUBB",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45489,7 +45517,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g43",
+      "id": "house_9116437_t43",
       "symbol": "IR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45503,7 +45531,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g44",
+      "id": "house_9116437_t44",
       "symbol": "GLW",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45517,7 +45545,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g45",
+      "id": "house_9116437_t45",
       "symbol": "O",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45531,7 +45559,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g46",
+      "id": "house_9116437_t46",
       "symbol": "GEV",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45545,7 +45573,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g47",
+      "id": "house_9116437_t47",
       "symbol": "MNST",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45559,7 +45587,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g48",
+      "id": "house_9116437_t48",
       "symbol": "LVS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45573,7 +45601,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g49",
+      "id": "house_9116437_t49",
       "symbol": "YUM",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45587,7 +45615,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g50",
+      "id": "house_9116437_t50",
       "symbol": "EXPE",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45601,7 +45629,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g51",
+      "id": "house_9116437_t51",
       "symbol": "AMT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45615,7 +45643,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g52",
+      "id": "house_9116437_t52",
       "symbol": "AMD",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45629,7 +45657,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g53",
+      "id": "house_9116437_t53",
       "symbol": "IDXX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45643,7 +45671,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g54",
+      "id": "house_9116437_t54",
       "symbol": "EME",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45657,7 +45685,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g55",
+      "id": "house_9116437_t55",
       "symbol": "MSCI",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45671,7 +45699,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g56",
+      "id": "house_9116437_t56",
       "symbol": "LITE",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45685,7 +45713,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g57",
+      "id": "house_9116437_t57",
       "symbol": "PWR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45699,7 +45727,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g58",
+      "id": "house_9116437_t58",
       "symbol": "NDSN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45713,7 +45741,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g59",
+      "id": "house_9116437_t59",
       "symbol": "FDX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45727,7 +45755,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g60",
+      "id": "house_9116437_t60",
       "symbol": "ADBE",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45741,7 +45769,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g61",
+      "id": "house_9116437_t61",
       "symbol": "FLEX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45755,7 +45783,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g62",
+      "id": "house_9116437_t62",
       "symbol": "DD",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45769,7 +45797,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g63",
+      "id": "house_9116437_t63",
       "symbol": "EL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45783,7 +45811,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g64",
+      "id": "house_9116437_t64",
       "symbol": "CRM",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45797,7 +45825,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g65",
+      "id": "house_9116437_t65",
       "symbol": "FDXF",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45811,7 +45839,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g66",
+      "id": "house_9116437_t66",
       "symbol": "CHRW",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45825,7 +45853,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g67",
+      "id": "house_9116437_t67",
       "symbol": "JBHT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45839,7 +45867,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g68",
+      "id": "house_9116437_t68",
       "symbol": "FTV",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45853,7 +45881,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g69",
+      "id": "house_9116437_t69",
       "symbol": "IBKR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45867,7 +45895,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g70",
+      "id": "house_9116437_t70",
       "symbol": "CCL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45881,7 +45909,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g71",
+      "id": "house_9116437_t71",
       "symbol": "SWK",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45895,7 +45923,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g72",
+      "id": "house_9116437_t72",
       "symbol": "MRNA",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45909,7 +45937,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g73",
+      "id": "house_9116437_t73",
       "symbol": "WY",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45923,7 +45951,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g74",
+      "id": "house_9116437_t74",
       "symbol": "CCI",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45937,7 +45965,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g75",
+      "id": "house_9116437_t75",
       "symbol": "ALB",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45951,7 +45979,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g76",
+      "id": "house_9116437_t76",
       "symbol": "ADSK",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45965,7 +45993,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g77",
+      "id": "house_9116437_t77",
       "symbol": "ROK",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45979,7 +46007,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g78",
+      "id": "house_9116437_t78",
       "symbol": "SBAC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -45993,7 +46021,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g79",
+      "id": "house_9116437_t79",
       "symbol": "BX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46007,7 +46035,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g80",
+      "id": "house_9116437_t80",
       "symbol": "FICO",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46021,7 +46049,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g81",
+      "id": "house_9116437_t81",
       "symbol": "CAT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46035,7 +46063,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g82",
+      "id": "house_9116437_t82",
       "symbol": "C",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46049,7 +46077,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g83",
+      "id": "house_9116437_t83",
       "symbol": "AVGO",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46063,7 +46091,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g84",
+      "id": "house_9116437_t84",
       "symbol": "MAR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46077,7 +46105,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g85",
+      "id": "house_9116437_t85",
       "symbol": "TSLA",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46091,7 +46119,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g86",
+      "id": "house_9116437_t86",
       "symbol": "NOW",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46105,7 +46133,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g87",
+      "id": "house_9116437_t87",
       "symbol": "T",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46119,7 +46147,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g88",
+      "id": "house_9116437_t88",
       "symbol": "PLD",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46133,7 +46161,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g89",
+      "id": "house_9116437_t89",
       "symbol": "TGT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46147,7 +46175,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g90",
+      "id": "house_9116437_t90",
       "symbol": "MRVL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46161,7 +46189,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g91",
+      "id": "house_9116437_t91",
       "symbol": "NVDA",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46175,7 +46203,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g92",
+      "id": "house_9116437_t92",
       "symbol": "VRT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46189,7 +46217,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g93",
+      "id": "house_9116437_t93",
       "symbol": "ETN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46203,7 +46231,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g94",
+      "id": "house_9116437_t94",
       "symbol": "LII",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46217,7 +46245,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g95",
+      "id": "house_9116437_t95",
       "symbol": "APD",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46231,7 +46259,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g96",
+      "id": "house_9116437_t96",
       "symbol": "SNPS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46245,7 +46273,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g97",
+      "id": "house_9116437_t97",
       "symbol": "SPG",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46259,7 +46287,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g98",
+      "id": "house_9116437_t98",
       "symbol": "PFG",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46273,7 +46301,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g99",
+      "id": "house_9116437_t99",
       "symbol": "XYL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46287,7 +46315,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g100",
+      "id": "house_9116437_t100",
       "symbol": "CL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46301,7 +46329,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g101",
+      "id": "house_9116437_t101",
       "symbol": "QCOM",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46315,7 +46343,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g102",
+      "id": "house_9116437_t102",
       "symbol": "UBER",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46329,7 +46357,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g103",
+      "id": "house_9116437_t103",
       "symbol": "JCI",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46343,7 +46371,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g104",
+      "id": "house_9116437_t104",
       "symbol": "GWW",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46357,7 +46385,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g105",
+      "id": "house_9116437_t105",
       "symbol": "UDR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46371,7 +46399,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g106",
+      "id": "house_9116437_t106",
       "symbol": "CPAY",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46385,7 +46413,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g107",
+      "id": "house_9116437_t107",
       "symbol": "BAC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46399,7 +46427,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g108",
+      "id": "house_9116437_t108",
       "symbol": "MPWR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46413,7 +46441,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g109",
+      "id": "house_9116437_t109",
       "symbol": "BE",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46427,7 +46455,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g110",
+      "id": "house_9116437_t110",
       "symbol": "STT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46441,7 +46469,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g111",
+      "id": "house_9116437_t111",
       "symbol": "PKG",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46455,7 +46483,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g112",
+      "id": "house_9116437_t112",
       "symbol": "CDNS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46469,7 +46497,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g113",
+      "id": "house_9116437_t113",
       "symbol": "BALL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46483,7 +46511,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g114",
+      "id": "house_9116437_t114",
       "symbol": "IT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46497,7 +46525,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g115",
+      "id": "house_9116437_t115",
       "symbol": "DASH",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46511,7 +46539,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g116",
+      "id": "house_9116437_t116",
       "symbol": "VTR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46525,7 +46553,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g117",
+      "id": "house_9116437_t117",
       "symbol": "ODFL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46539,7 +46567,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g118",
+      "id": "house_9116437_t118",
       "symbol": "TT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46553,7 +46581,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g119",
+      "id": "house_9116437_t119",
       "symbol": "BSX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46567,7 +46595,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g120",
+      "id": "house_9116437_t120",
       "symbol": "ON",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46581,7 +46609,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g121",
+      "id": "house_9116437_t121",
       "symbol": "APTV",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46595,7 +46623,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g122",
+      "id": "house_9116437_t122",
       "symbol": "COIN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46609,7 +46637,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g123",
+      "id": "house_9116437_t123",
       "symbol": "COHR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46623,7 +46651,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g124",
+      "id": "house_9116437_t124",
       "symbol": "SMCI",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46637,7 +46665,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g125",
+      "id": "house_9116437_t125",
       "symbol": "MCHP",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46651,7 +46679,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g126",
+      "id": "house_9116437_t126",
       "symbol": "TER",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46665,7 +46693,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g3",
+      "id": "house_9116437_t3",
       "symbol": "GOOG",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46679,7 +46707,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g4",
+      "id": "house_9116437_t4",
       "symbol": "MLM",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46693,7 +46721,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g5",
+      "id": "house_9116437_t5",
       "symbol": "AMZN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46707,7 +46735,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g6",
+      "id": "house_9116437_t6",
       "symbol": "MRVL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46721,7 +46749,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g8",
+      "id": "house_9116437_t8",
       "symbol": "SBUX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46735,7 +46763,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g9",
+      "id": "house_9116437_t9",
       "symbol": "ETN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46749,7 +46777,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g10",
+      "id": "house_9116437_t10",
       "symbol": "ROK",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46763,7 +46791,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g12",
+      "id": "house_9116437_t12",
       "symbol": "AVGO",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46777,7 +46805,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g13",
+      "id": "house_9116437_t13",
       "symbol": "AXP",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46791,7 +46819,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g14",
+      "id": "house_9116437_t14",
       "symbol": "ISRG",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46805,7 +46833,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g15",
+      "id": "house_9116437_t15",
       "symbol": "WMT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46819,7 +46847,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g19",
+      "id": "house_9116437_t19",
       "symbol": "GENI",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46833,7 +46861,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g16",
+      "id": "house_9116437_t16",
       "symbol": "RSP",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46847,7 +46875,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g17",
+      "id": "house_9116437_t17",
       "symbol": "NFLX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46861,7 +46889,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g18",
+      "id": "house_9116437_t18",
       "symbol": "LION",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46875,7 +46903,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g182",
+      "id": "house_9116437_t182",
       "symbol": "VYX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46889,7 +46917,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g23",
+      "id": "house_9116437_t23",
       "symbol": "NFLX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46903,7 +46931,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g22",
+      "id": "house_9116437_t22",
       "symbol": "NFLX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46917,7 +46945,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g25",
+      "id": "house_9116437_t25",
       "symbol": "FDS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46931,7 +46959,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g130",
+      "id": "house_9116437_t130",
       "symbol": "TXN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46945,7 +46973,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g131",
+      "id": "house_9116437_t131",
       "symbol": "LOW",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46959,7 +46987,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g132",
+      "id": "house_9116437_t132",
       "symbol": "ZTS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46973,7 +47001,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g133",
+      "id": "house_9116437_t133",
       "symbol": "TMUS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -46987,7 +47015,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g134",
+      "id": "house_9116437_t134",
       "symbol": "OTIS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47001,7 +47029,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g137",
+      "id": "house_9116437_t137",
       "symbol": "LIN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47015,7 +47043,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g138",
+      "id": "house_9116437_t138",
       "symbol": "VRT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47029,7 +47057,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g139",
+      "id": "house_9116437_t139",
       "symbol": "UPS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47043,7 +47071,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g140",
+      "id": "house_9116437_t140",
       "symbol": "AVGO",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47057,7 +47085,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g141",
+      "id": "house_9116437_t141",
       "symbol": "NKE",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47071,7 +47099,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g142",
+      "id": "house_9116437_t142",
       "symbol": "SCHW",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47085,7 +47113,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g143",
+      "id": "house_9116437_t143",
       "symbol": "BKNG",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47099,7 +47127,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g144",
+      "id": "house_9116437_t144",
       "symbol": "CMCSA",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47113,7 +47141,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g145",
+      "id": "house_9116437_t145",
       "symbol": "ORCL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47127,7 +47155,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g148",
+      "id": "house_9116437_t148",
       "symbol": "CHTR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47141,7 +47169,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g151",
+      "id": "house_9116437_t151",
       "symbol": "IBM",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47155,7 +47183,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g152",
+      "id": "house_9116437_t152",
       "symbol": "MU",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47169,7 +47197,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g153",
+      "id": "house_9116437_t153",
       "symbol": "AMAT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47183,7 +47211,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g155",
+      "id": "house_9116437_t155",
       "symbol": "FSLR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47197,7 +47225,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g156",
+      "id": "house_9116437_t156",
       "symbol": "LITE",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47211,7 +47239,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g157",
+      "id": "house_9116437_t157",
       "symbol": "TEL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47225,7 +47253,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g158",
+      "id": "house_9116437_t158",
       "symbol": "PNR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47239,7 +47267,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g159",
+      "id": "house_9116437_t159",
       "symbol": "LEN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47253,7 +47281,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g160",
+      "id": "house_9116437_t160",
       "symbol": "GLW",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47267,7 +47295,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g161",
+      "id": "house_9116437_t161",
       "symbol": "CIEN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47281,7 +47309,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g162",
+      "id": "house_9116437_t162",
       "symbol": "STX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47295,7 +47323,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g163",
+      "id": "house_9116437_t163",
       "symbol": "BX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47309,7 +47337,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g164",
+      "id": "house_9116437_t164",
       "symbol": "SYK",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47323,7 +47351,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g165",
+      "id": "house_9116437_t165",
       "symbol": "NRG",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47337,7 +47365,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g166",
+      "id": "house_9116437_t166",
       "symbol": "NXPI",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47351,7 +47379,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g167",
+      "id": "house_9116437_t167",
       "symbol": "MRVL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47365,7 +47393,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g168",
+      "id": "house_9116437_t168",
       "symbol": "CMI",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47379,7 +47407,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g171",
+      "id": "house_9116437_t171",
       "symbol": "T",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47393,7 +47421,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g172",
+      "id": "house_9116437_t172",
       "symbol": "MS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47407,7 +47435,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g173",
+      "id": "house_9116437_t173",
       "symbol": "ODFL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47421,7 +47449,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g174",
+      "id": "house_9116437_t174",
       "symbol": "KLAC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47435,7 +47463,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g175",
+      "id": "house_9116437_t175",
       "symbol": "LRCX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47449,7 +47477,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g176",
+      "id": "house_9116437_t176",
       "symbol": "IT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47463,7 +47491,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g177",
+      "id": "house_9116437_t177",
       "symbol": "CAT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47477,7 +47505,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g178",
+      "id": "house_9116437_t178",
       "symbol": "HD",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47491,7 +47519,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g179",
+      "id": "house_9116437_t179",
       "symbol": "UBER",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47505,7 +47533,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g181",
+      "id": "house_9116437_t181",
       "symbol": "APP",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47519,7 +47547,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g183",
+      "id": "house_9116437_t183",
       "symbol": "MRK",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47533,7 +47561,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g184",
+      "id": "house_9116437_t184",
       "symbol": "ANET",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47547,7 +47575,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g185",
+      "id": "house_9116437_t185",
       "symbol": "BSX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47561,7 +47589,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g186",
+      "id": "house_9116437_t186",
       "symbol": "MOS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47575,7 +47603,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g187",
+      "id": "house_9116437_t187",
       "symbol": "TT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47589,7 +47617,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g188",
+      "id": "house_9116437_t188",
       "symbol": "BE",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47603,7 +47631,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g189",
+      "id": "house_9116437_t189",
       "symbol": "VYLR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47617,7 +47645,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g190",
+      "id": "house_9116437_t190",
       "symbol": "WYNN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47631,7 +47659,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g191",
+      "id": "house_9116437_t191",
       "symbol": "GIS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47645,7 +47673,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g192",
+      "id": "house_9116437_t192",
       "symbol": "PCAR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47659,7 +47687,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g193",
+      "id": "house_9116437_t193",
       "symbol": "LVS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47673,7 +47701,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g194",
+      "id": "house_9116437_t194",
       "symbol": "DOC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47687,7 +47715,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g195",
+      "id": "house_9116437_t195",
       "symbol": "XYL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47701,7 +47729,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g196",
+      "id": "house_9116437_t196",
       "symbol": "JBL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47715,7 +47743,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g197",
+      "id": "house_9116437_t197",
       "symbol": "ALB",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47729,7 +47757,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g198",
+      "id": "house_9116437_t198",
       "symbol": "MCD",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47743,7 +47771,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g199",
+      "id": "house_9116437_t199",
       "symbol": "C",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47757,7 +47785,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g200",
+      "id": "house_9116437_t200",
       "symbol": "SNPS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47771,7 +47799,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g201",
+      "id": "house_9116437_t201",
       "symbol": "COHR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47785,7 +47813,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g202",
+      "id": "house_9116437_t202",
       "symbol": "ETN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -47799,7 +47827,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g203",
+      "id": "house_9116437_t203",
       "symbol": "WDC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -48205,7 +48233,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116425_g0",
+      "id": "house_9116425_t0",
       "symbol": "PEP",
       "politician": "Tony Wied",
       "chamber": "house",
@@ -48219,7 +48247,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116425_g1",
+      "id": "house_9116425_t1",
       "symbol": "FIX",
       "politician": "Tony Wied",
       "chamber": "house",
@@ -48233,7 +48261,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116425_g2",
+      "id": "house_9116425_t2",
       "symbol": "DY",
       "politician": "Tony Wied",
       "chamber": "house",
@@ -48247,7 +48275,21 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116425_g4",
+      "id": "house_9116425_t3",
+      "symbol": "APP",
+      "politician": "Tony Wied",
+      "chamber": "house",
+      "party": "R",
+      "side": "buy",
+      "transaction_date": "2026-11-09",
+      "filing_date": "2026-12-04",
+      "amount_mid_usd": 75000.5,
+      "amount_label": "$50,001 - $100,000",
+      "is_late": false,
+      "source": "kadoa_congress_monitor"
+    },
+    {
+      "id": "house_9116425_t4",
       "symbol": "KNSL",
       "politician": "Tony Wied",
       "chamber": "house",
@@ -48261,7 +48303,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116425_g5",
+      "id": "house_9116425_t5",
       "symbol": "UPST",
       "politician": "Tony Wied",
       "chamber": "house",
@@ -48275,7 +48317,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116425_g6",
+      "id": "house_9116425_t6",
       "symbol": "ABNB",
       "politician": "Tony Wied",
       "chamber": "house",
@@ -48289,7 +48331,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116425_g7",
+      "id": "house_9116425_t7",
       "symbol": "HIMS",
       "politician": "Tony Wied",
       "chamber": "house",
@@ -48303,7 +48345,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116425_g8",
+      "id": "house_9116425_t8",
       "symbol": "AMZN",
       "politician": "Tony Wied",
       "chamber": "house",
@@ -48317,7 +48359,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116425_g9",
+      "id": "house_9116425_t9",
       "symbol": "AMD",
       "politician": "Tony Wied",
       "chamber": "house",
@@ -49073,7 +49115,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116426_g25",
+      "id": "house_9116426_t25",
       "symbol": "NFLX",
       "politician": "Sam T. Liccardo",
       "chamber": "house",
@@ -51635,20 +51677,6 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "senate_8f97b859-75e2-4739-8392-d375744aea97_t18",
-      "symbol": "WEBJF",
-      "politician": "Alan Armstrong",
-      "chamber": "senate",
-      "party": "R",
-      "side": "sell",
-      "transaction_date": "2026-10-06",
-      "filing_date": "2026-11-20",
-      "amount_mid_usd": 8000.5,
-      "amount_label": "$1,001 - $15,000",
-      "is_late": false,
-      "source": "kadoa_congress_monitor"
-    },
-    {
       "id": "house_20036844_t0",
       "symbol": "JNJ",
       "politician": "Thomas H. Kean, Jr.",
@@ -51771,6 +51799,20 @@
       "filing_date": "2026-11-01",
       "amount_mid_usd": 750000.5,
       "amount_label": "$500,001 - $1,000,000",
+      "is_late": false,
+      "source": "kadoa_congress_monitor"
+    },
+    {
+      "id": "oge_Walter-J-Clayton-11_01_2026-278T_pdf_g5",
+      "symbol": "APH",
+      "politician": "Walter J Clayton",
+      "chamber": "executive",
+      "party": "",
+      "side": "sell",
+      "transaction_date": "2026-10-21",
+      "filing_date": "2026-11-01",
+      "amount_mid_usd": 32500.5,
+      "amount_label": "$15,001 - $50,000",
       "is_late": false,
       "source": "kadoa_congress_monitor"
     },
@@ -51901,6 +51943,20 @@
       "source": "kadoa_congress_monitor"
     },
     {
+      "id": "oge_Walter-J-Clayton-11_01_2026-278T_pdf_g16",
+      "symbol": "BLK",
+      "politician": "Walter J Clayton",
+      "chamber": "executive",
+      "party": "",
+      "side": "sell",
+      "transaction_date": "2026-10-21",
+      "filing_date": "2026-11-01",
+      "amount_mid_usd": 8000.5,
+      "amount_label": "$1,001 - $15,000",
+      "is_late": false,
+      "source": "kadoa_congress_monitor"
+    },
+    {
       "id": "oge_Walter-J-Clayton-11_01_2026-278T_pdf_g17",
       "symbol": "BX",
       "politician": "Walter J Clayton",
@@ -51945,6 +52001,20 @@
     {
       "id": "oge_Walter-J-Clayton-11_01_2026-278T_pdf_g20",
       "symbol": "CDNS",
+      "politician": "Walter J Clayton",
+      "chamber": "executive",
+      "party": "",
+      "side": "sell",
+      "transaction_date": "2026-10-21",
+      "filing_date": "2026-11-01",
+      "amount_mid_usd": 8000.5,
+      "amount_label": "$1,001 - $15,000",
+      "is_late": false,
+      "source": "kadoa_congress_monitor"
+    },
+    {
+      "id": "oge_Walter-J-Clayton-11_01_2026-278T_pdf_g21",
+      "symbol": "COF",
       "politician": "Walter J Clayton",
       "chamber": "executive",
       "party": "",
@@ -53358,7 +53428,7 @@
     },
     {
       "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g40",
-      "symbol": "CITR",
+      "symbol": "CRH",
       "politician": "Donald J Trump",
       "chamber": "executive",
       "party": "",
@@ -53569,6 +53639,20 @@
     {
       "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g55",
       "symbol": "NKE",
+      "politician": "Donald J Trump",
+      "chamber": "executive",
+      "party": "",
+      "side": "sell",
+      "transaction_date": "2026-09-24",
+      "filing_date": "2026-11-01",
+      "amount_mid_usd": 8000.5,
+      "amount_label": "$1,001 - $15,000",
+      "is_late": false,
+      "source": "kadoa_congress_monitor"
+    },
+    {
+      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g56",
+      "symbol": "AES",
       "politician": "Donald J Trump",
       "chamber": "executive",
       "party": "",
@@ -55402,7 +55486,7 @@
     },
     {
       "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g143",
-      "symbol": "CITR",
+      "symbol": "CRH",
       "politician": "Donald J Trump",
       "chamber": "executive",
       "party": "",
@@ -56759,6 +56843,20 @@
       "source": "kadoa_congress_monitor"
     },
     {
+      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g453",
+      "symbol": "CFG",
+      "politician": "Donald J Trump",
+      "chamber": "executive",
+      "party": "",
+      "side": "buy",
+      "transaction_date": "2026-09-10",
+      "filing_date": "2026-11-01",
+      "amount_mid_usd": 32500.5,
+      "amount_label": "$15,001 - $50,000",
+      "is_late": true,
+      "source": "kadoa_congress_monitor"
+    },
+    {
       "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g456",
       "symbol": "TFC",
       "politician": "Donald J Trump",
@@ -58005,6 +58103,20 @@
       "source": "kadoa_congress_monitor"
     },
     {
+      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g435",
+      "symbol": "GOOGL",
+      "politician": "Donald J Trump",
+      "chamber": "executive",
+      "party": "",
+      "side": "buy",
+      "transaction_date": "2026-09-02",
+      "filing_date": "2026-11-01",
+      "amount_mid_usd": 75000.5,
+      "amount_label": "$50,001 - $100,000",
+      "is_late": true,
+      "source": "kadoa_congress_monitor"
+    },
+    {
       "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g438",
       "symbol": "WFC",
       "politician": "Donald J Trump",
@@ -58047,16 +58159,16 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g445",
-      "symbol": "GOOGL",
+      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g443",
+      "symbol": "XMHQ",
       "politician": "Donald J Trump",
       "chamber": "executive",
       "party": "",
       "side": "buy",
       "transaction_date": "2026-09-02",
       "filing_date": "2026-11-01",
-      "amount_mid_usd": 175000.5,
-      "amount_label": "$100,001 - $250,000",
+      "amount_mid_usd": 375000.5,
+      "amount_label": "$250,001 - $500,000",
       "is_late": true,
       "source": "kadoa_congress_monitor"
     },
@@ -58239,6 +58351,20 @@
       "filing_date": "2026-11-01",
       "amount_mid_usd": 32500.5,
       "amount_label": "$15,001 - $50,000",
+      "is_late": true,
+      "source": "kadoa_congress_monitor"
+    },
+    {
+      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g463",
+      "symbol": "ADBE",
+      "politician": "Donald J Trump",
+      "chamber": "executive",
+      "party": "",
+      "side": "buy",
+      "transaction_date": "2026-09-02",
+      "filing_date": "2026-11-01",
+      "amount_mid_usd": 8000.5,
+      "amount_label": "$1,001 - $15,000",
       "is_late": true,
       "source": "kadoa_congress_monitor"
     },
@@ -59139,20 +59265,6 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g642",
-      "symbol": "ADBE",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "buy",
-      "transaction_date": "2026-09-02",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 8000.5,
-      "amount_label": "$1,001 - $15,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
       "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g643",
       "symbol": "LOW",
       "politician": "Donald J Trump",
@@ -59169,6 +59281,20 @@
     {
       "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g644",
       "symbol": "WMB",
+      "politician": "Donald J Trump",
+      "chamber": "executive",
+      "party": "",
+      "side": "buy",
+      "transaction_date": "2026-09-02",
+      "filing_date": "2026-11-01",
+      "amount_mid_usd": 8000.5,
+      "amount_label": "$1,001 - $15,000",
+      "is_late": true,
+      "source": "kadoa_congress_monitor"
+    },
+    {
+      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g645",
+      "symbol": "PGR",
       "politician": "Donald J Trump",
       "chamber": "executive",
       "party": "",
@@ -59517,6 +59643,20 @@
       "source": "kadoa_congress_monitor"
     },
     {
+      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g559",
+      "symbol": "IWR",
+      "politician": "Donald J Trump",
+      "chamber": "executive",
+      "party": "",
+      "side": "buy",
+      "transaction_date": "2026-09-01",
+      "filing_date": "2026-11-01",
+      "amount_mid_usd": 75000.5,
+      "amount_label": "$50,001 - $100,000",
+      "is_late": true,
+      "source": "kadoa_congress_monitor"
+    },
+    {
       "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g560",
       "symbol": "CEG",
       "politician": "Donald J Trump",
@@ -59729,6 +59869,20 @@
     {
       "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g585",
       "symbol": "VRT",
+      "politician": "Donald J Trump",
+      "chamber": "executive",
+      "party": "",
+      "side": "buy",
+      "transaction_date": "2026-09-01",
+      "filing_date": "2026-11-01",
+      "amount_mid_usd": 32500.5,
+      "amount_label": "$15,001 - $50,000",
+      "is_late": true,
+      "source": "kadoa_congress_monitor"
+    },
+    {
+      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g588",
+      "symbol": "IAT",
       "politician": "Donald J Trump",
       "chamber": "executive",
       "party": "",
@@ -60535,230 +60689,6 @@
       "filing_date": "2026-11-01",
       "amount_mid_usd": 32500.5,
       "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g709",
-      "symbol": "YUM",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g710",
-      "symbol": "ADM",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g712",
-      "symbol": "VST",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g713",
-      "symbol": "NEE",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g714",
-      "symbol": "CARR",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g715",
-      "symbol": "HON",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g716",
-      "symbol": "LHX",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g717",
-      "symbol": "HONA",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g718",
-      "symbol": "CIEN",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g719",
-      "symbol": "NXPI",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g720",
-      "symbol": "PG",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g721",
-      "symbol": "CITR",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g722",
-      "symbol": "TXT",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g723",
-      "symbol": "TFC",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g724",
-      "symbol": "AON",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g725",
-      "symbol": "APP",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
       "is_late": true,
       "source": "kadoa_congress_monitor"
     },

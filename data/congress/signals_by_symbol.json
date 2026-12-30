@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T10:12:04Z",
+  "generatedAt": "2026-12-30T10:13:09Z",
   "windowDays": 90,
-  "tradeCount": 354,
-  "symbolCount": 209,
+  "tradeCount": 346,
+  "symbolCount": 200,
   "bySymbol": {
     "CMI": {
       "symbol": "CMI",
@@ -479,11 +479,12 @@
     "HD": {
       "symbol": "HD",
       "buy_count": 1,
-      "sell_count": 3,
+      "sell_count": 4,
       "buy_notional_est": 32500.5,
-      "sell_notional_est": 3065001.5,
+      "sell_notional_est": 3140002.0,
       "politicians": [
         "Kevin Hern",
+        "David Kustoff",
         "Donald J Trump"
       ],
       "notable_politicians": [],
@@ -498,9 +499,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-12-22",
-      "net_flow_score": -0.5,
-      "congress_score": -6.065,
-      "congress_boost": 0.0902
+      "net_flow_score": -0.6,
+      "congress_score": -6.215,
+      "congress_boost": 0.0678
     },
     "TJX": {
       "symbol": "TJX",
@@ -571,7 +572,7 @@
       "symbol": "GOOGL",
       "buy_count": 3,
       "sell_count": 3,
-      "buy_notional_est": 282501.5,
+      "buy_notional_est": 182501.5,
       "sell_notional_est": 253001.7,
       "politicians": [
         "Lucy McBath",
@@ -595,7 +596,7 @@
           "politician": "Donald J Trump",
           "date": "2026-09-02",
           "filing_date": "2026-11-01",
-          "amount_label": "$100,001 - $250,000",
+          "amount_label": "$50,001 - $100,000",
           "weight": 1.0
         },
         {
@@ -609,8 +610,8 @@
       "pelosi_buy": false,
       "last_filing_date": "2026-12-22",
       "net_flow_score": 0.0,
-      "congress_score": 0.559,
-      "congress_boost": 1.0838
+      "congress_score": 0.359,
+      "congress_boost": 1.0538
     },
     "NVDA": {
       "symbol": "NVDA",
@@ -833,6 +834,33 @@
       "net_flow_score": -1.0,
       "congress_score": 0.142,
       "congress_boost": 1.0213
+    },
+    "NFLX": {
+      "symbol": "NFLX",
+      "buy_count": 1,
+      "sell_count": 2,
+      "buy_notional_est": 32500.5,
+      "sell_notional_est": 207501.0,
+      "politicians": [
+        "David Kustoff",
+        "Sam T. Liccardo",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-02",
+          "filing_date": "2026-11-01",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-16",
+      "net_flow_score": -0.3333,
+      "congress_score": -0.35,
+      "congress_boost": 0.9475
     },
     "WFC": {
       "symbol": "WFC",
@@ -1717,6 +1745,31 @@
       "congress_score": 0.15,
       "congress_boost": 1.0225
     },
+    "APP": {
+      "symbol": "APP",
+      "buy_count": 1,
+      "sell_count": 0,
+      "buy_notional_est": 75000.5,
+      "sell_notional_est": 0.0,
+      "politicians": [
+        "Tony Wied"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Tony Wied",
+          "date": "2026-11-09",
+          "filing_date": "2026-12-04",
+          "amount_label": "$50,001 - $100,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-12-04",
+      "net_flow_score": 1.0,
+      "congress_score": 0.15,
+      "congress_boost": 1.0225
+    },
     "KNSL": {
       "symbol": "KNSL",
       "buy_count": 0,
@@ -1844,32 +1897,6 @@
       "congress_score": 0.15,
       "congress_boost": 1.0225
     },
-    "NFLX": {
-      "symbol": "NFLX",
-      "buy_count": 1,
-      "sell_count": 1,
-      "buy_notional_est": 32500.5,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Sam T. Liccardo",
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-02",
-          "filing_date": "2026-11-01",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-30",
-      "net_flow_score": 0.0,
-      "congress_score": 0.0,
-      "congress_boost": 1.0
-    },
     "FWONK": {
       "symbol": "FWONK",
       "buy_count": 0,
@@ -1959,9 +1986,9 @@
     "PG": {
       "symbol": "PG",
       "buy_count": 1,
-      "sell_count": 2,
+      "sell_count": 1,
       "buy_notional_est": 32500.5,
-      "sell_notional_est": 107501.0,
+      "sell_notional_est": 32500.5,
       "politicians": [
         "Robert F. Onder, Jr.",
         "Donald J Trump"
@@ -1978,9 +2005,9 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-24",
-      "net_flow_score": -0.3333,
-      "congress_score": -0.15,
-      "congress_boost": 0.9775
+      "net_flow_score": 0.0,
+      "congress_score": 0.0,
+      "congress_boost": 1.0
     },
     "VZ": {
       "symbol": "VZ",
@@ -2150,6 +2177,39 @@
       "net_flow_score": -1.0,
       "congress_score": -1.5,
       "congress_boost": 0.775
+    },
+    "APH": {
+      "symbol": "APH",
+      "buy_count": 2,
+      "sell_count": 1,
+      "buy_notional_est": 207501.0,
+      "sell_notional_est": 32500.5,
+      "politicians": [
+        "Walter J Clayton",
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-02",
+          "filing_date": "2026-11-01",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        },
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-01",
+          "filing_date": "2026-11-01",
+          "amount_label": "$100,001 - $250,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-11-01",
+      "net_flow_score": 0.3333,
+      "congress_score": 0.35,
+      "congress_boost": 1.0525
     },
     "ADI": {
       "symbol": "ADI",
@@ -2921,12 +2981,12 @@
       "congress_score": 0.065,
       "congress_boost": 1.0097
     },
-    "TFC": {
-      "symbol": "TFC",
+    "CFG": {
+      "symbol": "CFG",
       "buy_count": 1,
-      "sell_count": 1,
+      "sell_count": 0,
       "buy_notional_est": 32500.5,
-      "sell_notional_est": 75000.5,
+      "sell_notional_est": 0.0,
       "politicians": [
         "Donald J Trump"
       ],
@@ -2942,9 +3002,34 @@
       ],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-01",
-      "net_flow_score": 0.0,
-      "congress_score": -0.085,
-      "congress_boost": 0.9872
+      "net_flow_score": 1.0,
+      "congress_score": 0.065,
+      "congress_boost": 1.0097
+    },
+    "TFC": {
+      "symbol": "TFC",
+      "buy_count": 1,
+      "sell_count": 0,
+      "buy_notional_est": 32500.5,
+      "sell_notional_est": 0.0,
+      "politicians": [
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-10",
+          "filing_date": "2026-11-01",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-11-01",
+      "net_flow_score": 1.0,
+      "congress_score": 0.065,
+      "congress_boost": 1.0097
     },
     "D": {
       "symbol": "D",
@@ -3198,38 +3283,6 @@
       "congress_score": 0.065,
       "congress_boost": 1.0097
     },
-    "APH": {
-      "symbol": "APH",
-      "buy_count": 2,
-      "sell_count": 0,
-      "buy_notional_est": 207501.0,
-      "sell_notional_est": 0.0,
-      "politicians": [
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-02",
-          "filing_date": "2026-11-01",
-          "amount_label": "$15,001 - $50,000",
-          "weight": 1.0
-        },
-        {
-          "politician": "Donald J Trump",
-          "date": "2026-09-01",
-          "filing_date": "2026-11-01",
-          "amount_label": "$100,001 - $250,000",
-          "weight": 1.0
-        }
-      ],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": 1.0,
-      "congress_score": 0.415,
-      "congress_boost": 1.0622
-    },
     "ABBV": {
       "symbol": "ABBV",
       "buy_count": 1,
@@ -3279,6 +3332,31 @@
       "net_flow_score": 1.0,
       "congress_score": 0.065,
       "congress_boost": 1.0097
+    },
+    "XMHQ": {
+      "symbol": "XMHQ",
+      "buy_count": 1,
+      "sell_count": 0,
+      "buy_notional_est": 375000.5,
+      "sell_notional_est": 0.0,
+      "politicians": [
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-02",
+          "filing_date": "2026-11-01",
+          "amount_label": "$250,001 - $500,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-11-01",
+      "net_flow_score": 1.0,
+      "congress_score": 0.75,
+      "congress_boost": 1.1125
     },
     "TRV": {
       "symbol": "TRV",
@@ -3819,6 +3897,31 @@
       "congress_score": 0.15,
       "congress_boost": 1.0225
     },
+    "IWR": {
+      "symbol": "IWR",
+      "buy_count": 1,
+      "sell_count": 0,
+      "buy_notional_est": 75000.5,
+      "sell_notional_est": 0.0,
+      "politicians": [
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-01",
+          "filing_date": "2026-11-01",
+          "amount_label": "$50,001 - $100,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-11-01",
+      "net_flow_score": 1.0,
+      "congress_score": 0.15,
+      "congress_boost": 1.0225
+    },
     "CEG": {
       "symbol": "CEG",
       "buy_count": 1,
@@ -4046,6 +4149,31 @@
     },
     "VRT": {
       "symbol": "VRT",
+      "buy_count": 1,
+      "sell_count": 0,
+      "buy_notional_est": 32500.5,
+      "sell_notional_est": 0.0,
+      "politicians": [
+        "Donald J Trump"
+      ],
+      "notable_politicians": [],
+      "recent_buys": [
+        {
+          "politician": "Donald J Trump",
+          "date": "2026-09-01",
+          "filing_date": "2026-11-01",
+          "amount_label": "$15,001 - $50,000",
+          "weight": 1.0
+        }
+      ],
+      "pelosi_buy": false,
+      "last_filing_date": "2026-11-01",
+      "net_flow_score": 1.0,
+      "congress_score": 0.065,
+      "congress_boost": 1.0097
+    },
+    "IAT": {
+      "symbol": "IAT",
       "buy_count": 1,
       "sell_count": 0,
       "buy_notional_est": 32500.5,
@@ -4576,244 +4704,6 @@
       "congress_score": -0.065,
       "congress_boost": 0.9902
     },
-    "YUM": {
-      "symbol": "YUM",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "ADM": {
-      "symbol": "ADM",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "VST": {
-      "symbol": "VST",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "NEE": {
-      "symbol": "NEE",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "CARR": {
-      "symbol": "CARR",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 75000.5,
-      "politicians": [
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -1.0,
-      "congress_score": -0.15,
-      "congress_boost": 0.9775
-    },
-    "HON": {
-      "symbol": "HON",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 75000.5,
-      "politicians": [
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -1.0,
-      "congress_score": -0.15,
-      "congress_boost": 0.9775
-    },
-    "LHX": {
-      "symbol": "LHX",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 75000.5,
-      "politicians": [
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -1.0,
-      "congress_score": -0.15,
-      "congress_boost": 0.9775
-    },
-    "HONA": {
-      "symbol": "HONA",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 75000.5,
-      "politicians": [
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -1.0,
-      "congress_score": -0.15,
-      "congress_boost": 0.9775
-    },
-    "CIEN": {
-      "symbol": "CIEN",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 75000.5,
-      "politicians": [
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -1.0,
-      "congress_score": -0.15,
-      "congress_boost": 0.9775
-    },
-    "NXPI": {
-      "symbol": "NXPI",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 75000.5,
-      "politicians": [
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -1.0,
-      "congress_score": -0.15,
-      "congress_boost": 0.9775
-    },
-    "CITR": {
-      "symbol": "CITR",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 75000.5,
-      "politicians": [
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -1.0,
-      "congress_score": -0.15,
-      "congress_boost": 0.9775
-    },
-    "TXT": {
-      "symbol": "TXT",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 75000.5,
-      "politicians": [
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -1.0,
-      "congress_score": -0.15,
-      "congress_boost": 0.9775
-    },
-    "AON": {
-      "symbol": "AON",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 75000.5,
-      "politicians": [
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -1.0,
-      "congress_score": -0.15,
-      "congress_boost": 0.9775
-    },
-    "APP": {
-      "symbol": "APP",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 75000.5,
-      "politicians": [
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -1.0,
-      "congress_score": -0.15,
-      "congress_boost": 0.9775
-    },
     "EPD": {
       "symbol": "EPD",
       "buy_count": 0,
@@ -4893,9 +4783,9 @@
     },
     {
       "politician": "Donald J Trump",
-      "buys": 116,
-      "sells": 69,
-      "unique_symbols": 155,
+      "buys": 120,
+      "sells": 53,
+      "unique_symbols": 145,
       "weight": 1.0,
       "notable": false
     },
@@ -4908,18 +4798,18 @@
       "notable": false
     },
     {
-      "politician": "Harriet M. Hageman",
+      "politician": "Tony Wied",
       "buys": 4,
-      "sells": 4,
-      "unique_symbols": 8,
+      "sells": 6,
+      "unique_symbols": 10,
       "weight": 1.0,
       "notable": false
     },
     {
-      "politician": "Tony Wied",
-      "buys": 3,
-      "sells": 6,
-      "unique_symbols": 9,
+      "politician": "Harriet M. Hageman",
+      "buys": 4,
+      "sells": 4,
+      "unique_symbols": 8,
       "weight": 1.0,
       "notable": false
     },
@@ -4973,6 +4863,14 @@
     },
     {
       "politician": "Jared Moskowitz",
+      "buys": 0,
+      "sells": 2,
+      "unique_symbols": 2,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
+      "politician": "David Kustoff",
       "buys": 0,
       "sells": 2,
       "unique_symbols": 2,
@@ -5062,8 +4960,8 @@
     {
       "politician": "Walter J Clayton",
       "buys": 0,
-      "sells": 25,
-      "unique_symbols": 25,
+      "sells": 26,
+      "unique_symbols": 26,
       "weight": 1.0,
       "notable": false
     },
@@ -5114,7 +5012,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g301",
+      "id": "house_9116437_t301",
       "symbol": "NVT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5128,7 +5026,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g205",
+      "id": "house_9116437_t205",
       "symbol": "JNJ",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5142,7 +5040,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g206",
+      "id": "house_9116437_t206",
       "symbol": "AMD",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5156,7 +5054,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g254",
+      "id": "house_9116437_t254",
       "symbol": "BAC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5170,7 +5068,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g255",
+      "id": "house_9116437_t255",
       "symbol": "MS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5184,7 +5082,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g256",
+      "id": "house_9116437_t256",
       "symbol": "INTC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5198,7 +5096,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g257",
+      "id": "house_9116437_t257",
       "symbol": "ODFL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5212,7 +5110,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g27",
+      "id": "house_9116437_t27",
       "symbol": "ORCL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5226,7 +5124,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g29",
+      "id": "house_9116437_t29",
       "symbol": "HBAN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5240,7 +5138,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g30",
+      "id": "house_9116437_t30",
       "symbol": "KLAC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5254,7 +5152,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g31",
+      "id": "house_9116437_t31",
       "symbol": "LRCX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5268,7 +5166,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g81",
+      "id": "house_9116437_t81",
       "symbol": "CAT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5282,7 +5180,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g82",
+      "id": "house_9116437_t82",
       "symbol": "C",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5296,7 +5194,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g83",
+      "id": "house_9116437_t83",
       "symbol": "AVGO",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5310,7 +5208,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g84",
+      "id": "house_9116437_t84",
       "symbol": "MAR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5324,7 +5222,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g85",
+      "id": "house_9116437_t85",
       "symbol": "TSLA",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5338,7 +5236,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g86",
+      "id": "house_9116437_t86",
       "symbol": "NOW",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5352,7 +5250,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g87",
+      "id": "house_9116437_t87",
       "symbol": "T",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5366,7 +5264,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g3",
+      "id": "house_9116437_t3",
       "symbol": "GOOG",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5380,7 +5278,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g12",
+      "id": "house_9116437_t12",
       "symbol": "AVGO",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5394,7 +5292,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g16",
+      "id": "house_9116437_t16",
       "symbol": "RSP",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5408,7 +5306,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g130",
+      "id": "house_9116437_t130",
       "symbol": "TXN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5422,7 +5320,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g171",
+      "id": "house_9116437_t171",
       "symbol": "T",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5436,7 +5334,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g172",
+      "id": "house_9116437_t172",
       "symbol": "MS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5508,7 +5406,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g301",
+      "id": "house_9116437_t301",
       "symbol": "NVT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5522,7 +5420,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g205",
+      "id": "house_9116437_t205",
       "symbol": "JNJ",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5536,7 +5434,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g206",
+      "id": "house_9116437_t206",
       "symbol": "AMD",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5550,7 +5448,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g254",
+      "id": "house_9116437_t254",
       "symbol": "BAC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5564,7 +5462,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g255",
+      "id": "house_9116437_t255",
       "symbol": "MS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5578,7 +5476,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g256",
+      "id": "house_9116437_t256",
       "symbol": "INTC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5592,7 +5490,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g257",
+      "id": "house_9116437_t257",
       "symbol": "ODFL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5606,7 +5504,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g27",
+      "id": "house_9116437_t27",
       "symbol": "ORCL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5620,7 +5518,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g29",
+      "id": "house_9116437_t29",
       "symbol": "HBAN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5634,7 +5532,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g30",
+      "id": "house_9116437_t30",
       "symbol": "KLAC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5648,7 +5546,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g31",
+      "id": "house_9116437_t31",
       "symbol": "LRCX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5662,7 +5560,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g81",
+      "id": "house_9116437_t81",
       "symbol": "CAT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5676,7 +5574,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g82",
+      "id": "house_9116437_t82",
       "symbol": "C",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5690,7 +5588,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g83",
+      "id": "house_9116437_t83",
       "symbol": "AVGO",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5704,7 +5602,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g84",
+      "id": "house_9116437_t84",
       "symbol": "MAR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5718,7 +5616,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g85",
+      "id": "house_9116437_t85",
       "symbol": "TSLA",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5732,7 +5630,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g86",
+      "id": "house_9116437_t86",
       "symbol": "NOW",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5746,7 +5644,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g87",
+      "id": "house_9116437_t87",
       "symbol": "T",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5760,7 +5658,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g3",
+      "id": "house_9116437_t3",
       "symbol": "GOOG",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5774,7 +5672,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g12",
+      "id": "house_9116437_t12",
       "symbol": "AVGO",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5788,7 +5686,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g16",
+      "id": "house_9116437_t16",
       "symbol": "RSP",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5802,7 +5700,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g130",
+      "id": "house_9116437_t130",
       "symbol": "TXN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5816,7 +5714,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g171",
+      "id": "house_9116437_t171",
       "symbol": "T",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -5830,7 +5728,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g172",
+      "id": "house_9116437_t172",
       "symbol": "MS",
       "politician": "Ro Khanna",
       "chamber": "house",

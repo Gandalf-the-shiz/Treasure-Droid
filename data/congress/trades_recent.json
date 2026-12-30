@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T10:12:04Z",
-  "count": 354,
+  "generatedAt": "2026-12-30T10:13:09Z",
+  "count": 346,
   "trades": [
     {
       "id": "house_20038076_t11",
@@ -689,6 +689,34 @@
       "source": "kadoa_congress_monitor"
     },
     {
+      "id": "house_9116452_t0",
+      "symbol": "HD",
+      "politician": "David Kustoff",
+      "chamber": "house",
+      "party": "R",
+      "side": "sell",
+      "transaction_date": "2026-11-27",
+      "filing_date": "2026-12-16",
+      "amount_mid_usd": 75000.5,
+      "amount_label": "$50,001 - $100,000",
+      "is_late": false,
+      "source": "kadoa_congress_monitor"
+    },
+    {
+      "id": "house_9116452_t1",
+      "symbol": "NFLX",
+      "politician": "David Kustoff",
+      "chamber": "house",
+      "party": "R",
+      "side": "sell",
+      "transaction_date": "2026-11-27",
+      "filing_date": "2026-12-16",
+      "amount_mid_usd": 175000.5,
+      "amount_label": "$100,001 - $250,000",
+      "is_late": false,
+      "source": "kadoa_congress_monitor"
+    },
+    {
       "id": "senate_8025fb1f-7af2-4781-8bfc-4e6baa319996_t0",
       "symbol": "WFC",
       "politician": "Mitch McConnell",
@@ -913,7 +941,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g301",
+      "id": "house_9116437_t301",
       "symbol": "NVT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -941,7 +969,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g205",
+      "id": "house_9116437_t205",
       "symbol": "JNJ",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -955,7 +983,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g206",
+      "id": "house_9116437_t206",
       "symbol": "AMD",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -969,7 +997,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g254",
+      "id": "house_9116437_t254",
       "symbol": "BAC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -983,7 +1011,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g255",
+      "id": "house_9116437_t255",
       "symbol": "MS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -997,7 +1025,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g256",
+      "id": "house_9116437_t256",
       "symbol": "INTC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -1011,7 +1039,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g257",
+      "id": "house_9116437_t257",
       "symbol": "ODFL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -1025,7 +1053,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g27",
+      "id": "house_9116437_t27",
       "symbol": "ORCL",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -1039,7 +1067,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g29",
+      "id": "house_9116437_t29",
       "symbol": "HBAN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -1053,7 +1081,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g30",
+      "id": "house_9116437_t30",
       "symbol": "KLAC",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -1067,7 +1095,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g31",
+      "id": "house_9116437_t31",
       "symbol": "LRCX",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -1081,7 +1109,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g81",
+      "id": "house_9116437_t81",
       "symbol": "CAT",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -1095,7 +1123,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g82",
+      "id": "house_9116437_t82",
       "symbol": "C",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -1109,7 +1137,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g83",
+      "id": "house_9116437_t83",
       "symbol": "AVGO",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -1123,7 +1151,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g84",
+      "id": "house_9116437_t84",
       "symbol": "MAR",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -1137,7 +1165,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g85",
+      "id": "house_9116437_t85",
       "symbol": "TSLA",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -1151,7 +1179,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g86",
+      "id": "house_9116437_t86",
       "symbol": "NOW",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -1165,7 +1193,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g87",
+      "id": "house_9116437_t87",
       "symbol": "T",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -1179,7 +1207,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g3",
+      "id": "house_9116437_t3",
       "symbol": "GOOG",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -1193,7 +1221,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g12",
+      "id": "house_9116437_t12",
       "symbol": "AVGO",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -1207,7 +1235,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g16",
+      "id": "house_9116437_t16",
       "symbol": "RSP",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -1221,7 +1249,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g130",
+      "id": "house_9116437_t130",
       "symbol": "TXN",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -1235,7 +1263,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g171",
+      "id": "house_9116437_t171",
       "symbol": "T",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -1249,7 +1277,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116437_g172",
+      "id": "house_9116437_t172",
       "symbol": "MS",
       "politician": "Ro Khanna",
       "chamber": "house",
@@ -1319,7 +1347,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116425_g0",
+      "id": "house_9116425_t0",
       "symbol": "PEP",
       "politician": "Tony Wied",
       "chamber": "house",
@@ -1333,7 +1361,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116425_g1",
+      "id": "house_9116425_t1",
       "symbol": "FIX",
       "politician": "Tony Wied",
       "chamber": "house",
@@ -1347,7 +1375,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116425_g2",
+      "id": "house_9116425_t2",
       "symbol": "DY",
       "politician": "Tony Wied",
       "chamber": "house",
@@ -1361,7 +1389,21 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116425_g4",
+      "id": "house_9116425_t3",
+      "symbol": "APP",
+      "politician": "Tony Wied",
+      "chamber": "house",
+      "party": "R",
+      "side": "buy",
+      "transaction_date": "2026-11-09",
+      "filing_date": "2026-12-04",
+      "amount_mid_usd": 75000.5,
+      "amount_label": "$50,001 - $100,000",
+      "is_late": false,
+      "source": "kadoa_congress_monitor"
+    },
+    {
+      "id": "house_9116425_t4",
       "symbol": "KNSL",
       "politician": "Tony Wied",
       "chamber": "house",
@@ -1375,7 +1417,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116425_g5",
+      "id": "house_9116425_t5",
       "symbol": "UPST",
       "politician": "Tony Wied",
       "chamber": "house",
@@ -1389,7 +1431,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116425_g6",
+      "id": "house_9116425_t6",
       "symbol": "ABNB",
       "politician": "Tony Wied",
       "chamber": "house",
@@ -1403,7 +1445,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116425_g7",
+      "id": "house_9116425_t7",
       "symbol": "HIMS",
       "politician": "Tony Wied",
       "chamber": "house",
@@ -1417,7 +1459,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116425_g8",
+      "id": "house_9116425_t8",
       "symbol": "AMZN",
       "politician": "Tony Wied",
       "chamber": "house",
@@ -1431,7 +1473,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116425_g9",
+      "id": "house_9116425_t9",
       "symbol": "AMD",
       "politician": "Tony Wied",
       "chamber": "house",
@@ -1571,7 +1613,7 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "house_9116426_g25",
+      "id": "house_9116426_t25",
       "symbol": "NFLX",
       "politician": "Sam T. Liccardo",
       "chamber": "house",
@@ -1987,6 +2029,20 @@
       "filing_date": "2026-11-01",
       "amount_mid_usd": 750000.5,
       "amount_label": "$500,001 - $1,000,000",
+      "is_late": false,
+      "source": "kadoa_congress_monitor"
+    },
+    {
+      "id": "oge_Walter-J-Clayton-11_01_2026-278T_pdf_g5",
+      "symbol": "APH",
+      "politician": "Walter J Clayton",
+      "chamber": "executive",
+      "party": "",
+      "side": "sell",
+      "transaction_date": "2026-10-21",
+      "filing_date": "2026-11-01",
+      "amount_mid_usd": 32500.5,
+      "amount_label": "$15,001 - $50,000",
       "is_late": false,
       "source": "kadoa_congress_monitor"
     },
@@ -2817,6 +2873,20 @@
       "source": "kadoa_congress_monitor"
     },
     {
+      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g453",
+      "symbol": "CFG",
+      "politician": "Donald J Trump",
+      "chamber": "executive",
+      "party": "",
+      "side": "buy",
+      "transaction_date": "2026-09-10",
+      "filing_date": "2026-11-01",
+      "amount_mid_usd": 32500.5,
+      "amount_label": "$15,001 - $50,000",
+      "is_late": true,
+      "source": "kadoa_congress_monitor"
+    },
+    {
       "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g456",
       "symbol": "TFC",
       "politician": "Donald J Trump",
@@ -3251,6 +3321,20 @@
       "source": "kadoa_congress_monitor"
     },
     {
+      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g435",
+      "symbol": "GOOGL",
+      "politician": "Donald J Trump",
+      "chamber": "executive",
+      "party": "",
+      "side": "buy",
+      "transaction_date": "2026-09-02",
+      "filing_date": "2026-11-01",
+      "amount_mid_usd": 75000.5,
+      "amount_label": "$50,001 - $100,000",
+      "is_late": true,
+      "source": "kadoa_congress_monitor"
+    },
+    {
       "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g438",
       "symbol": "WFC",
       "politician": "Donald J Trump",
@@ -3293,16 +3377,16 @@
       "source": "kadoa_congress_monitor"
     },
     {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g445",
-      "symbol": "GOOGL",
+      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g443",
+      "symbol": "XMHQ",
       "politician": "Donald J Trump",
       "chamber": "executive",
       "party": "",
       "side": "buy",
       "transaction_date": "2026-09-02",
       "filing_date": "2026-11-01",
-      "amount_mid_usd": 175000.5,
-      "amount_label": "$100,001 - $250,000",
+      "amount_mid_usd": 375000.5,
+      "amount_label": "$250,001 - $500,000",
       "is_late": true,
       "source": "kadoa_congress_monitor"
     },
@@ -3951,6 +4035,20 @@
       "source": "kadoa_congress_monitor"
     },
     {
+      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g559",
+      "symbol": "IWR",
+      "politician": "Donald J Trump",
+      "chamber": "executive",
+      "party": "",
+      "side": "buy",
+      "transaction_date": "2026-09-01",
+      "filing_date": "2026-11-01",
+      "amount_mid_usd": 75000.5,
+      "amount_label": "$50,001 - $100,000",
+      "is_late": true,
+      "source": "kadoa_congress_monitor"
+    },
+    {
       "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g560",
       "symbol": "CEG",
       "politician": "Donald J Trump",
@@ -4163,6 +4261,20 @@
     {
       "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g585",
       "symbol": "VRT",
+      "politician": "Donald J Trump",
+      "chamber": "executive",
+      "party": "",
+      "side": "buy",
+      "transaction_date": "2026-09-01",
+      "filing_date": "2026-11-01",
+      "amount_mid_usd": 32500.5,
+      "amount_label": "$15,001 - $50,000",
+      "is_late": true,
+      "source": "kadoa_congress_monitor"
+    },
+    {
+      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g588",
+      "symbol": "IAT",
       "politician": "Donald J Trump",
       "chamber": "executive",
       "party": "",
@@ -4647,230 +4759,6 @@
       "filing_date": "2026-11-01",
       "amount_mid_usd": 32500.5,
       "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g709",
-      "symbol": "YUM",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g710",
-      "symbol": "ADM",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g712",
-      "symbol": "VST",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g713",
-      "symbol": "NEE",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g714",
-      "symbol": "CARR",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g715",
-      "symbol": "HON",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g716",
-      "symbol": "LHX",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g717",
-      "symbol": "HONA",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g718",
-      "symbol": "CIEN",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g719",
-      "symbol": "NXPI",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g720",
-      "symbol": "PG",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g721",
-      "symbol": "CITR",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g722",
-      "symbol": "TXT",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g723",
-      "symbol": "TFC",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g724",
-      "symbol": "AON",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g725",
-      "symbol": "APP",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 75000.5,
-      "amount_label": "$50,001 - $100,000",
       "is_late": true,
       "source": "kadoa_congress_monitor"
     },

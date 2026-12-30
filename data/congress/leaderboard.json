@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:12:04Z",
+  "generatedAt": "2026-12-30T10:13:09Z",
   "leaderboard": [
     {
       "politician": "Ro Khanna",
@@ -27,9 +27,9 @@
     },
     {
       "politician": "Donald J Trump",
-      "buys": 116,
-      "sells": 69,
-      "unique_symbols": 155,
+      "buys": 120,
+      "sells": 53,
+      "unique_symbols": 145,
       "weight": 1.0,
       "notable": false
     },
@@ -42,18 +42,18 @@
       "notable": false
     },
     {
-      "politician": "Harriet M. Hageman",
+      "politician": "Tony Wied",
       "buys": 4,
-      "sells": 4,
-      "unique_symbols": 8,
+      "sells": 6,
+      "unique_symbols": 10,
       "weight": 1.0,
       "notable": false
     },
     {
-      "politician": "Tony Wied",
-      "buys": 3,
-      "sells": 6,
-      "unique_symbols": 9,
+      "politician": "Harriet M. Hageman",
+      "buys": 4,
+      "sells": 4,
+      "unique_symbols": 8,
       "weight": 1.0,
       "notable": false
     },
@@ -107,6 +107,14 @@
     },
     {
       "politician": "Jared Moskowitz",
+      "buys": 0,
+      "sells": 2,
+      "unique_symbols": 2,
+      "weight": 1.0,
+      "notable": false
+    },
+    {
+      "politician": "David Kustoff",
       "buys": 0,
       "sells": 2,
       "unique_symbols": 2,
@@ -196,8 +204,8 @@
     {
       "politician": "Walter J Clayton",
       "buys": 0,
-      "sells": 25,
-      "unique_symbols": 25,
+      "sells": 26,
+      "unique_symbols": 26,
       "weight": 1.0,
       "notable": false
     },
