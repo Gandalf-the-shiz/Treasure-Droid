@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2026-12-30T10:13:09Z",
-  "count": 4349,
+  "generatedAt": "2026-12-31T10:12:24Z",
+  "count": 4347,
   "trades": [
+    {
+      "id": "house_20038113_t0",
+      "symbol": "MPC",
+      "politician": "David J. Taylor",
+      "chamber": "house",
+      "party": "R",
+      "side": "buy",
+      "transaction_date": "2026-12-21",
+      "filing_date": "2026-12-28",
+      "amount_mid_usd": 8000.5,
+      "amount_label": "$1,001 - $15,000",
+      "is_late": false,
+      "source": "kadoa_congress_monitor"
+    },
     {
       "id": "house_20038106_t0",
       "symbol": "NVDA",
@@ -60639,48 +60653,6 @@
     {
       "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g705",
       "symbol": "PCG",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g706",
-      "symbol": "STLD",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g707",
-      "symbol": "ADI",
-      "politician": "Donald J Trump",
-      "chamber": "executive",
-      "party": "",
-      "side": "sell",
-      "transaction_date": "2026-09-01",
-      "filing_date": "2026-11-01",
-      "amount_mid_usd": 32500.5,
-      "amount_label": "$15,001 - $50,000",
-      "is_late": true,
-      "source": "kadoa_congress_monitor"
-    },
-    {
-      "id": "oge_Donald-J-Trump-11_01_2026-278T_20optimized_20version_pdf_g708",
-      "symbol": "MCHP",
       "politician": "Donald J Trump",
       "chamber": "executive",
       "party": "",

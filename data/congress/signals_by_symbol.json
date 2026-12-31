@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30T10:13:09Z",
+  "generatedAt": "2026-12-31T10:12:24Z",
   "windowDays": 90,
-  "tradeCount": 346,
-  "symbolCount": 200,
+  "tradeCount": 343,
+  "symbolCount": 198,
   "bySymbol": {
     "CMI": {
       "symbol": "CMI",
@@ -2214,20 +2214,19 @@
     "ADI": {
       "symbol": "ADI",
       "buy_count": 0,
-      "sell_count": 2,
+      "sell_count": 1,
       "buy_notional_est": 0.0,
-      "sell_notional_est": 65001.0,
+      "sell_notional_est": 32500.5,
       "politicians": [
-        "Walter J Clayton",
-        "Donald J Trump"
+        "Walter J Clayton"
       ],
       "notable_politicians": [],
       "recent_buys": [],
       "pelosi_buy": false,
       "last_filing_date": "2026-11-01",
       "net_flow_score": -1.0,
-      "congress_score": -0.13,
-      "congress_boost": 0.9805
+      "congress_score": -0.065,
+      "congress_boost": 0.9902
     },
     "AMAT": {
       "symbol": "AMAT",
@@ -4670,40 +4669,6 @@
       "congress_score": -0.065,
       "congress_boost": 0.9902
     },
-    "STLD": {
-      "symbol": "STLD",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
-    "MCHP": {
-      "symbol": "MCHP",
-      "buy_count": 0,
-      "sell_count": 1,
-      "buy_notional_est": 0.0,
-      "sell_notional_est": 32500.5,
-      "politicians": [
-        "Donald J Trump"
-      ],
-      "notable_politicians": [],
-      "recent_buys": [],
-      "pelosi_buy": false,
-      "last_filing_date": "2026-11-01",
-      "net_flow_score": -1.0,
-      "congress_score": -0.065,
-      "congress_boost": 0.9902
-    },
     "EPD": {
       "symbol": "EPD",
       "buy_count": 0,
@@ -4784,8 +4749,8 @@
     {
       "politician": "Donald J Trump",
       "buys": 120,
-      "sells": 53,
-      "unique_symbols": 145,
+      "sells": 50,
+      "unique_symbols": 142,
       "weight": 1.0,
       "notable": false
     },

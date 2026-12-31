@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:13:09Z",
+  "generatedAt": "2026-12-31T10:12:24Z",
   "leaderboard": [
     {
       "politician": "Ro Khanna",
@@ -28,8 +28,8 @@
     {
       "politician": "Donald J Trump",
       "buys": 120,
-      "sells": 53,
-      "unique_symbols": 145,
+      "sells": 50,
+      "unique_symbols": 142,
       "weight": 1.0,
       "notable": false
     },
